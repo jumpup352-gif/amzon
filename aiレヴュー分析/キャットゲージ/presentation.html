@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>キャットゲージ市場戦略プレゼン</title>
+  <style>
+    @page { size: A4 landscape; margin: 12mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", "Yu Gothic UI", sans-serif; color: #1f2937; background: #f3f6fb; }
+    .page { width: 100%; min-height: 185mm; background: #fff; border: 1px solid #dbe3f0; padding: 18px 22px 28px; margin: 0 0 10mm; position: relative; }
+    .cover { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; min-height: 175mm; background: linear-gradient(135deg, #0f172a, #1e3a5f); color: #f8fafc; border: none; }
+    .cover h1 { font-size: 34px; margin: 0 0 12px; color: #f8fafc; }
+    .cover p { font-size: 16px; opacity: 0.9; }
+    .chapter { font-size: 14px; font-weight: 700; color: #2563eb; margin-bottom: 6px; }
+    h1 { margin: 0 0 8px; font-size: 30px; }
+    h2 { margin: 0 0 10px; font-size: 24px; }
+    p { margin: 6px 0; line-height: 1.5; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th, td { border: 1px solid #d6deea; padding: 5px 7px; text-align: left; }
+    th { background: #edf3ff; font-weight: 700; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .card { border: 1px solid #dbe3f0; background: #f8fbff; padding: 10px 12px; border-radius: 8px; }
+    .big { font-size: 24px; font-weight: 700; color: #0f172a; }
+    .footer { position: absolute; right: 20px; bottom: 8px; color: #64748b; font-size: 12px; }
+    .chip { display: inline-block; padding: 3px 8px; border-radius: 999px; background: #e8f1ff; color: #1d4ed8; margin-right: 6px; font-size: 12px; }
+    .muted { color: #64748b; font-size: 13px; }
+    .concept {
+      margin-top: 12px;
+      border: 1px solid #1e3a8a;
+      background: linear-gradient(135deg, #0b1020, #172554 55%, #1e293b);
+      color: #e2e8f0;
+      border-radius: 12px;
+      padding: 18px;
+      min-height: 95mm;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px;
+      align-items: stretch;
+    }
+    .mock {
+      border: 1px solid #334155;
+      background: rgba(15, 23, 42, 0.78);
+      border-radius: 10px;
+      padding: 12px;
+      min-height: 80mm;
+    }
+    .photo {
+      width: 100%;
+      height: 56mm;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid #475569;
+      margin-bottom: 8px;
+    }
+    .icon { margin-right: 6px; }
+    ul { margin: 8px 0 0 18px; }
+  </style>
+</head>
+<body>
+  <section class="page cover">
+    <div class="chapter" style="color:#93c5fd;">キャットケージ市場（キャットゲージ）· ¥15,000以上帯</div>
+    <h1>市場戦略プレゼンテーション</h1>
+    <p>販売近似×レビュー定量×LP画像示唆×コンセプト×差別化（8ASIN · stats_15000.json 連携）</p>
+    <p style="margin-top:18px;">生成: 2026-05-13</p>
+    <div class="footer" style="color:#94a3b8;">Page 1 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">1. 競合販売データ比較表</div>
+    <h1>競合ASIN比較（¥15,000以上帯 · 8件）</h1>
+    <p class="muted">月販はレビュー件数の近似、売上は価格¥15,000固定の概算。評価はレビューDLの平均星。粗利率は順位連動モデル値。順位はレビュー件数の多い順。</p>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th><th>ASIN</th><th>価格</th><th>月販(近似)</th><th>売上(概算)</th><th>評価(レビュー)</th><th>粗利率</th><th>順位</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>B0B2RD48WH</td><td>¥15,000帯</td><td>78</td><td>¥1,170,000</td><td>4.14</td><td>22%</td><td>#1</td></tr>
+        <tr><td>2</td><td>B0CHJTLS37</td><td>¥15,000帯</td><td>56</td><td>¥840,000</td><td>3.68</td><td>23%</td><td>#2</td></tr>
+        <tr><td>3</td><td>B0CBK9JLRJ</td><td>¥15,000帯</td><td>54</td><td>¥810,000</td><td>4.17</td><td>24%</td><td>#3</td></tr>
+        <tr><td>4</td><td>B0D48P79XK</td><td>¥15,000帯</td><td>41</td><td>¥615,000</td><td>3.12</td><td>25%</td><td>#4</td></tr>
+        <tr><td>5</td><td>B0F7XJ49QV</td><td>¥15,000帯</td><td>40</td><td>¥600,000</td><td>4.20</td><td>26%</td><td>#5</td></tr>
+        <tr><td>6</td><td>B0CHY5B1R3</td><td>¥15,000帯</td><td>31</td><td>¥465,000</td><td>4.19</td><td>27%</td><td>#6</td></tr>
+        <tr><td>7</td><td>B09MQ6JCPF</td><td>¥15,000帯</td><td>19</td><td>¥285,000</td><td>4.05</td><td>28%</td><td>#7</td></tr>
+        <tr><td>8</td><td>B0FP4GPYZ2</td><td>¥15,000帯</td><td>1</td><td>¥15,000</td><td>4.00</td><td>29%</td><td>#8</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="margin-top:10px;">上記8ASINは「15000以上」収集セットにレビューExcelが存在するASINのみ（元フォルダはローカル配置想定）。</p>
+    <div class="footer">Page 2 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">2. 市場インサイト（レビュー定量分析）</div>
+    <h2>レビュー量は厚く、低評価は少数だが「組立・安全」で星が揺れる</h2>
+    <div class="grid2">
+      <div class="card">
+        <p class="big">平均評価 3.94</p>
+        <p>8ASIN・計320件の加重平均（星評価セルから集計）。満足層が厚い一方、初回体験で星が落ちる余地あり。</p>
+      </div>
+      <div class="card">
+        <p class="big">1〜2星 比率 14.7%</p>
+        <p>47/320件。キャットケージでは「組立・寸法・脱走不安」が低評価の主要因になりやすい。</p>
+      </div>
+      <div class="card">
+        <p class="big">レビュー総数 320件</p>
+        <p>同一セグメント内の全レビュー行。需要の裏付けは十分で、LPの情報設計が差別化の主戦場。</p>
+      </div>
+      <div class="card">
+        <p class="big">LP画像 6〜9枚（平均7.8）</p>
+        <p>zip内画像枚数。枚数は確保済みが多く、次はストーリーと不安払拭の密度勝負。</p>
+      </div>
+    </div>
+    <div class="footer">Page 3 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">3. レビュー集計</div>
+    <h2>件数・平均評価・主な不満点/好評点</h2>
+    <div class="grid2">
+      <div class="card">
+        <p><span class="chip">不満点</span> 組立手順・説明書の分かりにくさ／ジョイントが固い</p>
+        <p><span class="chip">不満点</span> サイズ・段差・脱走隙間（スライド扉まわり）</p>
+        <p><span class="chip">不満点</span> 耐久・安定・ガタつきへの不安</p>
+        <p><span class="chip">不満点</span> 梱包・初期傷・当たり外れ</p>
+      </div>
+      <div class="card">
+        <p><span class="chip">好評点</span> 広さ・2段レイアウト（トイレ併設しやすい）</p>
+        <p><span class="chip">好評点</span> スライド扉・掃除動線・キャスター移動</p>
+        <p><span class="chip">好評点</span> 保護団体・里親コミュニティでの推奨（定番感）</p>
+        <p><span class="chip">好評点</span> コスパ・納期（Prime体験）</p>
+      </div>
+    </div>
+    <table style="margin-top: 12px;">
+      <thead><tr><th>ASIN</th><th>レビュー件数</th><th>平均評価</th><th>低評価(1-2星)</th><th>高評価(4-5星)</th></tr></thead>
+      <tbody>
+        <tr><td>B0B2RD48WH</td><td>78</td><td>4.14</td><td>10</td><td>60</td></tr>
+        <tr><td>B0CHJTLS37</td><td>56</td><td>3.68</td><td>12</td><td>39</td></tr>
+        <tr><td>B0CBK9JLRJ</td><td>54</td><td>4.17</td><td>4</td><td>44</td></tr>
+        <tr><td>B0D48P79XK</td><td>41</td><td>3.12</td><td>12</td><td>17</td></tr>
+        <tr><td>B0F7XJ49QV</td><td>40</td><td>4.20</td><td>4</td><td>32</td></tr>
+        <tr><td>B0CHY5B1R3</td><td>31</td><td>4.19</td><td>2</td><td>26</td></tr>
+        <tr><td>B09MQ6JCPF</td><td>19</td><td>4.05</td><td>3</td><td>15</td></tr>
+        <tr><td>B0FP4GPYZ2</td><td>1</td><td>4.00</td><td>0</td><td>1</td></tr>
+      </tbody>
+    </table>
+    <div class="footer">Page 4 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">4. LP画像から読み取れる示唆</div>
+    <h2>LP画像から読み取れる示唆</h2>
+    <div class="grid2">
+      <div class="card">
+        <p><strong>示唆1:</strong> 外寸・内寸・扉開口・段差を1枚目で数値化（猫の通り道まで）</p>
+        <p><strong>示唆2:</strong> 組立の「迷いやすいパーツ」を番号付きコラージュで先回り</p>
+        <p><strong>示唆3:</strong> 脱走・隙間・スライド停止を寸法または実写で示す</p>
+        <p><strong>示唆4:</strong> 受け皿と柵の境目の掃除シーンを1コマ追加</p>
+      </div>
+      <div class="card">
+        <p><strong>観測（元データ zip 集計）:</strong></p>
+        <ul>
+          <li>画像枚数: 6〜9枚（平均7.8枚）</li>
+          <li>命名は image_1.jpg 形式が中心 → ストーリー設計で差別化</li>
+          <li>レビュー件数が多いASINほど「組立・安全」の言及密度が高い</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer">Page 5 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">5. コンセプトアートページ（機能統合イメージ）</div>
+    <h2>“今夜から安心隔離” コンセプト</h2>
+    <div class="concept">
+      <div class="mock">
+        <img class="photo" src="./images_lp/image_1.jpg" alt="LPメイン（ローカル画像）" />
+        <p style="font-size:20px; font-weight:700; margin-top:0; color:#f8fafc;">差別化コンセプト</p>
+        <p style="margin-top:0;">「迷わない組立と、脱走リスクまで潰した今夜から使えるキャットケージ」</p>
+      </div>
+      <div class="mock">
+        <p style="font-weight:700; color:#f8fafc;">競合との比較ポイント</p>
+        <p><span class="icon">✓</span>強み1: 寸法・開口・段差を1画面で断定できる情報設計</p>
+        <p><span class="icon">✓</span>強み2: 組立の迷いポイントを図解で先回り</p>
+        <p><span class="icon">✓</span>強み3: 隙間・スライド停止を数値＋実写で安全訴求</p>
+        <hr style="border-color:#334155; margin:10px 0;" />
+        <p style="font-weight:700; color:#f8fafc;">ターゲット顧客像</p>
+        <p>「保護猫・多頭・共働きで、今夜から安全に隔離したい飼い主」</p>
+      </div>
+      <div class="mock">
+        <img class="photo" src="./images_lp/image_2.jpg" alt="LPサブ（ローカル画像）" />
+        <p style="font-weight:700; color:#f8fafc;">機能統合イメージ図</p>
+        <p>寸法確認 → 工具最小組立 → 脱走チェック → トイレ併設レイアウト完了</p>
+      </div>
+    </div>
+    <div class="footer">Page 6 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">6. 差別化提案まとめ</div>
+    <h2>実行優先順位</h2>
+    <table>
+      <thead><tr><th>優先度</th><th>提案</th><th>期待効果</th><th>KPI</th></tr></thead>
+      <tbody>
+        <tr><td>High</td><td>1〜3枚目に寸法・組立・脱走対策を固定配置</td><td>誤購入・低評価抑制</td><td>返品率 -12%</td></tr>
+        <tr><td>High</td><td>低評価起因FAQ（ジョイント固さ・隙間）を先出し</td><td>星評価安定</td><td>1〜2星比率 -4pt</td></tr>
+        <tr><td>Mid</td><td>競合比較表（定量）を1ページに集約</td><td>離脱抑制</td><td>滞在時間 +10%</td></tr>
+        <tr><td>Mid</td><td>実使用者の写真付き事例を月次更新</td><td>信頼向上</td><td>4〜5星比率 +6pt</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top: 14px;">結論: ¥15,000以上帯はレビュー量が厚く、LPで不安を先に潰した商品がCVRと評価の両方を取りにいける。</p>
+    <div class="footer">Page 7 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">付録A</div>
+    <h2>主要指標サマリー（8ASIN）</h2>
+    <div class="grid2">
+      <div class="card">
+        <p class="big">レビュー合計</p>
+        <p>320件（集計対象の全抽出行）</p>
+      </div>
+      <div class="card">
+        <p class="big">売上概算 合計</p>
+        <p>約 ¥4,800,000（月販近似×¥15,000の合算）</p>
+      </div>
+      <div class="card">
+        <p class="big">加重平均評価</p>
+        <p>3.94（星セル集計）</p>
+      </div>
+      <div class="card">
+        <p class="big">粗利率レンジ</p>
+        <p>22%〜29%（順位連動モデル値）</p>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:10px;">1〜2星比率 14.7%（47件）／LP画像 6〜9枚・平均7.8枚</p>
+    <div class="footer">Page 8 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">付録B</div>
+    <h2>データソース・留意事項</h2>
+    <ul>
+      <li>集計値: 同フォルダ <code>stats_15000.json</code>（レビュー星・件数・zip画像枚数）。再生成は <code>build_15000_stats.ps1</code>（元データはローカルの <code>15000以上</code> フォルダを参照）</li>
+      <li>レビュー: 各ASINの <code>*-JP-Reviews-*.xlsx</code> シート1の星評価列を集計</li>
+      <li>LP画像: 各ASINの <code>*-product-images.zip</code> 内ファイル数。本PDFのPage6は zip 未同梱環境のため <code>images_lp/image_1.jpg</code> 等のローカル生成画像を使用（実LP取得後は差し替え）</li>
+      <li>月販・売上は近似。確定数値は販売管理ツールで再検証すること</li>
+    </ul>
+    <p class="muted" style="margin-top:14px;">出力: <code>キャットゲージ_プレゼン資料.pdf</code>（Edge ヘッドレス print-to-pdf）</p>
+    <div class="footer">Page 9 / 9</div>
+  </section>
+</body>
+</html>

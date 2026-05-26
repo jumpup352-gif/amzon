@@ -1,0 +1,100 @@
+﻿{
+    "Generated":  "2026-05-12 20:52",
+    "Sales":  [
+                  {
+                      "ASIN":  "B0GGYLB1C5",
+                      "Price":  10999,
+                      "MonthlyUnits":  43,
+                      "MonthlyRevenue":  449307,
+                      "StarsData":  5,
+                      "MarginPct":  75,
+                      "RankCircle":  5,
+                      "Reviews":  2,
+                      "AvgReviews":  5,
+                      "Low12":  0,
+                      "High45":  2,
+                      "LpImages":  0
+                  },
+                  {
+                      "ASIN":  "B0FH26KMN5",
+                      "Price":  10680,
+                      "MonthlyUnits":  302,
+                      "MonthlyRevenue":  3225360,
+                      "StarsData":  4.4,
+                      "MarginPct":  75,
+                      "RankCircle":  14,
+                      "Reviews":  31,
+                      "AvgReviews":  4.71,
+                      "Low12":  1,
+                      "High45":  29,
+                      "LpImages":  8
+                  },
+                  {
+                      "ASIN":  "B0DSV2FXTJ",
+                      "Price":  19800,
+                      "MonthlyUnits":  42,
+                      "MonthlyRevenue":  665280,
+                      "StarsData":  4.3,
+                      "MarginPct":  79,
+                      "RankCircle":  64,
+                      "Reviews":  23,
+                      "AvgReviews":  4.22,
+                      "Low12":  1,
+                      "High45":  21,
+                      "LpImages":  0
+                  },
+                  {
+                      "ASIN":  "B0GGYW8WCC",
+                      "Price":  13580,
+                      "MonthlyUnits":  43,
+                      "MonthlyRevenue":  554743,
+                      "StarsData":  5,
+                      "MarginPct":  77,
+                      "RankCircle":  236,
+                      "Reviews":  0,
+                      "AvgReviews":  null,
+                      "Low12":  0,
+                      "High45":  0,
+                      "LpImages":  0
+                  },
+                  {
+                      "ASIN":  "B0GQSPC4RN",
+                      "Price":  14780,
+                      "MonthlyUnits":  28,
+                      "MonthlyRevenue":  413840,
+                      "StarsData":  5,
+                      "MarginPct":  78,
+                      "RankCircle":  264,
+                      "Reviews":  3,
+                      "AvgReviews":  5,
+                      "Low12":  0,
+                      "High45":  3,
+                      "LpImages":  7
+                  }
+              ],
+    "ExtraASINs":  [
+                       {
+                           "ASIN":  "B0G3X4329R",
+                           "Reviews":  22,
+                           "Avg":  4.64,
+                           "Low12":  0,
+                           "High45":  21,
+                           "Images":  0
+                       },
+                       {
+                           "ASIN":  "B0FH2837VS",
+                           "Reviews":  31,
+                           "Avg":  4.71,
+                           "Low12":  1,
+                           "High45":  29,
+                           "Images":  0
+                       }
+                   ],
+    "Summary":  {
+                    "TotalReviewRows":  112,
+                    "Low12Total":  3,
+                    "Low12Pct":  2.7,
+                    "MarketAvgFromReviews":  4.61,
+                    "LpImageZipAvg":  7.5
+                }
+}

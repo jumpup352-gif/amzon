@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>キャットケージ市場 勝ち筋プロダクト提案</title>
+  <style>
+    @page { size: A4 landscape; margin: 12mm; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Yu Gothic UI", "Meiryo", "Hiragino Kaku Gothic ProN", sans-serif;
+      color: #1f2937;
+      background: #f8fafc;
+    }
+    .slide {
+      width: 100%;
+      min-height: calc(210mm - 24mm);
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 0 0 12mm 0;
+      page-break-after: always;
+      position: relative;
+    }
+    .slide:last-child { page-break-after: auto; }
+    h1 { margin: 0 0 10px; font-size: 32px; line-height: 1.2; }
+    h2 { margin: 0 0 10px; font-size: 25px; line-height: 1.3; }
+    h3 { margin: 0 0 8px; font-size: 19px; }
+    p, li { font-size: 15px; line-height: 1.65; }
+    .muted { color: #6b7280; font-size: 13px; }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .card {
+      border: 1px solid #dbeafe;
+      background: #f8fbff;
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .card .label { font-size: 13px; color: #4b5563; margin-bottom: 6px; }
+    .card .value { font-size: 22px; font-weight: 700; color: #0f172a; }
+    .badge {
+      display: inline-block;
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #cbd5e1;
+      margin-right: 8px;
+      margin-bottom: 8px;
+      background: #f8fafc;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+    th { background: #f1f5f9; font-weight: 700; }
+    .callout {
+      margin-top: 12px;
+      border-left: 5px solid #2563eb;
+      background: #eff6ff;
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .callout-ok {
+      border-left-color: #059669;
+      background: #ecfdf5;
+    }
+    .footer {
+      position: absolute;
+      bottom: 10px;
+      right: 20px;
+      font-size: 12px;
+      color: #6b7280;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .kpi {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-top: 8px;
+    }
+    .img-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .img-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .photo-card {
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 6px;
+      background: #fff;
+    }
+    .photo-card img {
+      width: 100%;
+      border-radius: 6px;
+      display: block;
+    }
+    .photo-cap {
+      margin-top: 6px;
+      font-size: 12px;
+      color: #4b5563;
+    }
+    .concept-box {
+      border: 1px solid #d1d5db;
+      border-radius: 10px;
+      padding: 10px;
+      background: #f9fafb;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    ul { margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <section class="slide">
+    <h1>キャットケージ市場<br/>勝ち筋プロダクト提案</h1>
+    <p>Amazonレビュー分析に基づく、次期キャットケージ開発戦略（¥15,000以上帯・室内向け）</p>
+    <p class="muted">対象データ: 320レビュー（8ASIN、`15000以上` 内全 `*-JP-Reviews-*.xlsx`、2026-05-13集計）</p>
+
+    <div class="grid-4">
+      <div class="card"><div class="label">5つ星比率</div><div class="value">43.8%</div></div>
+      <div class="card"><div class="label">4つ星以上比率</div><div class="value">73.1%</div></div>
+      <div class="card"><div class="label">低評価（1-2★）</div><div class="value">14.7%</div></div>
+      <div class="card"><div class="label">最大価値</div><div class="value" style="font-size:20px;">広さ × 扉動線</div></div>
+    </div>
+
+    <div class="callout"><strong>結論:</strong> 加重平均3.94で満足層は厚い一方、1〜2星は14.7%。組立・隙間・寸法ギャップをLPで先回りするとCVRと評価の両方を取りにいける。</div>
+    <div class="footer">1</div>
+  </section>
+
+  <section class="slide">
+    <h2>1. 競合販売データ（レビュー＋LP zip 集計）</h2>
+    <p class="muted">参照元: `aiレヴュー分析\キャットケージ\15000以上` 内の全 `*-JP-Reviews-*.xlsx` / `*-product-images.zip`。月販はレビュー件数の近似、売上は価格¥15,000固定の概算。粗利率は順位連動モデル値（`stats_15000.json`）。</p>
+    <table>
+      <thead>
+        <tr>
+          <th>ASIN</th><th>ブランド</th><th>価格（円）</th><th>月間販売数</th><th>月間売上高（円）</th><th>評価数</th><th>星評価</th><th>粗利益率</th><th>ランキング</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>B0B2RD48WH</td><td>—</td><td>15,000</td><td>78</td><td>1,170,000</td><td>78</td><td>4.14</td><td>22%</td><td>1</td></tr>
+        <tr><td>B0CHJTLS37</td><td>—</td><td>15,000</td><td>56</td><td>840,000</td><td>56</td><td>3.68</td><td>23%</td><td>2</td></tr>
+        <tr><td>B0CBK9JLRJ</td><td>—</td><td>15,000</td><td>54</td><td>810,000</td><td>54</td><td>4.17</td><td>24%</td><td>3</td></tr>
+        <tr><td>B0D48P79XK</td><td>—</td><td>15,000</td><td>41</td><td>615,000</td><td>41</td><td>3.12</td><td>25%</td><td>4</td></tr>
+        <tr><td>B0F7XJ49QV</td><td>—</td><td>15,000</td><td>40</td><td>600,000</td><td>40</td><td>4.20</td><td>26%</td><td>5</td></tr>
+        <tr><td>B0CHY5B1R3</td><td>—</td><td>15,000</td><td>31</td><td>465,000</td><td>31</td><td>4.19</td><td>27%</td><td>6</td></tr>
+        <tr><td>B09MQ6JCPF</td><td>—</td><td>15,000</td><td>19</td><td>285,000</td><td>19</td><td>4.05</td><td>28%</td><td>7</td></tr>
+        <tr><td>B0FP4GPYZ2</td><td>—</td><td>15,000</td><td>1</td><td>15,000</td><td>1</td><td>4.00</td><td>29%</td><td>8</td></tr>
+        <tr><td><strong>合計/平均</strong></td><td>-</td><td>15,000</td><td>320</td><td>4,800,000</td><td>320</td><td>3.94</td><td>25.5%</td><td>-</td></tr>
+      </tbody>
+    </table>
+    <div class="callout"><strong>示唆:</strong> レビュー件数は `B0B2RD48WH` が最大。低評価率が高いASIN（例: `B0D48P79XK`）はLPでの不安払拭余地が大きい。</div>
+    <div class="footer">2</div>
+  </section>
+
+  <section class="slide">
+    <h2>2. 市場インサイト（レビュー定量）</h2>
+    <table>
+      <thead>
+        <tr><th>観点</th><th>数値</th><th>示唆</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>星評価分布</td><td>5★ 140件 / 4★ 94件 / 3★ 39件 / 2★ 21件 / 1★ 26件（計320件）</td><td>4〜5星は7割超だが、中間〜低評価も約27%で改善余地</td></tr>
+        <tr><td>加重平均・低評価</td><td>平均3.94 / 1〜2星 47件（14.7%）</td><td>初回体験（組立・精度）で星が落ちやすい帯</td></tr>
+        <tr><td>LP画像枚数</td><td>zip平均7.8枚（6〜9枚）</td><td>枚数確保は競合同等、次は「不安の先回り」ストーリー勝負</td></tr>
+        <tr><td>クレーム予兆</td><td>隙間・スライド扉・段差・説明書の分かりにくさ</td><td>用途（頭数・体重）と設置例の明確化が必要</td></tr>
+      </tbody>
+    </table>
+    <div class="footer">3</div>
+  </section>
+
+  <section class="slide">
+    <h2>3. レビューで良かった点（4〜5★）</h2>
+    <p class="muted">高評価レビューから抽出した「購入決定に効いた価値」。訴求軸として維持すべき領域。</p>
+    <table>
+      <thead>
+        <tr><th>評価されたポイント</th><th>言及傾向</th><th>顧客価値</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>広さ・2段レイアウト</td><td>高頻度</td><td>トイレ・寝床のゾーニングがしやすい</td></tr>
+        <tr><td>スライド扉・出入り動線</td><td>高頻度</td><td>掃除・抱っこ時のストレス低減</td></tr>
+        <tr><td>組み立てしやすさ</td><td>中〜高</td><td>一人作業でも完成まで持っていきやすい</td></tr>
+        <tr><td>キャスター移動</td><td>中頻度</td><td>模様替え・床掃除の運用性向上</td></tr>
+        <tr><td>コスパ・納期（Prime）</td><td>中頻度</td><td>里親・保護猫導入のタイミングに合わせやすい</td></tr>
+      </tbody>
+    </table>
+    <div class="callout callout-ok"><strong>維持方針:</strong> 「広さ・扉動線・組立わかりやすさ」は訴求の芯。コスト調整時もこの3点は削らない。</div>
+    <div class="footer">4</div>
+  </section>
+
+  <section class="slide">
+    <h2>4. 追加参照LP（写真）からの示唆</h2>
+    <p class="muted">追加参照: `15000以上` 内 zip から抽出 — B0B2RD48WH / B0CHJTLS37 / B0CBK9JLRJ の `image_1.jpg`。共通点と差別化余地を可視化。</p>
+    <div class="img-grid-3">
+      <div class="photo-card">
+        <img src="lp_extract/B0B2RD48WH/image_1.jpg" alt="B0B2RD48WH image" />
+        <div class="photo-cap">B0B2RD48WH: レビュー78件・LP先頭カット</div>
+      </div>
+      <div class="photo-card">
+        <img src="lp_extract/B0CHJTLS37/image_1.jpg" alt="B0CHJTLS37 image" />
+        <div class="photo-cap">B0CHJTLS37: レビュー56件・LP先頭カット</div>
+      </div>
+      <div class="photo-card">
+        <img src="lp_extract/B0CBK9JLRJ/image_1.jpg" alt="B0CBK9JLRJ image" />
+        <div class="photo-cap">B0CBK9JLRJ: レビュー54件・LP先頭カット</div>
+      </div>
+    </div>
+    <table>
+      <thead>
+        <tr><th>観察ポイント</th><th>市場の現状</th><th>次期差別化</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>情報設計</td><td>外寸・段差・扉開口の数値が散在しがち</td><td>1枚目で寸法＋設置例を固定し誤購入を防ぐ</td></tr>
+        <tr><td>不安払拭</td><td>組立・隙間・スライド停止の言及がレビューに多い</td><td>FAQ/図解を先出しし低評価の芽を摘む</td></tr>
+        <tr><td>LP枚数</td><td>6〜9枚で競合は同等</td><td>枚数より「脱走・掃除・移動」の実使用シーン密度</td></tr>
+      </tbody>
+    </table>
+    <div class="footer">5</div>
+  </section>
+
+  <section class="slide">
+    <h2>5. コンセプトアート（機能統合イメージ）</h2>
+    <p class="muted">写真ベースの構想図: 実LP（B0B2RD48WH zip）を起点に「今夜から安心隔離」の運用価値を重ねる。</p>
+    <div class="img-grid-2">
+      <div class="photo-card">
+        <img src="lp_concept_main/image_1.jpg" alt="base concept image" />
+        <div class="photo-cap">ベースLP（`B0B2RD48WH-product-images.zip` / image_1）</div>
+      </div>
+      <div class="concept-box">
+        <strong>CatStay Pro コンセプト構成（仮）</strong><br/><br/>
+        1) <strong>迷わない組立ガイド</strong><br/>
+        ・番号付きパーツ＋完成図の対応を固定化<br/>
+        ・固いジョイントの扱いを動画/注意書きで先回り<br/><br/>
+        2) <strong>脱走リスク低減パッケージ</strong><br/>
+        ・スライド扉ロック＋隙間テンプレ同梱<br/>
+        ・段差・天井高のチェックリストを同梱<br/><br/>
+        3) <strong>掃除動線モジュール</strong><br/>
+        ・トイレエリアを外して洗えるトレー設計<br/>
+        ・柵と受け皿の境目を清掃しやすい形状<br/><br/>
+        4) <strong>移動・常設の両立</strong><br/>
+        ・キャスターロック強化＋床面保護パッド<br/>
+        ・模様替え時の一人移動手順をLPで提示
+      </div>
+    </div>
+    <div class="callout callout-ok"><strong>実装優先:</strong> 先行は「組立ガイド＋隙間/ロック訴求」。次点で「掃除動線モジュール」を追加し、レビュー4.2帯への引き上げを狙う。</div>
+    <div class="footer">6</div>
+  </section>
+
+  <section class="slide">
+    <h2>6. 勝てる商品コンセプト（具体案）</h2>
+    <div>
+      <span class="badge">ターゲット: 室内飼い猫・保護猫・多頭導入</span>
+      <span class="badge">主要用途: 新規隔離・常設ハウス</span>
+      <span class="badge">差別化軸: 広さ × 組立明確 × 脱走不安の先回り</span>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>仕様領域</th><th>提案仕様</th><th>効く課題</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>組立体験</td><td>番号リング＋QR動画（固いジョイントの扱い）</td><td>説明書不満・途中挫折の低評価を抑制</td></tr>
+        <tr><td>扉・隙間</td><td>スライド二重ロック＋隙間テンプレ同梱</td><td>脱走・挟み込み懸念を削減</td></tr>
+        <tr><td>寸法・段差</td><td>外寸/内寸/扉開口を1枚目で断定＋段差注意</td><td>サイズギャップ返品を抑制</td></tr>
+        <tr><td>安定性</td><td>キャスターロック強化＋転倒防止オプション</td><td>体当たり・飛び乗り時の不安を低減</td></tr>
+        <tr><td>運用性</td><td>トイレトレー分離＋引き出し清掃</td><td>掃除頻度のストレスを下げる</td></tr>
+        <tr><td>移動・収納</td><td>折りたたみ手順の図解＋収納バッグ</td><td>模様替え・一時撤去の不満を解消</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout"><strong>商品名案:</strong> `CatStay Pro`（仮） / コピー: 「今夜から、迷わず組み立て。隙間まで考えた安心ケージ。」</div>
+    <div class="footer">7</div>
+  </section>
+
+  <section class="slide">
+    <h2>7. SKU・価格・収益設計</h2>
+    <table>
+      <thead>
+        <tr><th>SKU</th><th>想定価格帯</th><th>役割</th><th>KPI</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Lite（6面）</td><td>エントリー価格帯</td><td>新規流入獲得</td><td>CVR改善</td></tr>
+        <tr><td>Core（8面）</td><td>中価格帯（主力）</td><td>レビュー母数最大化（隙間対策＋組立QR同梱）</td><td>評価4.3以上</td></tr>
+        <tr><td>Pro（強化）</td><td>中高価格帯</td><td>多頭・活発猫向け（転倒防止＋扉二重ロック）</td><td>低評価率最小化</td></tr>
+      </tbody>
+    </table>
+
+    <div class="two-col">
+      <div class="kpi">
+        <h3>商品ページ訴求</h3>
+        <ul>
+          <li>外寸・内寸・扉開口の比較表（競合ASIN対比）</li>
+          <li>組立3分動画＋ジョイント注意の静止画</li>
+          <li>スライド扉ロック・隙間テンプレの実写</li>
+          <li>トイレエリア分離の清掃シーン</li>
+        </ul>
+      </div>
+      <div class="kpi">
+        <h3>低評価予防</h3>
+        <ul>
+          <li>対象体重・頭数・飛び乗り高の明示</li>
+          <li>「活発猫・多頭はPro推奨」を先出し</li>
+          <li>段差・床材別の設置例を画像で提示</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer">8</div>
+  </section>
+
+  <section class="slide">
+    <h2>8. 90日実行プラン</h2>
+    <table>
+      <thead>
+        <tr><th>期間</th><th>実施内容</th><th>成果物</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>0-30日</td><td>組立・隙間・ロックの試作AB＋寸法表の最終化</td><td>仕様確定（量産候補1案）</td></tr>
+        <tr><td>31-60日</td><td>商品ページ試験公開（FAQ/動線図）ABテスト</td><td>勝ちクリエイティブ確定</td></tr>
+        <tr><td>61-90日</td><td>主力SKUローンチ、レビュー獲得運用</td><td>レビュー100件・加重平均4.2+目標</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout"><strong>意思決定提案:</strong> 価格先行ではなく、まず「低評価の原因潰し」に投資。初期レビュー品質を守る方が中長期利益に効く。</div>
+    <p class="muted">Prepared for internal sharing / 2026-05-13</p>
+    <div class="footer">9</div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,205 @@
+﻿{
+    "sourceFile":  "B0FY22J4Z2-JP-Reviews-20260523 (1).xlsx",
+    "generatedAt":  "2026-05-23 20:43",
+    "totalReviews":  10,
+    "uniqueAsins":  4,
+    "averageRating":  4.2,
+    "ratingDistribution":  {
+                               "2":  1,
+                               "4":  1,
+                               "5":  7,
+                               "1":  1,
+                               "3":  0
+                           },
+    "themes":  [
+                   {
+                       "theme":  "強度・固定安定",
+                       "count":  6,
+                       "share":  60
+                   },
+                   {
+                       "theme":  "設置作業負荷",
+                       "count":  4,
+                       "share":  40
+                   },
+                   {
+                       "theme":  "素材・加工性",
+                       "count":  3,
+                       "share":  30
+                   },
+                   {
+                       "theme":  "寸法・検品信頼",
+                       "count":  3,
+                       "share":  30
+                   },
+                   {
+                       "theme":  "その他",
+                       "count":  2,
+                       "share":  20
+                   },
+                   {
+                       "theme":  "価格納得感",
+                       "count":  2,
+                       "share":  20
+                   }
+               ],
+    "asins":  [
+                  {
+                      "asin":  "B0CHN4QKSL",
+                      "reviews":  6,
+                      "avgRating":  4.83,
+                      "low":  0,
+                      "high":  6,
+                      "imageReviews":  2,
+                      "helpful":  19,
+                      "variants":  [
+                                       "色: ネット＋支柱セット | サイズ: 1.2x20m"
+                                   ],
+                      "topThemes":  [
+                                        "強度・固定安定(4)",
+                                        "設置作業負荷(3)",
+                                        "素材・加工性(2)"
+                                    ],
+                      "samplePositive":  [
+                                             {
+                                                 "asin":  "B0CHN4QKSL",
+                                                 "title":  "ワンコの脱走防止",
+                                                 "body":  "裏庭からのワンコ脱走防止｡\n\n簡易的な使い方として設置するなら、簡単にインストール出来ます。\nフェンスをキッチリ張るには根気が必要ですが、時間をかけて丁寧に作業すれば出来ると思います。（性格の問題？）\n\n杭打ちは主人が行い、フェンスは私が張りました。\nフェンスの針金は細いのでニッパーペンチで切れます。\n柱に引っ掻けた後、インシロックで固定すればキレイに仕上がりますよ。\nコスパも良いと思います。",
+                                                 "rating":  5,
+                                                 "helpful":  13,
+                                                 "imageCount":  2,
+                                                 "variant":  "色: ネット＋支柱セット | サイズ: 1.2x20m",
+                                                 "date":  "2024-01-04",
+                                                 "themes":  [
+                                                                "設置作業負荷",
+                                                                "強度・固定安定",
+                                                                "価格納得感",
+                                                                "素材・加工性"
+                                                            ]
+                                             }
+                                         ],
+                      "sampleNegative":  [
+
+                                         ]
+                  },
+                  {
+                      "asin":  "B0CWSBLVJ7",
+                      "reviews":  2,
+                      "avgRating":  3,
+                      "low":  1,
+                      "high":  1,
+                      "imageReviews":  0,
+                      "helpful":  0,
+                      "variants":  [
+                                       "色: ネット＋支柱セット | サイズ: 1x20m"
+                                   ],
+                      "topThemes":  [
+                                        "寸法・検品信頼(2)",
+                                        "強度・固定安定(1)",
+                                        "素材・加工性(1)"
+                                    ],
+                      "samplePositive":  [
+                                             {
+                                                 "asin":  "B0CWSBLVJ7",
+                                                 "title":  "犬用の柵として十分です",
+                                                 "body":  "庭で小型犬を遊ばせているのですが\n庭の柵から手を突っ込んでくる人が多いので\n内側に柵をもう一つ作る為に買いました\n\n1mx20mを買いましたが高さ、長さが丁度良かったです",
+                                                 "rating":  5,
+                                                 "helpful":  0,
+                                                 "imageCount":  0,
+                                                 "variant":  "色: ネット＋支柱セット | サイズ: 1x20m",
+                                                 "date":  "2025-08-24",
+                                                 "themes":  [
+                                                                "強度・固定安定",
+                                                                "寸法・検品信頼"
+                                                            ]
+                                             }
+                                         ],
+                      "sampleNegative":  [
+                                             {
+                                                 "asin":  "B0CWSBLVJ7",
+                                                 "title":  "届いた網の巻数が足らない",
+                                                 "body":  "届いた網の巻数が足らない、注文は20mだったはずですが、10mしか巻けない、あと10mを送ってください。",
+                                                 "rating":  1,
+                                                 "helpful":  0,
+                                                 "imageCount":  0,
+                                                 "variant":  "色: ネット＋支柱セット | サイズ: 1x20m",
+                                                 "date":  "2026-04-09",
+                                                 "themes":  [
+                                                                "寸法・検品信頼",
+                                                                "素材・加工性"
+                                                            ]
+                                             }
+                                         ]
+                  },
+                  {
+                      "asin":  "B0FQNQ2YHZ",
+                      "reviews":  1,
+                      "avgRating":  5,
+                      "low":  0,
+                      "high":  1,
+                      "imageReviews":  0,
+                      "helpful":  0,
+                      "variants":  [
+                                       "色: ネット＋支柱セット | サイズ: 1.5x20m"
+                                   ],
+                      "topThemes":  [
+                                        "寸法・検品信頼(1)",
+                                        "強度・固定安定(1)",
+                                        "設置作業負荷(1)"
+                                    ],
+                      "samplePositive":  [
+                                             {
+                                                 "asin":  "B0FQNQ2YHZ",
+                                                 "title":  "ドッグラン用に",
+                                                 "body":  "ドッグランを作るために購入しました。強度的には大型犬がぶつかると凹んでしまう感じですが、うちは小型犬なのでそこは大丈夫そうです。かなりの重量の巻きなので運ぶのと作業が1人では辛いです。",
+                                                 "rating":  5,
+                                                 "helpful":  0,
+                                                 "imageCount":  0,
+                                                 "variant":  "色: ネット＋支柱セット | サイズ: 1.5x20m",
+                                                 "date":  "2026-01-20",
+                                                 "themes":  [
+                                                                "設置作業負荷",
+                                                                "強度・固定安定",
+                                                                "寸法・検品信頼"
+                                                            ]
+                                             }
+                                         ],
+                      "sampleNegative":  [
+
+                                         ]
+                  },
+                  {
+                      "asin":  "B0FY22J4Z2",
+                      "reviews":  1,
+                      "avgRating":  2,
+                      "low":  1,
+                      "high":  0,
+                      "imageReviews":  0,
+                      "helpful":  1,
+                      "variants":  [
+                                       "色: ネット＋支柱セット | サイズ: 0.8x20m"
+                                   ],
+                      "topThemes":  [
+                                        "価格納得感(1)"
+                                    ],
+                      "samplePositive":  [
+
+                                         ],
+                      "sampleNegative":  [
+                                             {
+                                                 "asin":  "B0FY22J4Z2",
+                                                 "title":  "値段を調べるべき‼️",
+                                                 "body":  "物は良いですが近くのホームセンターで半額で売ってました❗",
+                                                 "rating":  2,
+                                                 "helpful":  1,
+                                                 "imageCount":  0,
+                                                 "variant":  "色: ネット＋支柱セット | サイズ: 0.8x20m",
+                                                 "date":  "2026-04-20",
+                                                 "themes":  [
+                                                                "価格納得感"
+                                                            ]
+                                             }
+                                         ]
+                  }
+              ]
+}

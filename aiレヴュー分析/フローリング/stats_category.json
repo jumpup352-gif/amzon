@@ -1,0 +1,47 @@
+{
+  "Generated": "2026-05-15 10:46",
+  "Category": "フローリング",
+  "Summary": {
+    "TotalReviews": 458,
+    "MarketAvg": 4.13,
+    "Low12Pct": 12.9
+  },
+  "Rows": [
+    {
+      "ASIN": "B0C27G9P3T",
+      "Reviews": 168,
+      "Avg": "4.18",
+      "Images": 0
+    },
+    {
+      "ASIN": "B09Y2SKCQX",
+      "Reviews": 153,
+      "Avg": "4.18",
+      "Images": 0
+    },
+    {
+      "ASIN": "B075XNTZ2F",
+      "Reviews": 85,
+      "Avg": "4.02",
+      "Images": 0
+    },
+    {
+      "ASIN": "B0F6BFT66Q",
+      "Reviews": 38,
+      "Avg": "3.95",
+      "Images": 0
+    },
+    {
+      "ASIN": "B0D7BPCY6X",
+      "Reviews": 10,
+      "Avg": "4.4",
+      "Images": 0
+    },
+    {
+      "ASIN": "B0G1RH4PCX",
+      "Reviews": 4,
+      "Avg": "4",
+      "Images": 0
+    }
+  ]
+}

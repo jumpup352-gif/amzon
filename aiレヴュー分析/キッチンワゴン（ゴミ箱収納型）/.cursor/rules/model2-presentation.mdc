@@ -1,0 +1,31 @@
+---
+description: キッチンワゴン（ゴミ箱収納型）— モデル2プレゼン（11ページ・Arc+）
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+# トリガー
+
+ユーザーが **「プレゼン資料を作って」**（同趣旨）→ **確認なしで** 本ワークスペース内で完結。
+
+## 優先順位
+
+1. 本フォルダの `claude.md`（第1部＝判断、第2部＝手順）
+2. `presentation_model2.html`（11ページ・`<style>` 改変禁止）
+3. **上記がリポジトリ共通の9ページ・ペットサークル型ルールより優先**
+
+## 実行
+
+```powershell
+cd "C:\Users\Me\Desktop\amzom\aiレヴュー分析\キッチンワゴン（ゴミ箱収納型）"
+.\build_model2_presentation.ps1
+```
+
+- プロダクト: **LUMO FRAME Arc+**（SwitchBay+ / 2WAY / 22ページは禁止）
+- 出力: `presentation.html`, `キッチンワゴン（ゴミ箱収納型）_プレゼン資料.pdf`
+- 正本: `モデル2.pdf`（無ければ `presentation_model2.html`）
+
+## 画像
+
+`images_lp/image_1.png`, `image_2.png` — 無ければ `claude.md` 第2部のプロンプトで生成。

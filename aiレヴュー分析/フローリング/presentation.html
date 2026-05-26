@@ -1,0 +1,182 @@
+﻿<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>フローリング 競合分析レポート</title>
+  <style>
+    @page { size: A4 landscape; margin: 12mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", "Yu Gothic UI", sans-serif; background: #f3f6fb; color: #1f2937; }
+    .page { background: #fff; border: 1px solid #dbe3f0; border-radius: 12px; padding: 18px 22px 28px; min-height: 185mm; margin: 0 0 12mm; page-break-after: always; position: relative; overflow: hidden; }
+    .page:last-child { page-break-after: auto; }
+    .page.cover { background: linear-gradient(135deg, #0f172a, #1e3a5f); color: #fff; display: flex; flex-direction: column; justify-content: center; }
+    .chapter { color: #2563eb; font-size: 14px; font-weight: 700; letter-spacing: .04em; margin-bottom: 8px; }
+    .cover .chapter { color: #93c5fd; font-size: 16px; }
+    h1 { font-size: 38px; line-height: 1.18; margin: 0 0 18px; }
+    h2 { font-size: 27px; line-height: 1.25; margin: 0 0 12px; color: #0f172a; }
+    h3 { font-size: 18px; margin: 0 0 8px; color: #111827; }
+    p, li { font-size: 14px; line-height: 1.62; }
+    .cover p { font-size: 16px; color: #dbeafe; max-width: 780px; }
+    .muted { color: #64748b; font-size: 12px; }
+    .grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .card { border: 1px solid #dbeafe; background: #f8fbff; border-radius: 12px; padding: 13px; }
+    .big { display: block; color: #0f172a; font-size: 29px; font-weight: 800; margin-bottom: 4px; }
+    .chip { display: inline-block; border-radius: 999px; padding: 5px 10px; margin: 0 7px 8px 0; font-size: 13px; border: 1px solid #d6deea; background: #f8fafc; }
+    .chip.ok { background: #ecfdf5; border-color: #bbf7d0; color: #065f46; }
+    .chip.bad { background: #fef2f2; border-color: #fecaca; color: #991b1b; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 12.5px; }
+    th, td { border: 1px solid #d6deea; padding: 7px 8px; text-align: left; vertical-align: top; }
+    th { background: #edf3ff; font-weight: 700; color: #1e3a5f; }
+    .concept { display: grid; grid-template-columns: 1.12fr 1fr 1fr; gap: 13px; align-items: stretch; }
+    .photo { border: 1px solid #d6deea; border-radius: 14px; overflow: hidden; background: #f8fafc; min-height: 255px; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .mock { border: 2px dashed #93c5fd; border-radius: 14px; background: #eff6ff; padding: 14px; min-height: 255px; }
+    .callout { border-left: 5px solid #2563eb; background: #eff6ff; padding: 10px 12px; border-radius: 8px; margin-top: 12px; font-size: 14px; }
+    .footer { position: absolute; right: 22px; bottom: 10px; color: #64748b; font-size: 12px; }
+    .cover .footer { color: #bfdbfe; }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+  </style>
+</head>
+<body>
+  <section class="page cover">
+    <div class="chapter">フローリング / 競合分析レポート</div>
+    <h1>市場戦略プレゼンテーション</h1>
+    <p>販売データ、ASIN別レビュー、検索キーワードを統合し、貼るフローリング・床シート市場で勝つための商品改善と訴求方針を整理。</p>
+    <p class="muted">データソース: amazon flooring data.xlsx / *-JP-Reviews-*.xlsx / ReverseASIN-JP-B0DX1KF1H6-Last-30-days.xlsx</p>
+    <p>生成日: 2026年5月22日</p>
+    <div class="footer">Page 1 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">1. 競合販売データ比較表</div>
+    <h2>売上上位は「高単価×月販」のバランスで分かれる</h2>
+    <table>
+      <thead><tr><th>ASIN / ブランド</th><th>商品</th><th>価格</th><th>月販</th><th>推定月売上</th><th>ランキング</th><th>CTR</th><th>CVR</th></tr></thead>
+      <tbody>
+        <tr><td><strong>B09Y2SKCQX</strong><br><span class='muted'>rugrea（ラグリエ）</span></td><td>ラグリエ フロアマット 木目 江戸間6畳</td><td>¥16,800</td><td>489</td><td>¥8,215,200</td><td>32</td><td>2.62%</td><td>7.04%</td></tr>
+<tr><td><strong>B0C27G9P3T</strong><br><span class='muted'>Lareko</span></td><td>Lareko 防水セルフ接着ビニル木目フロアタイル 72枚/6.3畳</td><td>¥12,539</td><td>581</td><td>¥7,285,159</td><td>52</td><td></td><td></td></tr>
+<tr><td><strong>B0D2HDBTTV</strong><br><span class='muted'>Lareko</span></td><td>Lareko 木目床タイル 自己接着DIY</td><td>¥27,612</td><td>153</td><td>¥4,224,636</td><td>59</td><td>0.82%</td><td>3.62%</td></tr>
+<tr><td><strong>B0G1RH4PCX</strong><br><span class='muted'>AetherTech</span></td><td>AetherTech フロアシート 2m幅 特厚2.0mm</td><td>¥13,580</td><td>82</td><td>¥1,113,560</td><td>1</td><td>0.44%</td><td>0.95%</td></tr>
+<tr><td><strong>不明</strong><br><span class='muted'>QD-SGMP</span></td><td>QD-SGMP フリーカットフロアタイル 200x300cm</td><td>¥10,439</td><td>76</td><td>¥881,524</td><td>37</td><td></td><td></td></tr>
+<tr><td><strong>B0F6BFT66Q</strong><br><span class='muted'>QD-BYM</span></td><td>QD-BYM フローリングマット 江戸間6畳</td><td>¥10,680</td><td>82</td><td>¥875,760</td><td>20</td><td>0.44%</td><td>0.75%</td></tr>
+
+      </tbody>
+    </table>
+    <div class="callout">トップ売上候補は <strong>B09Y2SKCQX</strong>。価格だけでなく、レビュー蓄積と設置イメージの明確さが販売効率を左右している。</div>
+    <div class="footer">Page 2 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">2. 市場インサイト</div>
+    <h2>平均評価は高いが、失点は施工後の不安に集中</h2>
+    <div class="grid2">
+      <div class="card"><span class="big">458</span><h3>レビュー母数</h3><p>6 ASIN合計。購入後の施工体験・耐久不安がレビュー上で見えやすい市場。</p></div>
+      <div class="card"><span class="big">4.13</span><h3>市場平均評価</h3><p>基礎満足は一定水準。高評価は「簡単・見た目・掃除性」に寄る。</p></div>
+      <div class="card"><span class="big">12.9%</span><h3>1〜2★比率</h3><p>低評価は剥がれ、浮き、色違い、粘着力、薄さへの不満が中心。</p></div>
+      <div class="card"><span class="big">77.5%</span><h3>4〜5★比率</h3><p>施工が成功したユーザーは満足度が高く、Before/After訴求と相性が良い。</p></div>
+    </div>
+    <div class="footer">Page 3 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">3. レビュー集計</div>
+    <h2>不満は「剥がれ・浮き・色差」、好評は「簡単・きれい」</h2>
+    <p><strong>好評頻出:</strong> <span class='chip ok'>簡単 <b>78</b></span><span class='chip ok'>カット <b>60</b></span><span class='chip ok'>満足 <b>46</b></span><span class='chip ok'>しっかり <b>37</b></span><span class='chip ok'>厚 <b>28</b></span><span class='chip ok'>見た目 <b>22</b></span><span class='chip ok'>賃貸 <b>22</b></span><span class='chip ok'>掃除 <b>19</b></span></p>
+    <p><strong>不満頻出:</strong> <span class='chip bad'>色 <b>61</b></span><span class='chip bad'>剥が <b>31</b></span><span class='chip bad'>滑 <b>30</b></span><span class='chip bad'>違 <b>28</b></span><span class='chip bad'>粘着 <b>26</b></span><span class='chip bad'>薄 <b>24</b></span><span class='chip bad'>傷 <b>23</b></span><span class='chip bad'>隙間 <b>16</b></span></p>
+    <table>
+      <thead><tr><th>ASIN</th><th>件数</th><th>平均</th><th>1〜2★</th><th>4〜5★</th><th>画像投稿数</th></tr></thead>
+      <tbody>
+        <tr><td><strong>B0C27G9P3T</strong></td><td>168</td><td>4.18</td><td>21 / 12.5%</td><td>134 / 79.8%</td><td>81</td></tr>
+<tr><td><strong>B09Y2SKCQX</strong></td><td>153</td><td>4.18</td><td>18 / 11.8%</td><td>119 / 77.8%</td><td>39</td></tr>
+<tr><td><strong>B075XNTZ2F</strong></td><td>85</td><td>4.02</td><td>13 / 15.3%</td><td>64 / 75.3%</td><td>23</td></tr>
+<tr><td><strong>B0F6BFT66Q</strong></td><td>38</td><td>3.95</td><td>5 / 13.2%</td><td>27 / 71.1%</td><td>9</td></tr>
+<tr><td><strong>B0D7BPCY6X</strong></td><td>10</td><td>4.4</td><td>1 / 10%</td><td>8 / 80%</td><td>4</td></tr>
+<tr><td><strong>B0G1RH4PCX</strong></td><td>4</td><td>4</td><td>1 / 25%</td><td>3 / 75%</td><td>1</td></tr>
+
+      </tbody>
+    </table>
+    <div class="callout">要点: 既存競合は「木目・防水・簡単施工」に寄りがち。勝つには、火まわり・賃貸退去・床暖房・ペット傷など、購入後の怖さを仕様で解決する必要がある。</div>
+    <div class="footer">Page 4 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">4. LP画像からの示唆</div>
+    <h2>LP画像から読み取れる示唆</h2>
+    <div class="grid2">
+      <div class="card"><h3>市場の定番訴求</h3><ul><li>木目・大理石などの柄バリエーション</li><li>防水、防汚、掃除しやすさ</li><li>ハサミやカッターでDIYできる簡単施工</li><li>賃貸でも雰囲気を変えられるBefore/After</li></ul></div>
+      <div class="card"><h3>差別化余地</h3><ul><li>キッチン周りでも訴求できる準不燃/防炎グレード</li><li>退去時に原状回復しやすい貼り直し粘着</li><li>床暖房・日当たりで反りにくい耐熱コア</li><li>ペットの爪傷と滑りを抑える表面層</li></ul></div>
+    </div>
+    <div class="callout">LPは「貼ればきれい」では弱い。防火試験、貼り直し回数、床暖房可否、傷つきにくさなど、比較表で競合が即答できない仕様を前面化する。</div>
+    <div class="footer">Page 5 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">5. コンセプト</div>
+    <h2>FireRetry Floor：防火・貼り直し・耐熱で選ぶ床リメイク</h2>
+    <div class="concept">
+      <div class="photo"><img src="./images_lp/image_1.svg" alt="フローリング商品コンセプト"></div>
+      <div class="card"><h3>主力仕様</h3><ul><li>準不燃/防炎グレードの表面層</li><li>3回程度の貼り直しを想定した微粘着層</li><li>床暖房・直射日光に配慮した耐熱コア</li><li>ペット爪傷・滑りを抑えるエンボス加工</li></ul></div>
+      <div class="mock"><h3>LPで証明すること</h3><p>1. 防火/防炎の試験結果・適用範囲</p><p>2. 貼り直し後の粘着力比較</p><p>3. 熱による反り・収縮の比較</p><p>4. ペット滑り/傷の使用シーン</p></div>
+    </div>
+    <div class="footer">Page 6 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">6. 差別化提案</div>
+    <h2>競合との差は「誰でも言える便利さ」ではなく規格・素材で作る</h2>
+    <table>
+      <thead><tr><th>領域</th><th>競合の主訴求</th><th>提案仕様・表現</th><th>期待効果</th></tr></thead>
+      <tbody>
+        <tr><td>防火・防炎</td><td>防水/防汚までが中心</td><td>準不燃相当または防炎性能を取得・明記。キッチン周り需要を狙う</td><td>高単価化しやすく、競合比較で強い理由になる</td></tr>
+        <tr><td>貼り直し</td><td>強粘着 or 置くだけ</td><td>貼って剥がせる微粘着層。施工30分以内は再調整可能など条件を明記</td><td>賃貸・初心者の失敗リスクを下げ、購入ハードルを下げる</td></tr>
+        <tr><td>熱変形対策</td><td>日当たり/床暖房の説明が弱い</td><td>耐熱コア、床暖房対応範囲、直射日光での反り比較を提示</td><td>浮き・反り・変形レビューを商品仕様で先回り</td></tr>
+        <tr><td>ペット対応</td><td>掃除しやすい程度</td><td>爪傷に強いUVコート、防滑エンボス、消臭/抗菌表面をセット化</td><td>犬猫家庭に明確な選ぶ理由を作れる</td></tr>
+        <tr><td>原状回復</td><td>賃貸OKの曖昧表現</td><td>糊残りしにくい剥離層、専用リムーバー同梱、下地NG表を明記</td><td>退去不安を解消し、レビュー低評価を減らす</td></tr>
+      </tbody>
+    </table>
+    <p class="callout">結論: 次の商品は「おしゃれ・防水・簡単」では弱い。準不燃/防炎、貼り直し可能、床暖房対応、ペット耐傷防滑のように、仕様名だけで比較優位が伝わる機能を軸にする。</p>
+    <div class="footer">Page 7 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">付録A</div>
+    <h2>検索キーワードと需要の読み取り</h2>
+    <div class="grid2">
+      <div class="card"><span class="big">9</span><h3>販売データ行数</h3><p>価格帯と月販の分布から、単価を上げるには施工安心の付加価値が必要。</p></div>
+      <div class="card"><span class="big">6</span><h3>レビュー対象ASIN</h3><p>評価差は大きくないため、低評価率の抑制が相対優位につながる。</p></div>
+    </div>
+    <table>
+      <thead><tr><th>キーワード</th><th>シェア</th><th>検索量</th><th>順位情報</th></tr></thead>
+      <tbody>
+        <tr><td>フェイクグリーン 大型</td><td>47.74%</td><td>1,405 </td><td>60 </td></tr>
+<tr><td>観葉植物 大型</td><td>22.49%</td><td>662 </td><td>53 </td></tr>
+<tr><td>フェイクグリーン</td><td>17.98%</td><td>529 </td><td>105 </td></tr>
+<tr><td>パキラ</td><td>6.49%</td><td>191 </td><td>118 </td></tr>
+<tr><td>観葉植物</td><td>5.31%</td><td>156 </td><td>上位3ページはランキングなし</td></tr>
+<tr><td>造花</td><td>0.00%</td><td>0 </td><td>上位3ページはランキングなし</td></tr>
+<tr><td>パキラ 観葉植物 本物</td><td>0.00%</td><td>0 </td><td>175 </td></tr>
+<tr><td>光触媒</td><td>0.00%</td><td>0 </td><td>上位3ページはランキングなし</td></tr>
+<tr><td>観葉植物 フェイク 大型</td><td>0.00%</td><td>0 </td><td>49 </td></tr>
+<tr><td>マットレス 180cm</td><td>0.00%</td><td>0 </td><td>41 </td></tr>
+<tr><td>フェイクグリーン 屋外対応 大型</td><td>0.00%</td><td>0 </td><td>25 </td></tr>
+
+      </tbody>
+    </table>
+    <div class="footer">Page 8 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">付録B</div>
+    <h2>データソース・再集計スクリプト</h2>
+    <div class="grid2">
+      <div class="card"><h3>入力データ</h3><ul><li>amazon flooring data.xlsx</li><li>B075XNTZ2F / B09Y2SKCQX / B0C27G9P3T / B0D7BPCY6X / B0F6BFT66Q / B0G1RH4PCX レビューExcel</li><li>ReverseASIN-JP-B0DX1KF1H6-Last-30-days.xlsx</li></ul></div>
+      <div class="card"><h3>生成ファイル</h3><ul><li>build_flooring_stats.ps1</li><li>stats_flooring.json</li><li>presentation.html</li><li>フローリング_プレゼン資料.pdf</li></ul></div>
+    </div>
+    <p class="callout">再集計時は同フォルダで <strong>powershell -ExecutionPolicy Bypass -File .\build_flooring_stats.ps1</strong> を実行。Excelファイルを読み直してHTMLとPDFを更新する。</p>
+    <div class="footer">Page 9 / 9</div>
+  </section>
+</body>
+</html>

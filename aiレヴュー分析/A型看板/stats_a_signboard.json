@@ -1,0 +1,263 @@
+﻿{
+    "Generated":  "2026-05-17 20:56",
+    "Category":  "Aåž‹çœ‹æ¿",
+    "AsinCount":  28,
+    "TotalReviews":  178,
+    "MarketAvg":  4.04,
+    "Low12Pct":  15.2,
+    "High45Pct":  77.5,
+    "ByStarTotal":  [
+                        16,
+                        11,
+                        13,
+                        48,
+                        90
+                    ],
+    "PriceYenProxy":  9800,
+    "ImageZipCount":  10,
+    "ImageAvg":  7.9,
+    "ZipOnlyAsins":  [
+                         "B0FQBS3LSP",
+                         "B09GP8MJMR",
+                         "B0CRL1LTM4",
+                         "B0FJ21B518"
+                     ],
+    "Rows":  [
+                 {
+                     "ASIN":  "B086QN8PRJ",
+                     "Reviews":  24,
+                     "Avg":  "3.92",
+                     "Low12":  4,
+                     "High45":  18,
+                     "Images":  8
+                 },
+                 {
+                     "ASIN":  "B086PV9KW3",
+                     "Reviews":  16,
+                     "Avg":  "4",
+                     "Low12":  2,
+                     "High45":  14,
+                     "Images":  8
+                 },
+                 {
+                     "ASIN":  "B09GTYFBH3",
+                     "Reviews":  14,
+                     "Avg":  "4.14",
+                     "Low12":  2,
+                     "High45":  12,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B086PB3F7R",
+                     "Reviews":  14,
+                     "Avg":  "4.57",
+                     "Low12":  2,
+                     "High45":  12,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B09GTMW3GM",
+                     "Reviews":  12,
+                     "Avg":  "4",
+                     "Low12":  2,
+                     "High45":  8,
+                     "Images":  7
+                 },
+                 {
+                     "ASIN":  "B0BTLFK88S",
+                     "Reviews":  11,
+                     "Avg":  "4.73",
+                     "Low12":  0,
+                     "High45":  11,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B086PJ6YZ7",
+                     "Reviews":  10,
+                     "Avg":  "3.6",
+                     "Low12":  2,
+                     "High45":  6,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B09JVS4739",
+                     "Reviews":  9,
+                     "Avg":  "4.11",
+                     "Low12":  1,
+                     "High45":  7,
+                     "Images":  9
+                 },
+                 {
+                     "ASIN":  "B0CBTJPX39",
+                     "Reviews":  8,
+                     "Avg":  "3.38",
+                     "Low12":  2,
+                     "High45":  4,
+                     "Images":  9
+                 },
+                 {
+                     "ASIN":  "B0CLG99H65",
+                     "Reviews":  8,
+                     "Avg":  "3.88",
+                     "Low12":  1,
+                     "High45":  6,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B086PH949H",
+                     "Reviews":  8,
+                     "Avg":  "4.75",
+                     "Low12":  0,
+                     "High45":  8,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B09GTW7NNT",
+                     "Reviews":  6,
+                     "Avg":  "3.67",
+                     "Low12":  0,
+                     "High45":  4,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B086PB75P8",
+                     "Reviews":  6,
+                     "Avg":  "4.67",
+                     "Low12":  0,
+                     "High45":  6,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B0D45G9L5T",
+                     "Reviews":  5,
+                     "Avg":  "2.8",
+                     "Low12":  3,
+                     "High45":  2,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B0CHFN7QFV",
+                     "Reviews":  5,
+                     "Avg":  "2.6",
+                     "Low12":  2,
+                     "High45":  2,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B0FQBN5JTP",
+                     "Reviews":  3,
+                     "Avg":  "5",
+                     "Low12":  0,
+                     "High45":  3,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B0CQS67P9P",
+                     "Reviews":  3,
+                     "Avg":  "4",
+                     "Low12":  1,
+                     "High45":  2,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B0BKJP7M11",
+                     "Reviews":  2,
+                     "Avg":  "5",
+                     "Low12":  0,
+                     "High45":  2,
+                     "Images":  7
+                 },
+                 {
+                     "ASIN":  "B086P7YRZC",
+                     "Reviews":  2,
+                     "Avg":  "4",
+                     "Low12":  0,
+                     "High45":  2,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B09GV8VJ2H",
+                     "Reviews":  2,
+                     "Avg":  "4",
+                     "Low12":  0,
+                     "High45":  2,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B0CB3VT77W",
+                     "Reviews":  2,
+                     "Avg":  "2",
+                     "Low12":  2,
+                     "High45":  0,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B0BKJHG8GP",
+                     "Reviews":  2,
+                     "Avg":  "5",
+                     "Low12":  0,
+                     "High45":  2,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B0FQBMGY54",
+                     "Reviews":  1,
+                     "Avg":  "5",
+                     "Low12":  0,
+                     "High45":  1,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B09GP83811",
+                     "Reviews":  1,
+                     "Avg":  "2",
+                     "Low12":  1,
+                     "High45":  0,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B0CLGBWYWG",
+                     "Reviews":  1,
+                     "Avg":  "5",
+                     "Low12":  0,
+                     "High45":  1,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B0CHFL8CNM",
+                     "Reviews":  1,
+                     "Avg":  "4",
+                     "Low12":  0,
+                     "High45":  1,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B0CQS48ZVV",
+                     "Reviews":  1,
+                     "Avg":  "5",
+                     "Low12":  0,
+                     "High45":  1,
+                     "Images":  null
+                 },
+                 {
+                     "ASIN":  "B0FQBQRBGV",
+                     "Reviews":  1,
+                     "Avg":  "5",
+                     "Low12":  0,
+                     "High45":  1,
+                     "Images":  null
+                 }
+             ],
+    "ImageByZipAsin":  {
+                           "B0CBTJPX39":  9,
+                           "B0FQBS3LSP":  5,
+                           "B086QN8PRJ":  8,
+                           "B09GP8MJMR":  7,
+                           "B0CRL1LTM4":  9,
+                           "B09GTMW3GM":  7,
+                           "B0FJ21B518":  10,
+                           "B086PV9KW3":  8,
+                           "B0BKJP7M11":  7,
+                           "B09JVS4739":  9
+                       }
+}

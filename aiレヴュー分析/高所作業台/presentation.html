@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>高所作業台市場 勝ち筋プロダクト提案</title>
+  <style>
+    @page { size: A4 landscape; margin: 12mm; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Yu Gothic UI", "Meiryo", "Hiragino Kaku Gothic ProN", sans-serif;
+      color: #1f2937;
+      background: #f8fafc;
+    }
+    .slide {
+      width: 100%;
+      min-height: calc(210mm - 24mm);
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 0 0 12mm 0;
+      page-break-after: always;
+      position: relative;
+    }
+    .slide:last-child { page-break-after: auto; }
+    h1 { margin: 0 0 10px; font-size: 32px; line-height: 1.2; }
+    h2 { margin: 0 0 10px; font-size: 25px; line-height: 1.3; }
+    h3 { margin: 0 0 8px; font-size: 19px; }
+    p, li { font-size: 15px; line-height: 1.65; }
+    .muted { color: #6b7280; font-size: 13px; }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .card {
+      border: 1px solid #dbeafe;
+      background: #f8fbff;
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .card .label { font-size: 13px; color: #4b5563; margin-bottom: 6px; }
+    .card .value { font-size: 22px; font-weight: 700; color: #0f172a; }
+    .badge {
+      display: inline-block;
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #cbd5e1;
+      margin-right: 8px;
+      margin-bottom: 8px;
+      background: #f8fafc;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+    th { background: #f1f5f9; font-weight: 700; }
+    .callout {
+      margin-top: 12px;
+      border-left: 5px solid #2563eb;
+      background: #eff6ff;
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .callout-ok {
+      border-left-color: #059669;
+      background: #ecfdf5;
+    }
+    .footer {
+      position: absolute;
+      bottom: 10px;
+      right: 20px;
+      font-size: 12px;
+      color: #6b7280;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .kpi {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-top: 8px;
+    }
+    .img-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .img-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .photo-card {
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 6px;
+      background: #fff;
+    }
+    .photo-card img {
+      width: 100%;
+      border-radius: 6px;
+      display: block;
+    }
+    .photo-cap {
+      margin-top: 6px;
+      font-size: 12px;
+      color: #4b5563;
+    }
+    .concept-box {
+      border: 1px solid #d1d5db;
+      border-radius: 10px;
+      padding: 10px;
+      background: #f9fafb;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    ul { margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <section class="slide">
+    <h1>高所作業台市場<br/>勝ち筋プロダクト提案</h1>
+    <p>レビュー分析から導いた、<strong>「これ欲しい」</strong>を生む画期的商品案</p>
+    <p class="muted">SteadyStep 2-Tier · 画期的コンセプト版 · 2026-05-15</p>
+        <div class="grid-4">
+      <div class="card"><div class="label">加重平均</div><div class="value">—</div></div>
+      <div class="card"><div class="label">低評価</div><div class="value">0%</div></div>
+      <div class="card"><div class="label">4★以上</div><div class="value">100%</div></div>
+      <div class="card"><div class="label">勝ち筋</div><div class="value" style="font-size:16px;">はしご不安を終わらせる自立型</div></div>
+    </div>
+    <div class="callout"><strong>結論:</strong> 加重平均5。1〜2星は0%。低評価の芽をLPで先回りするとCVRと評価の両方を取りにいける。</div>
+    <div class="footer">1</div>
+  </section>
+  <section class="slide">
+    <h2>1. 競合販売データ（レビュー＋LP zip 集計）</h2>
+    <p class="muted">参照: aiレヴュー分析\高所作業台 内の全 *-JP-Reviews-*.xlsx / *-product-images.zip。月販=レビュー件数近似、売上=¥25,000概算。</p>
+    <table><thead><tr><th>ASIN</th><th>ブランド</th><th>価格（円）</th><th>月間販売数</th><th>月間売上高（円）</th><th>評価数</th><th>星評価</th><th>粗利益率</th><th>ランキング</th></tr></thead><tbody>
+<tr><td>B0F9WLQ14J</td><td>—</td><td>25,000</td><td>2</td><td>50,000</td><td>2</td><td>5</td><td>22%</td><td>1</td></tr>
+<tr><td><strong>合計/平均</strong></td><td>-</td><td>25,000</td><td>2</td><td>50,000</td><td>2</td><td>5</td><td>22%</td><td>-</td></tr>
+    </tbody></table>
+    <div class="callout"><strong>示唆:</strong> レビュー最大は B0F9WLQ14J。低評価ASINはLP不安払拭の余地大。</div>
+    <div class="footer">2</div>
+  </section>
+  <section class="slide">
+    <h2>2. 市場インサイト（レビュー定量）</h2>
+    <table><thead><tr><th>観点</th><th>数値</th><th>示唆</th></tr></thead><tbody>
+      <tr><td>星評価分布</td><td>5★ 2件 / 4★ 0件 / 3★ 0件 / 2★ 0件 / 1★ 0件（計2件）</td><td>4〜5星は100%</td></tr>
+      <tr><td>加重平均・低評価</td><td>平均5 / 1〜2星 0件（0%）</td><td>初回体験で星が落ちやすい</td></tr>
+      <tr><td>LP画像枚数</td><td>zip未提供</td><td>不安の先回りストーリー勝負</td></tr>
+      <tr><td>高評価の本音</td><td>安定性抜群, 手すり安心, キャスター, 組立簡単</td><td>維持＋増幅</td></tr>
+      <tr><td>低評価の本音</td><td>説明書が見づらい</td><td>画期的機能で先回り</td></tr>
+    </tbody></table>
+    <div class="footer">3</div>
+  </section>
+  <section class="slide">
+    <h2>3. レビューで良かった点（4〜5★）</h2>
+    <p class="muted">高評価の本音: 安定性抜群, 手すり安心, キャスター, 組立簡単</p>
+    <table><thead><tr><th>ポイント</th><th>言及</th><th>価値</th></tr></thead><tbody><tr><td>自立安定</td><td>高頻度</td><td>はしご型の恐怖を解消</td></tr>
+<tr><td>側面手すり</td><td>高頻度</td><td>姿勢がぶれない</td></tr>
+<tr><td>キャスター移動</td><td>中頻度</td><td>作業場所を変えやすい</td></tr>
+<tr><td>組立簡単</td><td>中頻度</td><td>一人でも立ち上げ</td></tr></tbody></table>
+    <div class="callout callout-ok"><strong>維持:</strong> はしご不安を終わらせる自立型 — ここに画期的機能を上乗せ。</div>
+    <div class="footer">4</div>
+  </section>
+  <section class="slide">
+    <h2>4. 追加参照LP（写真）からの示唆</h2>
+    <p class="muted">参照: zip未同梱</p>
+    <div class="img-grid-3"></div>
+    <table><thead><tr><th>観点</th><th>市場</th><th>画期的差別化</th></tr></thead><tbody><tr><td>訴求</td><td>はしご比較なし</td><td>横揺れ試験を1枚目に</td></tr>
+<tr><td>不安</td><td>説明書プリント薄い</td><td>HiVisマニュアル＋QR動画</td></tr>
+<tr><td>差別</td><td>スペック表</td><td>電球交換・棚上作業の実使用シーン</td></tr></tbody></table>
+    <div class="callout"><strong>LP必須:</strong> 横揺れ比較 / 電球交換シーン / HiVisマニュアル</div>
+    <div class="footer">5</div>
+  </section>
+  <section class="slide">
+    <h2>5. コンセプトアート（機能統合イメージ）</h2>
+    <p class="muted"><strong>SteadyStep 2-Tier</strong> — 「足場が、家具みたいに安定する。」</p>
+    <div class="img-grid-2">
+      <div class="photo-card"><img src="lp_concept_main/image_1.jpg" alt="concept" /><div class="photo-cap">機能オーバーレイ想定</div></div>
+      <div class="concept-box"><strong>SteadyStep 2-Tier</strong><br/><br/><strong>1) TripodBase™</strong><br/>・三脚＋横ブレースで横揺れを構造限界まで抑制。<br/><br/><strong>2) RailGrip 手すり</strong><br/>・両手レールで上体を固定。高所作業の恐怖を半減。<br/><br/><strong>3) HiVis Manual</strong><br/>・高コントラスト＋QR動画。色あせ説明書低評価を撲滅。<br/><br/><strong>4) RollLock キャスター</strong><br/>・作業中ロック、移動時のみ解放。<br/><br/></div>
+    </div>
+    <div class="callout callout-ok"><strong>欲しい:</strong> 「足場が、家具みたいに安定する。」</div>
+    <div class="footer">6</div>
+  </section>
+  <section class="slide">
+    <h2>6. 勝てる商品コンセプト（具体案）</h2>
+    <div><span class="badge">SteadyStep 2-Tier</span><span class="badge">はしご不安を終わらせる自立型</span></div>
+    <table><thead><tr><th>領域</th><th>画期的提案</th><th>潰す不満</th></tr></thead><tbody><tr><td>安定</td><td>TripodBase＋揺れ試験動画</td><td>はしご不安</td></tr>
+<tr><td>安全</td><td>RailGrip両手</td><td>姿勢ぶれ</td></tr>
+<tr><td>説明</td><td>HiVis＋QR</td><td>説明書不満</td></tr>
+<tr><td>移動</td><td>RollLock</td><td>重量への不満緩和</td></tr></tbody></table>
+    <div class="callout"><strong>コピー:</strong> 「足場が、家具みたいに安定する。」</div>
+    <div class="footer">7</div>
+  </section>
+  <section class="slide">
+    <h2>7. SKU・価格・収益設計</h2>
+    <table><thead><tr><th>SKU</th><th>価格帯</th><th>役割</th><th>KPI</th></tr></thead><tbody><tr><td>Home 2段</td><td>電球・棚</td><td>HiVis同梱</td><td>4.3+</td></tr>
+<tr><td>Pro 3段</td><td>業務軽作業</td><td>RailGrip強化</td><td>低評価最小</td></tr></tbody></table>
+    <div class="two-col">
+      <div class="kpi"><h3>LP訴求</h3><ul><li>横揺れ比較</li><li>電球交換シーン</li><li>HiVisマニュアル</li></ul></div>
+      <div class="kpi"><h3>低評価予防</h3><ul><li>重量・段数の上限明示</li><li>はしご併用不可を明記</li></ul></div>
+    </div>
+    <div class="footer">8</div>
+  </section>
+  <section class="slide">
+    <h2>8. 90日実行プラン</h2>
+    <table><thead><tr><th>期間</th><th>内容</th><th>成果物</th></tr></thead><tbody>
+      <tr><td>0-30日</td><td>低評価原因AB</td><td>仕様確定</td></tr>
+      <tr><td>31-60日</td><td>LP AB</td><td>勝ちクリエイティブ</td></tr>
+      <tr><td>61-90日</td><td>ローンチ</td><td>100件・4.2+</td></tr>
+    </tbody></table>
+    <p class="muted">2026-05-15 · build_company_presentation.mjs → stats_category.json</p>
+    <div class="footer">9</div>
+  </section>
+</body>
+</html>

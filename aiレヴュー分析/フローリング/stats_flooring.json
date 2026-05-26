@@ -1,0 +1,400 @@
+﻿{
+    "Generated":  "2026-05-22 20:26",
+    "Category":  "フローリング",
+    "Summary":  {
+                    "TotalReviews":  458,
+                    "MarketAvg":  4.13,
+                    "Low12Pct":  12.9,
+                    "High45Pct":  77.5,
+                    "SalesRows":  9,
+                    "ReviewFiles":  6
+                },
+    "Sales":  [
+                  {
+                      "ASIN":  "B09Y2SKCQX",
+                      "Product":  "ラグリエ フロアマット 木目 江戸間6畳",
+                      "Brand":  "rugrea（ラグリエ）",
+                      "Seller":  "ラグリエ",
+                      "Fulfillment":  "FBM",
+                      "Launch":  "2022-05-06",
+                      "Price":  "16,800",
+                      "Revenue":  "8,215,200",
+                      "Units":  "489",
+                      "Rank":  "32",
+                      "ClickRate":  "2.62%",
+                      "Conversion":  "7.04%"
+                  },
+                  {
+                      "ASIN":  "B0D2HDBTTV",
+                      "Product":  "Lareko 木目床タイル 自己接着DIY",
+                      "Brand":  "Lareko",
+                      "Seller":  "Amazon",
+                      "Fulfillment":  "AMZ",
+                      "Launch":  "2025-03-06",
+                      "Price":  "27,612",
+                      "Revenue":  "4,224,636",
+                      "Units":  "153",
+                      "Rank":  "59",
+                      "ClickRate":  "0.82%",
+                      "Conversion":  "3.62%"
+                  },
+                  {
+                      "ASIN":  "B0G1RH4PCX",
+                      "Product":  "AetherTech フロアシート 2m幅 特厚2.0mm",
+                      "Brand":  "AetherTech",
+                      "Seller":  "AetherTe",
+                      "Fulfillment":  "FBM",
+                      "Launch":  "2025-11-22",
+                      "Price":  "13,580",
+                      "Revenue":  "1,113,560",
+                      "Units":  "82",
+                      "Rank":  "1",
+                      "ClickRate":  "0.44%",
+                      "Conversion":  "0.95%"
+                  },
+                  {
+                      "ASIN":  "B0F6BFT66Q",
+                      "Product":  "QD-BYM フローリングマット 江戸間6畳",
+                      "Brand":  "QD-BYM",
+                      "Seller":  "QD-BYM",
+                      "Fulfillment":  "FBA",
+                      "Launch":  "2025-04-25",
+                      "Price":  "10,680",
+                      "Revenue":  "875,760",
+                      "Units":  "82",
+                      "Rank":  "20",
+                      "ClickRate":  "0.44%",
+                      "Conversion":  "0.75%"
+                  },
+                  {
+                      "ASIN":  "B0DZMFBK18",
+                      "Product":  "QD-SGMP 敷くだけフローリングマット 2x3m",
+                      "Brand":  "QD-SGMP",
+                      "Seller":  "QDSGMP-JP",
+                      "Fulfillment":  "FBM",
+                      "Launch":  "2025-03-15",
+                      "Price":  "7,461",
+                      "Revenue":  "656,568",
+                      "Units":  "88",
+                      "Rank":  "20",
+                      "ClickRate":  "0.47%",
+                      "Conversion":  "0.56%"
+                  },
+                  {
+                      "ASIN":  "B0CP79ZKCQ",
+                      "Product":  "Generic フロアタイル 置くだけ 6畳 72枚",
+                      "Brand":  "Generic",
+                      "Seller":  "TOZMOON（経販品）",
+                      "Fulfillment":  "FBM",
+                      "Launch":  "2023-12-06",
+                      "Price":  "10,944",
+                      "Revenue":  "284,544",
+                      "Units":  "26",
+                      "Rank":  "78",
+                      "ClickRate":  "0.14%",
+                      "Conversion":  "0.24%"
+                  },
+                  {
+                      "ASIN":  "B0C27G9P3T",
+                      "Product":  "Lareko 防水セルフ接着ビニル木目フロアタイル 72枚/6.3畳",
+                      "Brand":  "Lareko",
+                      "Seller":  "Amazon US",
+                      "Fulfillment":  "AMZ",
+                      "Launch":  "2024-09-28",
+                      "Price":  "12,539",
+                      "Revenue":  "7,285,159",
+                      "Units":  "581",
+                      "Rank":  "52",
+                      "ClickRate":  "",
+                      "Conversion":  ""
+                  },
+                  {
+                      "ASIN":  "不明",
+                      "Product":  "QD-SGMP フリーカットフロアタイル 200x300cm",
+                      "Brand":  "QD-SGMP",
+                      "Seller":  "QDSGMP-JP",
+                      "Fulfillment":  "FBM",
+                      "Launch":  "2024-07-13",
+                      "Price":  "10,439",
+                      "Revenue":  "881,524",
+                      "Units":  "76",
+                      "Rank":  "37",
+                      "ClickRate":  "",
+                      "Conversion":  ""
+                  },
+                  {
+                      "ASIN":  "B0DZMFBK18",
+                      "Product":  "QD-SGMP 敷くだけフローリングマット 2x3m（更新）",
+                      "Brand":  "QD-SGMP",
+                      "Seller":  "QDSGMP-JP",
+                      "Fulfillment":  "FBM",
+                      "Launch":  "2025-03-15",
+                      "Price":  "7,461",
+                      "Revenue":  "656,568",
+                      "Units":  "88",
+                      "Rank":  "20",
+                      "ClickRate":  "0.47%",
+                      "Conversion":  "0.56%"
+                  }
+              ],
+    "Reviews":  [
+                    {
+                        "ASIN":  "B0C27G9P3T",
+                        "Reviews":  168,
+                        "Avg":  4.18,
+                        "Low12":  21,
+                        "Low12Pct":  12.5,
+                        "High45":  134,
+                        "High45Pct":  79.8,
+                        "Images":  81,
+                        "LowSamples":  [
+                                           "返金して欲しい 商品の欠け、接着不良、粉だらけ カスタマーセンターに連絡しても何も無し。",
+                                           "賃貸OK（養生必須） 多分15kg以上あったと思います。旧居に配達してもらったので、新居まで持っていくのがキツかった..."
+                                       ],
+                        "HighSamples":  [
+                                            "日の当たる場所はダメなのか？ とても使いやすい でも直射日光が当たると膨張してきっちり貼っていると 浮いてくる感じが...",
+                                            "自然な模様 剥がして貼るだけの超簡単タイル！！！ 置くだけだとやはりズレるので フィルムを外して貼ったほうがいいです..."
+                                        ]
+                    },
+                    {
+                        "ASIN":  "B09Y2SKCQX",
+                        "Reviews":  153,
+                        "Avg":  4.18,
+                        "Low12":  18,
+                        "Low12Pct":  11.8,
+                        "High45":  119,
+                        "High45Pct":  77.8,
+                        "Images":  39,
+                        "LowSamples":  [
+                                           "変形しやすいです 敷きやすさは抜群でした 石油ファンヒーターを使ったら温まって変形したため重いものを置いて伸ばしまし...",
+                                           "予想外 寒い時期に購入。フローリングの保護目的で部屋全面に敷き、境目も柄合わせしてピッチリ置いたが、境目がだんだん浮..."
+                                       ],
+                        "HighSamples":  [
+                                            "品質最高 品質最高！サイズも狂いないです。 注意事項：自分の家の畳サイズはちゃんと図ってから選びましょう。 畳の縁の...",
+                                            "デザイン質共に素晴らしい✨✨ 少し薄地でしたが、一枚敷いただけで床からの冷えや物を落とした時の衝撃も和らいだので、と..."
+                                        ]
+                    },
+                    {
+                        "ASIN":  "B075XNTZ2F",
+                        "Reviews":  85,
+                        "Avg":  4.02,
+                        "Low12":  13,
+                        "Low12Pct":  15.3,
+                        "High45":  64,
+                        "High45Pct":  75.3,
+                        "Images":  23,
+                        "LowSamples":  [
+                                           "潰れてる 筒状ではなく潰れた状態で届きました。外箱は綺麗だったので配送業者ではなく保管状態が悪いのでは？とおもいます...",
+                                           "うーん、ダメかな とにかく梱包がダメ。商品はそんなに悪くないかもしれないが、適当に丸めてあって、心棒もなく広げたら波..."
+                                       ],
+                        "HighSamples":  [
+                                            "拭き取りOK さっと拭き取ることができるので、とても衛生的で気に入っています",
+                                            "女性でも運べる。 開梱から敷くまで女性1人で出来る重さ、大きさでした。四隅に重しを置いて反り返し防止をしました。問題..."
+                                        ]
+                    },
+                    {
+                        "ASIN":  "B0F6BFT66Q",
+                        "Reviews":  38,
+                        "Avg":  3.95,
+                        "Low12":  5,
+                        "Low12Pct":  13.2,
+                        "High45":  27,
+                        "High45Pct":  71.1,
+                        "Images":  9,
+                        "LowSamples":  [
+                                           "Need fast same color the Gray is correct I bought two roll...",
+                                           "1畳幅の長ーいロール 江戸間6畳のサイズで来ると思ってたら1畳幅の長ーいロールと両面テープがきました。 カットしなが..."
+                                       ],
+                        "HighSamples":  [
+                                            "お値段なりですね 少しにおいは気になりましたので暫くドアを開けたままにしていたら落ち着きました。 賃貸の為、糊付けせ...",
+                                            "写真は、完璧でした。間違えて注文しない様に、しましょう。 私は、キャンセル致しました。 木材のフローリングが必要で、..."
+                                        ]
+                    },
+                    {
+                        "ASIN":  "B0D7BPCY6X",
+                        "Reviews":  10,
+                        "Avg":  4.4,
+                        "Low12":  1,
+                        "Low12Pct":  10,
+                        "High45":  8,
+                        "High45Pct":  80,
+                        "Images":  4,
+                        "LowSamples":  [
+                                           "写真の色が全然違いすぎる 色が写真と全然違う。開梱したので使う！理由は明るすぎる、写真添付する"
+                                       ],
+                        "HighSamples":  [
+                                            "繋ぎ目なく貼れて扱いやすいクッションフロアマット カーペットのように一繋がりになっているタイプのフロアマットで一般的...",
+                                            "サイズ豊富で部屋になじむ サイズやカラーの展開が豊富で、部屋の雰囲気に合うちょうどいいものを選ぶことができました。 ..."
+                                        ]
+                    },
+                    {
+                        "ASIN":  "B0G1RH4PCX",
+                        "Reviews":  4,
+                        "Avg":  4,
+                        "Low12":  1,
+                        "Low12Pct":  25,
+                        "High45":  3,
+                        "High45Pct":  75,
+                        "Images":  1,
+                        "LowSamples":  [
+                                           "色合いはいいのですが、傷だらけ。 すぐに届きましたので、嬉しくて梱包を解きました。開いていくと他の方が投稿されたよう..."
+                                       ],
+                        "HighSamples":  [
+                                            "ツヤツヤ 子どもの部屋でぶつける予防するため、これは厚さもちょうどいいわ。",
+                                            "満足です。 賃貸のフローリング保護のために購入しました。江戸間4.5畳でほぼピッタリ、足りない部分はハサミで簡単にカ..."
+                                        ]
+                    }
+                ],
+    "GoodKeywords":  [
+                         {
+                             "Key":  "簡単",
+                             "Value":  78,
+                             "Name":  "簡単"
+                         },
+                         {
+                             "Key":  "カット",
+                             "Value":  60,
+                             "Name":  "カット"
+                         },
+                         {
+                             "Key":  "満足",
+                             "Value":  46,
+                             "Name":  "満足"
+                         },
+                         {
+                             "Key":  "しっかり",
+                             "Value":  37,
+                             "Name":  "しっかり"
+                         },
+                         {
+                             "Key":  "厚",
+                             "Value":  28,
+                             "Name":  "厚"
+                         },
+                         {
+                             "Key":  "見た目",
+                             "Value":  22,
+                             "Name":  "見た目"
+                         },
+                         {
+                             "Key":  "賃貸",
+                             "Value":  22,
+                             "Name":  "賃貸"
+                         },
+                         {
+                             "Key":  "掃除",
+                             "Value":  19,
+                             "Name":  "掃除"
+                         }
+                     ],
+    "BadKeywords":  [
+                        {
+                            "Key":  "色",
+                            "Value":  61,
+                            "Name":  "色"
+                        },
+                        {
+                            "Key":  "剥が",
+                            "Value":  31,
+                            "Name":  "剥が"
+                        },
+                        {
+                            "Key":  "滑",
+                            "Value":  30,
+                            "Name":  "滑"
+                        },
+                        {
+                            "Key":  "違",
+                            "Value":  28,
+                            "Name":  "違"
+                        },
+                        {
+                            "Key":  "粘着",
+                            "Value":  26,
+                            "Name":  "粘着"
+                        },
+                        {
+                            "Key":  "薄",
+                            "Value":  24,
+                            "Name":  "薄"
+                        },
+                        {
+                            "Key":  "傷",
+                            "Value":  23,
+                            "Name":  "傷"
+                        },
+                        {
+                            "Key":  "隙間",
+                            "Value":  16,
+                            "Name":  "隙間"
+                        }
+                    ],
+    "Keywords":  [
+                     {
+                         "Keyword":  "フェイクグリーン 大型",
+                         "Share":  "47.74%",
+                         "SearchVolume":  "1,405 ",
+                         "Rank":  "60 "
+                     },
+                     {
+                         "Keyword":  "観葉植物 大型",
+                         "Share":  "22.49%",
+                         "SearchVolume":  "662 ",
+                         "Rank":  "53 "
+                     },
+                     {
+                         "Keyword":  "フェイクグリーン",
+                         "Share":  "17.98%",
+                         "SearchVolume":  "529 ",
+                         "Rank":  "105 "
+                     },
+                     {
+                         "Keyword":  "パキラ",
+                         "Share":  "6.49%",
+                         "SearchVolume":  "191 ",
+                         "Rank":  "118 "
+                     },
+                     {
+                         "Keyword":  "観葉植物",
+                         "Share":  "5.31%",
+                         "SearchVolume":  "156 ",
+                         "Rank":  "上位3ページはランキングなし"
+                     },
+                     {
+                         "Keyword":  "造花",
+                         "Share":  "0.00%",
+                         "SearchVolume":  "0 ",
+                         "Rank":  "上位3ページはランキングなし"
+                     },
+                     {
+                         "Keyword":  "パキラ 観葉植物 本物",
+                         "Share":  "0.00%",
+                         "SearchVolume":  "0 ",
+                         "Rank":  "175 "
+                     },
+                     {
+                         "Keyword":  "光触媒",
+                         "Share":  "0.00%",
+                         "SearchVolume":  "0 ",
+                         "Rank":  "上位3ページはランキングなし"
+                     },
+                     {
+                         "Keyword":  "観葉植物 フェイク 大型",
+                         "Share":  "0.00%",
+                         "SearchVolume":  "0 ",
+                         "Rank":  "49 "
+                     },
+                     {
+                         "Keyword":  "マットレス 180cm",
+                         "Share":  "0.00%",
+                         "SearchVolume":  "0 ",
+                         "Rank":  "41 "
+                     },
+                     {
+                         "Keyword":  "フェイクグリーン 屋外対応 大型",
+                         "Share":  "0.00%",
+                         "SearchVolume":  "0 ",
+                         "Rank":  "25 "
+                     }
+                 ]
+}

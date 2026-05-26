@@ -1,0 +1,177 @@
+﻿<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>手すり 競合分析レポートプレゼン資料</title>
+  <style>
+    @page { size: A4 landscape; margin: 12mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", "Yu Gothic UI", sans-serif; color: #1f2937; background: #f3f6fb; }
+    .page { position: relative; background: #fff; border: 1px solid #dbe3f0; border-radius: 12px; padding: 18px 22px 28px; min-height: 185mm; margin: 0 0 12mm; page-break-after: always; overflow: hidden; }
+    .page:last-child { page-break-after: auto; }
+    .page.cover { color: #fff; background: linear-gradient(135deg, #0f172a, #1e3a5f); border-color: #1e3a5f; }
+    .chapter { color: #2563eb; font-size: 14px; font-weight: 700; letter-spacing: .04em; margin-bottom: 8px; }
+    .page.cover .chapter { color: #93c5fd; }
+    h1 { font-size: 42px; line-height: 1.2; margin: 20px 0 12px; }
+    h2 { font-size: 26px; line-height: 1.3; margin: 0 0 12px; }
+    h3 { font-size: 18px; margin: 0 0 8px; }
+    p, li { font-size: 14px; line-height: 1.55; }
+    .lead { font-size: 19px; line-height: 1.65; max-width: 860px; }
+    .muted { color: #64748b; font-size: 13px; }
+    .page.cover .muted { color: #cbd5e1; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px; }
+    th, td { border: 1px solid #d6deea; padding: 8px 9px; text-align: left; vertical-align: top; }
+    th { background: #edf3ff; font-weight: 700; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
+    .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 14px; }
+    .card { border: 1px solid #dbe3f0; border-radius: 12px; padding: 13px; background: #f8fbff; }
+    .big { display: block; font-size: 28px; line-height: 1.1; font-weight: 800; color: #0f172a; margin: 2px 0 6px; }
+    .chip { display: inline-block; border: 1px solid #cbd5e1; border-radius: 999px; padding: 5px 10px; margin: 0 6px 8px 0; background: #f8fafc; font-size: 13px; }
+    .chip.bad { border-color: #fecaca; background: #fff1f2; color: #9f1239; }
+    .chip.good { border-color: #bbf7d0; background: #f0fdf4; color: #166534; }
+    .callout { margin-top: 13px; padding: 10px 12px; border-left: 5px solid #2563eb; background: #eff6ff; border-radius: 8px; font-size: 14px; line-height: 1.55; }
+    .concept { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 12px; margin-top: 12px; align-items: stretch; }
+    .photo { border: 1px solid #dbe3f0; border-radius: 12px; background: #f8fbff; padding: 10px; }
+    .photo img { width: 100%; height: 255px; object-fit: contain; display: block; }
+    .mock { border: 2px dashed #93c5fd; background: #f8fbff; border-radius: 12px; padding: 12px; min-height: 255px; }
+    .footer { position: absolute; right: 22px; bottom: 10px; color: #64748b; font-size: 12px; }
+    .page.cover .footer { color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <section class="page cover">
+    <div class="chapter">手すり市場 / Amazonレビュー競合分析</div>
+    <h1>市場戦略プレゼンテーション</h1>
+    <p class="lead">レビュー60件から、競合の満足理由と失点原因を商品仕様に変換。施工不安を解消する「同梱・壁種別・下穴設計」を軸に、比較されても選ばれる手すりを設計する。</p>
+    <p class="muted">データソース: aiレヴュー分析\手すり 内の全 *-JP-Reviews-*.xlsx / ZIPは未検出 / 再集計: build_handrail_stats.ps1 / 生成日: 2026-05-22</p>
+    <div class="grid3">
+      <div class="card"><span class="big">4.17</span><span class="muted">市場平均評価</span></div>
+      <div class="card"><span class="big">10.0%</span><span class="muted">1〜2星比率</span></div>
+      <div class="card"><span class="big">81.7%</span><span class="muted">4〜5星比率</span></div>
+    </div>
+    <div class="footer">Page 1 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">1. 競合販売データ比較表</div>
+    <h2>レビュー件数から見た競合ポジション</h2>
+    <p class="muted">販売Excelがないため、月販・売上はレビュー件数を市場反応の近似として表示。価格は比較用の仮置き12,000円。</p>
+    <table>
+      <thead><tr><th>ASIN</th><th>想定タイプ</th><th>価格</th><th>月販近似</th><th>売上近似</th><th>評価数</th><th>星評価</th><th>低評価</th><th>競争上の示唆</th></tr></thead>
+      <tbody>
+        <tr><td>B0CGDK4LVR</td><td>屋外/階段向け主力</td><td>¥12,000</td><td>41</td><td>¥492,000</td><td>41</td><td>4.15</td><td>5件</td><td>需要最大。施工部品・下穴設計の不満も最大。</td></tr>
+        <tr><td>B0F88XGMLV</td><td>長尺・240cm系</td><td>¥12,000</td><td>6</td><td>¥72,000</td><td>6</td><td>4.67</td><td>0件</td><td>レビュー母数は小さいが満足度が高く、長尺需要の品質訴求余地。</td></tr>
+        <tr><td>B0FJKTYSFY</td><td>木目/ナチュラル系</td><td>¥12,000</td><td>13</td><td>¥156,000</td><td>13</td><td>4.00</td><td>1件</td><td>外観訴求はあるが、嵌合精度の不満が失点。</td></tr>
+        <tr><td><strong>合計/平均</strong></td><td>-</td><td>¥12,000</td><td>60</td><td>¥720,000</td><td>60</td><td>4.17</td><td>6件</td><td>市場は高評価だが、施工前後の不安を潰す余地が明確。</td></tr>
+      </tbody>
+    </table>
+    <div class="footer">Page 2 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">2. 市場インサイト</div>
+    <h2>高評価市場だが、失点は「施工準備」に集中</h2>
+    <div class="grid2">
+      <div class="card"><span class="big">31 / 18 / 5 / 2 / 4</span><p>5★/4★/3★/2★/1★。高評価は多いが、1★は部品欠品や嵌合不良など購入者にとって回復しにくい体験。</p></div>
+      <div class="card"><span class="big">33件</span><p>「ドリル」言及が最多。手すり本体より、下穴・壁材・工具準備が購入後体験を左右している。</p></div>
+      <div class="card"><span class="big">26件</span><p>「アンカー」言及。付属アンカー品質、長さ、施工難度、ステンレス交換が比較ポイント化している。</p></div>
+      <div class="card"><span class="big">20件</span><p>「設置」「穴」の言及。簡単施工の訴求だけでなく、壁種別の手順と失敗回避を見せる必要がある。</p></div>
+    </div>
+    <div class="callout">市場の勝ち筋は、手すりの見た目だけではなく「この家のこの壁に、自分でも安全に付けられる」と購入前に確信させること。</div>
+    <div class="footer">Page 3 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">3. レビュー集計</div>
+    <h2>ASIN別評価とレビュー上の不満/好評</h2>
+    <div>
+      <span class="chip bad">不満: M8ナット欠品</span><span class="chip bad">不満: 付属ドリル/アンカーが使いにくい</span><span class="chip bad">不満: コンクリ施工で追加出費</span><span class="chip bad">不満: 支柱穴とポールの嵌合不良</span>
+      <span class="chip good">好評: 設置が容易</span><span class="chip good">好評: 必要部品が一式入っている</span><span class="chip good">好評: しっかりした剛性</span><span class="chip good">好評: 階段・庭で使える</span>
+    </div>
+    <table>
+      <thead><tr><th>ASIN</th><th>レビュー数</th><th>平均</th><th>1〜2星</th><th>4〜5星</th><th>レビュー画像数</th><th>読み取り</th></tr></thead>
+      <tbody>
+        <tr><td>B0CGDK4LVR</td><td>41</td><td>4.15</td><td>5</td><td>34</td><td>16</td><td>最大需要。施工関連の情報不足・部品品質で星を落とす。</td></tr>
+        <tr><td>B0F88XGMLV</td><td>6</td><td>4.67</td><td>0</td><td>5</td><td>0</td><td>母数は小さいが不満が少ない。長尺ニーズは品質保証で伸ばせる。</td></tr>
+        <tr><td>B0FJKTYSFY</td><td>13</td><td>4.00</td><td>1</td><td>10</td><td>0</td><td>木目/ナチュラル訴求は有効だが、加工精度の失点がある。</td></tr>
+      </tbody>
+    </table>
+    <div class="footer">Page 4 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">4. LP画像からの示唆</div>
+    <h2>LP画像から読み取れる示唆</h2>
+    <p class="muted">対象フォルダ内に商品画像ZIPは未検出。レビュー画像はB0CGDK4LVRに16件あり、施工現場・穴あけ・付属部品の説明需要が強い。</p>
+    <table>
+      <thead><tr><th>観察ポイント</th><th>競合の定番訴求</th><th>不足している情報</th><th>提案するLP表現</th></tr></thead>
+      <tbody>
+        <tr><td>施工準備</td><td>「簡単取り付け」</td><td>下穴径、壁材別工具、アンカー選択が曖昧</td><td>木/タイル/コンクリの3ルート施工カードを1枚目付近に掲載。</td></tr>
+        <tr><td>付属品</td><td>部品一式の写真</td><td>M8ナット不足の不安、予備部品数が見えない</td><td>CompleteKitチェックリストと余剰ナット数を開封画像で証明。</td></tr>
+        <tr><td>強度</td><td>設置後の完成写真</td><td>荷重条件・支柱固定順・ぐらつき予防がない</td><td>耐荷重目安、締結順序、アンカー長比較を図解。</td></tr>
+        <tr><td>屋外耐久</td><td>ステンレス/防錆表記</td><td>交換すべき金具と付属金具の材質差が不明</td><td>SUS304アンカー同梱SKUと標準SKUを比較表で明確化。</td></tr>
+      </tbody>
+    </table>
+    <div class="footer">Page 5 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">5. コンセプト</div>
+    <h2>InstallReady Rail: 開封したら、その日に付けられる手すり</h2>
+    <div class="concept">
+      <div class="photo"><img src="./images_lp/handrail_concept.svg" alt="InstallReady Rail concept" /><p class="muted">ローカル作成の機能統合イメージ</p></div>
+      <div class="mock"><h3>CompleteKit保証</h3><p>M8ナット、ワッシャー、イモネジ、アンカーを予備込みで同梱。開封時のチェックカードで欠品不安を潰す。</p><h3>WallMatch 3方式</h3><p>木下地、タイル、コンクリートで必要工具・下穴径・アンカーを色分け。購入前に施工難度を把握できる。</p></div>
+      <div class="mock"><h3>DrillMate設計</h3><p>8.5mm/10mmの判断、アンカー長、冷却休止を手順化。追加出費レビューを予防する。</p><h3>FitCheck支柱</h3><p>ポールと支柱穴の嵌合検査を出荷前に明記。傷・押し込み不良の低評価を仕様で抑える。</p></div>
+    </div>
+    <div class="callout">主コピー: 「工具で迷わない。部品で止まらない。家族の動線に、今日から手すり。」</div>
+    <div class="footer">Page 6 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">6. 差別化提案</div>
+    <h2>レビュー不満を商品仕様に変換する</h2>
+    <table>
+      <thead><tr><th>領域</th><th>競合の主訴求</th><th>提案仕様・表現</th><th>期待効果</th></tr></thead>
+      <tbody>
+        <tr><td>同梱部品</td><td>必要部品一式</td><td>M8ナット/ワッシャー/イモネジを予備込みで数量明記。部品袋に検品印を表示。</td><td>欠品レビューを減らし、返品前の不満を抑える。</td></tr>
+        <tr><td>施工適合</td><td>簡単取り付け</td><td>壁種別アンカー3パック、下穴径ゲージ、工具チェックカードを同梱。</td><td>購入前の不安を下げ、施工後の追加出費レビューを防ぐ。</td></tr>
+        <tr><td>強度検証</td><td>しっかり・丈夫</td><td>支柱固定順、耐荷重目安、ぐらつき確認手順をLPと説明書に同一表記。</td><td>体重を預ける商品としての信頼を比較表で示せる。</td></tr>
+        <tr><td>屋外耐久</td><td>錆びにくい</td><td>SUS304アンカー同梱SKU、屋外使用時の推奨締結部材を明記。</td><td>ステンレス交換ニーズを上位SKUの価格理由にできる。</td></tr>
+        <tr><td>嵌合精度</td><td>デザイン/木目</td><td>FitCheck支柱穴検査、保護リング、傷防止組立手順を導入。</td><td>ポールが通らない、傷がつくという1★要因を構造で防ぐ。</td></tr>
+      </tbody>
+    </table>
+    <p class="callout">結論: 手すり市場では「施工できるか不安」が購入障壁。CompleteKit、WallMatch、FitCheckを前面化すれば、価格だけでなく失敗回避価値で選ばれる。</p>
+    <div class="footer">Page 7 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">付録A</div>
+    <h2>ローンチKPIとSKU設計</h2>
+    <div class="grid2">
+      <div class="card"><span class="big">Core 100/140/160cm</span><p>標準SKU。CompleteKitとWallMatchカードを同梱し、レビュー数最大化を狙う。</p></div>
+      <div class="card"><span class="big">Pro SUS</span><p>屋外・介護用途向け。SUS304アンカー、予備部品増量、耐荷重/防錆訴求を強化。</p></div>
+      <div class="card"><span class="big">4.3以上</span><p>初期100レビューの目標評価。低評価要因は欠品、工具追加、嵌合不良の3項目で監視。</p></div>
+      <div class="card"><span class="big">LP AB</span><p>A: 完成写真中心。B: 施工準備チェック中心。レビュー不満に直結するBを主仮説にする。</p></div>
+    </div>
+    <div class="footer">Page 8 / 9</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">付録B</div>
+    <h2>データソース・再集計スクリプト</h2>
+    <table>
+      <thead><tr><th>種別</th><th>ファイル</th><th>用途</th></tr></thead>
+      <tbody>
+        <tr><td>レビューExcel</td><td>B0CGDK4LVR-JP-Reviews-20260426.xlsx</td><td>41件、平均4.15、低評価5件、レビュー画像16件。</td></tr>
+        <tr><td>レビューExcel</td><td>B0F88XGMLV-JP-Reviews-20260426 (1).xlsx</td><td>6件、平均4.67、低評価0件。</td></tr>
+        <tr><td>レビューExcel</td><td>B0FJKTYSFY-JP-Reviews-20260426.xlsx</td><td>13件、平均4.00、低評価1件。</td></tr>
+        <tr><td>再集計</td><td>build_handrail_stats.ps1 → stats_handrail_reviews.json</td><td>ASIN別評価、星分布、キーワード、低評価/高評価サンプルを再生成。</td></tr>
+        <tr><td>画像</td><td>images_lp/handrail_concept.svg</td><td>PDF用ローカル相対パスのコンセプト図。商品画像ZIPは未検出。</td></tr>
+      </tbody>
+    </table>
+    <p class="muted">注: 販売データExcelがないため、売上・月販はレビュー件数を近似値として扱った。実販売データが追加された場合はPage 2を差し替え可能。</p>
+    <div class="footer">Page 9 / 9</div>
+  </section>
+</body>
+</html>

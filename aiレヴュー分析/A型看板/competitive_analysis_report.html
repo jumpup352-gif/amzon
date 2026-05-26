@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>A型看板 競合分析レポート</title>
+  <style>
+    @page { size: A4 portrait; margin: 14mm; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif;
+      color: #1f2937;
+      background: #f3f6fb;
+      line-height: 1.65;
+    }
+    .document {
+      max-width: 960px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 28px 34px 36px;
+    }
+    .cover {
+      border-radius: 14px;
+      color: #f8fafc;
+      background: linear-gradient(135deg, #0f172a, #1e3a5f);
+      padding: 34px 36px;
+      margin-bottom: 26px;
+    }
+    .eyebrow { color: #93c5fd; font-weight: 700; letter-spacing: .08em; font-size: 13px; }
+    h1 { margin: 10px 0 12px; font-size: 34px; line-height: 1.25; }
+    h2 {
+      margin: 28px 0 10px;
+      padding-left: 10px;
+      border-left: 5px solid #2563eb;
+      font-size: 22px;
+      line-height: 1.35;
+      color: #0f172a;
+      page-break-after: avoid;
+    }
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 17px;
+      color: #1e3a8a;
+      page-break-after: avoid;
+    }
+    p { margin: 8px 0 12px; }
+    .meta { color: #dbeafe; font-size: 14px; }
+    .summary {
+      border: 1px solid #dbe3f0;
+      border-left: 5px solid #f97316;
+      background: #fff7ed;
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 16px 0 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 18px;
+      font-size: 12.2px;
+      page-break-inside: avoid;
+    }
+    th, td {
+      border: 1px solid #d6deea;
+      padding: 6px 8px;
+      vertical-align: top;
+      text-align: left;
+    }
+    th { background: #edf3ff; color: #0f172a; font-weight: 700; }
+    td.num, th.num { text-align: right; white-space: nowrap; }
+    ul, ol { margin: 8px 0 14px 22px; padding: 0; }
+    li { margin: 4px 0; }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 16px 0 20px;
+    }
+    .kpi {
+      border: 1px solid #dbe3f0;
+      background: #f8fbff;
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .kpi .label { color: #64748b; font-size: 12px; }
+    .kpi .value { color: #0f172a; font-size: 22px; font-weight: 800; }
+    .note { color: #64748b; font-size: 12px; }
+    .page-break { page-break-before: always; }
+    .concept-panel {
+      border: 1px solid #cbd5e1;
+      background: linear-gradient(180deg, #f8fbff, #ffffff);
+      border-radius: 14px;
+      padding: 16px;
+      margin: 14px 0 18px;
+      page-break-inside: avoid;
+    }
+    .concept-layout {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 16px;
+      align-items: center;
+    }
+    .concept-art {
+      border: 1px solid #dbe3f0;
+      border-radius: 12px;
+      background: #f8fafc;
+      padding: 10px;
+    }
+    .concept-art svg { width: 100%; height: auto; display: block; }
+    .concept-caption {
+      font-size: 12px;
+      color: #475569;
+      margin-top: 6px;
+    }
+    .feature-list {
+      display: grid;
+      gap: 8px;
+    }
+    .feature-pill {
+      border-left: 4px solid #f97316;
+      background: #fff7ed;
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 12.5px;
+    }
+    .feature-pill strong { color: #9a3412; }
+    .diff-card {
+      border: 1px solid #dbe3f0;
+      border-radius: 12px;
+      background: #fbfdff;
+      padding: 12px 14px;
+      margin: 12px 0;
+      page-break-inside: avoid;
+    }
+    .diff-card h4 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      color: #0f172a;
+    }
+    .why-grid {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 10px;
+      font-size: 12.2px;
+    }
+    .why-box {
+      border: 1px solid #e2e8f0;
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 8px 9px;
+    }
+    .why-box .label {
+      display: block;
+      color: #2563eb;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+    @media print {
+      body { background: #fff; }
+      .document { max-width: none; padding: 0; }
+      .cover { border-radius: 0; }
+      table { font-size: 10.5px; }
+      h2 { margin-top: 18px; }
+      .why-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="document">
+    <section class="cover">
+      <div class="eyebrow">COMPETITIVE ANALYSIS REPORT</div>
+      <h1>A型看板 競合分析レポート</h1>
+      <p class="meta">作成日: 2026-05-21<br>対象データ: stats_a_signboard.json / review_insights_a_signboard.json / amazon_prices.json<br>分析単位: Amazon.co.jp上のA型看板カテゴリ、28 ASIN、レビュー178件</p>
+    </section>
+
+    <section class="summary">
+      A型看板市場は、平均評価4.04、4〜5星比率77.5%と全体満足度は高い一方で、1〜2星も15.2%存在する。低評価の主因は「風で倒れる」「サイズが想定と違う」「ポスターや面板まわりの品質」「梱包・部品不良」に集中している。
+    </section>
+
+    <h2>1. エグゼクティブサマリー</h2>
+    <p>価格面では、取得できた25 ASINのうち23 ASINが3,980円で、価格競争はほぼ横並びである。したがって、勝ち筋は最安値化ではなく、購入前の不安を消すLP設計と、屋外利用・差し替え運用・初期品質を明確に証明する商品設計にある。</p>
+    <p>推奨ポジションは「倒れにくさと寸法の安心を、購入前に証明するA型看板」。特に屋外店舗、イベント、駐車場案内など、風・設置スペース・差し替え頻度に不安を持つ購入者を狙うべきである。</p>
+
+    <div class="kpi-grid">
+      <div class="kpi"><div class="label">分析ASIN数</div><div class="value">28</div></div>
+      <div class="kpi"><div class="label">レビュー総数</div><div class="value">178</div></div>
+      <div class="kpi"><div class="label">平均評価</div><div class="value">4.04</div></div>
+      <div class="kpi"><div class="label">1〜2星比率</div><div class="value">15.2%</div></div>
+    </div>
+
+    <h2>2. 市場概況</h2>
+    <table>
+      <thead><tr><th>指標</th><th class="num">数値</th><th>示唆</th></tr></thead>
+      <tbody>
+        <tr><td>分析ASIN数</td><td class="num">28</td><td>小規模競合が多く、レビューが分散している</td></tr>
+        <tr><td>レビュー総数</td><td class="num">178</td><td>大手独占ではなく、レビュー獲得で上位化余地あり</td></tr>
+        <tr><td>加重平均評価</td><td class="num">4.04</td><td>標準的には満足されているが、突出した信頼銘柄は見えにくい</td></tr>
+        <tr><td>4〜5星比率</td><td class="num">77.5%</td><td>組み立てやすさ、差し替えやすさ、コスパは評価されやすい</td></tr>
+        <tr><td>1〜2星比率</td><td class="num">15.2%</td><td>低評価回避が差別化に直結する</td></tr>
+        <tr><td>星分布</td><td class="num">5星90 / 4星48 / 3星13 / 2星11 / 1星16</td><td>1星が2星より多く、失敗体験は強い不満に転化しやすい</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. 価格帯分析</h2>
+    <table>
+      <thead><tr><th class="num">価格</th><th class="num">ASIN数</th><th class="num">構成比</th><th>解釈</th></tr></thead>
+      <tbody>
+        <tr><td class="num">3,980円</td><td class="num">23</td><td class="num">92.0%</td><td>主要競合の中心価格。検索結果上で価格差が出にくい</td></tr>
+        <tr><td class="num">1,780円</td><td class="num">2</td><td class="num">8.0%</td><td>低価格帯は存在するが、主流ではない</td></tr>
+      </tbody>
+    </table>
+    <p>3,980円に競合が密集しているため、3,980円前後の商品は「普通の商品」として埋もれやすい。主力SKUは4,980〜5,980円でも、倒れにくさ・寸法保証・差し替えやすさを証明できれば成立余地がある。逆に3,980円SKUを出す場合は、検索流入用のLite商品と割り切るべきである。</p>
+
+    <h2>4. 主要競合ASIN比較</h2>
+    <p class="note">商品名・ブランド名は元データに含まれていないため、ASIN単位で比較する。</p>
+    <table>
+      <thead><tr><th>ASIN</th><th class="num">レビュー数</th><th class="num">平均評価</th><th class="num">1〜2星</th><th class="num">4〜5星</th><th class="num">価格</th><th>競合上の見方</th></tr></thead>
+      <tbody>
+        <tr><td>B086QN8PRJ</td><td class="num">24</td><td class="num">3.92</td><td class="num">4</td><td class="num">18</td><td class="num">3,980円</td><td>レビュー母数は最大だが、不良・破損・部品不満が目立つ。品質訴求で崩せる</td></tr>
+        <tr><td>B086PV9KW3</td><td class="num">16</td><td class="num">4.00</td><td class="num">2</td><td class="num">14</td><td class="num">3,980円</td><td>標準的な主力競合。大きな差別化が弱い可能性</td></tr>
+        <tr><td>B09GTYFBH3</td><td class="num">14</td><td class="num">4.14</td><td class="num">2</td><td class="num">12</td><td class="num">価格未取得</td><td>評価は平均以上。価格・LP訴求次第で脅威度が変わる</td></tr>
+        <tr><td>B086PB3F7R</td><td class="num">14</td><td class="num">4.57</td><td class="num">2</td><td class="num">12</td><td class="num">3,980円</td><td>高評価競合。ただし低評価側に「安定」言及があり、風対策訴求で差別化可能</td></tr>
+        <tr><td>B09GTMW3GM</td><td class="num">12</td><td class="num">4.00</td><td class="num">2</td><td class="num">8</td><td class="num">3,980円</td><td>梱包・期待値ギャップが低評価要因。初期品質の見える化で上回れる</td></tr>
+        <tr><td>B0BTLFK88S</td><td class="num">11</td><td class="num">4.73</td><td class="num">0</td><td class="num">11</td><td class="num">3,980円</td><td>満足度が高い優良競合。訴求・画像・仕様を重点的にベンチマークすべき</td></tr>
+        <tr><td>B086PJ6YZ7</td><td class="num">10</td><td class="num">3.60</td><td class="num">2</td><td class="num">6</td><td class="num">3,980円</td><td>重り・大きさ・梱包に不満。屋外利用者の期待管理が弱い</td></tr>
+        <tr><td>B0CBTJPX39</td><td class="num">8</td><td class="num">3.38</td><td class="num">2</td><td class="num">4</td><td class="num">3,980円</td><td>低評価率が高く、安定性・品質面で乗り換え余地が大きい</td></tr>
+        <tr><td>B086PH949H</td><td class="num">8</td><td class="num">4.75</td><td class="num">0</td><td class="num">8</td><td class="num">3,980円</td><td>小規模ながら高評価。仕様・画像枚数・レビュー内容の追加確認対象</td></tr>
+      </tbody>
+    </table>
+
+    <h2>5. レビューから見た購買理由</h2>
+    <p>高評価レビューで多い語句は「風」「看板」「ポスター」「簡単」「サイズ」「倒れ」「使いやすい」「イベント」「軽い」「店舗」「屋外」「満足」である。</p>
+    <ul>
+      <li>組み立て・設置が簡単であること</li>
+      <li>ポスターの差し替えがしやすいこと</li>
+      <li>店舗前、イベント、屋外案内にすぐ使えること</li>
+      <li>価格に対して実用性があること</li>
+      <li>軽くて扱いやすいこと</li>
+    </ul>
+    <p>ただし「風」「倒れ」「サイズ」は高評価側にも低評価側にも出ている。これは、顧客が購入前から気にしている重要項目であり、満たせば強い評価になり、外すと低評価になることを意味する。</p>
+
+    <h2 class="page-break">6. 低評価の主要パターン</h2>
+    <table>
+      <thead><tr><th>不満テーマ</th><th>レビュー上の根拠</th><th>競合の弱点</th><th>自社商品の打ち手</th></tr></thead>
+      <tbody>
+        <tr><td>風・倒れ・安定性</td><td>「風」52件、「倒れ」18件、「安定」「重り」も低評価側に出現</td><td>軽量・折りたたみ訴求が先行し、耐風・転倒対策の証明が弱い</td><td>補強脚、脚ロック、重り同梱SKU、風速目安表、実写比較</td></tr>
+        <tr><td>サイズ不一致</td><td>「サイズ」高評価20件、低評価4件、「大きい」低評価2件</td><td>商品名や仕様欄だけでは設置イメージが足りない</td><td>1枚目画像に外寸、面板内寸、足元占有面積、通路幅を明記</td></tr>
+        <tr><td>ポスター・面板品質</td><td>「ポスター」高評価29件、低評価6件</td><td>差し替え手順、磁力、面板素材が分かりにくい</td><td>磁力保持、差し替え4ステップ、対応サイズ表、FAQ明記</td></tr>
+        <tr><td>梱包・部品・初期不良</td><td>「梱包」「部品」各4件、「壊れ」「不良」各3件</td><td>到着時破損やパーツ不足がレビューを落とす</td><td>角当て、二重箱、検品シール、交換導線の明示</td></tr>
+        <tr><td>期待値ギャップ</td><td>低評価ASINで「期待」「写真」言及</td><td>商品画像と実物サイズ・質感の差が不満化</td><td>実使用写真、人物比較、設置場所別の適合表</td></tr>
+      </tbody>
+    </table>
+
+    <h2>7. 競合ギャップ</h2>
+    <table>
+      <thead><tr><th>ギャップ</th><th>市場の現状</th><th>取るべき差別化</th><th>期待効果</th></tr></thead>
+      <tbody>
+        <tr><td>寸法の事前判断</td><td>LPでサイズ感が直感的に分かりにくい</td><td>SetupMap: 外寸・面板内寸・足元占有面積を1枚目に固定</td><td>サイズ系低評価と返品を減らす</td></tr>
+        <tr><td>風・倒れの証明</td><td>軽量・簡単訴求が中心</td><td>WindBrace: 補強構造、重り、風速目安、実験画像</td><td>屋外用途の不安を購入理由に変える</td></tr>
+        <tr><td>面板運用</td><td>磁力・差し替え手順が曖昧</td><td>PanelLock: 差し替え手順、磁力仕様、対応ポスター表</td><td>ポスター交換ニーズを取り込む</td></tr>
+        <tr><td>品質の見える化</td><td>梱包・不良クレームが残る</td><td>FrameGuard: 面板厚、角補強、検品、梱包仕様</td><td>初期不良レビューを抑える</td></tr>
+        <tr><td>検索結果での識別性</td><td>銀色・白背景の商品画像が多く似ている</td><td>SearchOrange: 上縁カラー帯、寸法バッジ</td><td>CTR改善、一覧での視認性向上</td></tr>
+      </tbody>
+    </table>
+
+    <h2>8. 勝ち筋となる商品コンセプト</h2>
+    <h3>推奨コンセプト</h3>
+    <p><strong>StandSure A-Board（仮）</strong><br>タグライン: 倒れにくさと寸法の安心を、1枚目のLPで証明する店頭看板</p>
+    <p>ターゲットは、小規模店舗、個人事業主、イベント出店者、駐車場・受付案内を設置する事業者。特に「屋外に置くが倒れないか不安」「置けるサイズか分からない」「ポスター交換を頻繁に行う」顧客を主対象とする。</p>
+
+    <h3>コンセプトアート: StandSure A-Board</h3>
+    <div class="concept-panel">
+      <div class="concept-layout">
+        <div class="concept-art">
+          <svg viewBox="0 0 720 520" role="img" aria-label="StandSure A-Board concept art">
+            <defs>
+              <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f8fafc"/>
+                <stop offset="100%" stop-color="#cbd5e1"/>
+              </linearGradient>
+              <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="100%" stop-color="#dbeafe"/>
+              </linearGradient>
+              <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0f172a" flood-opacity=".22"/>
+              </filter>
+            </defs>
+            <rect x="0" y="0" width="720" height="520" rx="18" fill="#eef6ff"/>
+            <rect x="82" y="422" width="556" height="24" rx="12" fill="#94a3b8" opacity=".35"/>
+            <g filter="url(#shadow)">
+              <polygon points="230,76 356,76 286,424 154,424" fill="url(#frame)" stroke="#334155" stroke-width="8"/>
+              <polygon points="366,76 492,76 566,424 434,424" fill="url(#frame)" stroke="#334155" stroke-width="8"/>
+              <rect x="242" y="112" width="236" height="210" rx="10" fill="url(#panel)" stroke="#1e3a8a" stroke-width="6"/>
+              <rect x="258" y="130" width="204" height="34" rx="6" fill="#f97316"/>
+              <text x="360" y="153" text-anchor="middle" font-size="20" font-family="Yu Gothic UI, sans-serif" fill="#ffffff" font-weight="700">OPEN MENU</text>
+              <rect x="272" y="184" width="176" height="18" rx="4" fill="#93c5fd"/>
+              <rect x="272" y="218" width="148" height="14" rx="4" fill="#bfdbfe"/>
+              <rect x="272" y="246" width="164" height="14" rx="4" fill="#bfdbfe"/>
+              <rect x="272" y="274" width="124" height="14" rx="4" fill="#bfdbfe"/>
+              <line x1="222" y1="84" x2="498" y2="84" stroke="#f97316" stroke-width="14" stroke-linecap="round"/>
+              <line x1="202" y1="380" x2="520" y2="380" stroke="#1e40af" stroke-width="10" stroke-linecap="round"/>
+              <line x1="206" y1="392" x2="158" y2="438" stroke="#334155" stroke-width="9" stroke-linecap="round"/>
+              <line x1="514" y1="392" x2="566" y2="438" stroke="#334155" stroke-width="9" stroke-linecap="round"/>
+              <rect x="112" y="406" width="96" height="34" rx="10" fill="#475569"/>
+              <rect x="512" y="406" width="96" height="34" rx="10" fill="#475569"/>
+              <text x="160" y="428" text-anchor="middle" font-size="14" fill="#ffffff" font-family="Yu Gothic UI, sans-serif">5kg</text>
+              <text x="560" y="428" text-anchor="middle" font-size="14" fill="#ffffff" font-family="Yu Gothic UI, sans-serif">5kg</text>
+            </g>
+            <g font-family="Yu Gothic UI, sans-serif" font-size="15" fill="#0f172a">
+              <line x1="505" y1="88" x2="650" y2="52" stroke="#f97316" stroke-width="3"/>
+              <rect x="548" y="28" width="142" height="44" rx="8" fill="#fff7ed" stroke="#fdba74"/>
+              <text x="619" y="56" text-anchor="middle" font-weight="700">SearchOrange帯</text>
+              <line x1="480" y1="205" x2="650" y2="168" stroke="#2563eb" stroke-width="3"/>
+              <rect x="534" y="142" width="156" height="52" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+              <text x="612" y="164" text-anchor="middle" font-weight="700">PanelLock</text>
+              <text x="612" y="183" text-anchor="middle" font-size="12">差し替え10秒</text>
+              <line x1="520" y1="382" x2="660" y2="350" stroke="#2563eb" stroke-width="3"/>
+              <rect x="532" y="326" width="158" height="52" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+              <text x="611" y="348" text-anchor="middle" font-weight="700">WindBrace</text>
+              <text x="611" y="367" text-anchor="middle" font-size="12">脚ロック＋重り</text>
+              <line x1="238" y1="330" x2="86" y2="286" stroke="#2563eb" stroke-width="3"/>
+              <rect x="28" y="254" width="170" height="62" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+              <text x="113" y="276" text-anchor="middle" font-weight="700">SetupMap</text>
+              <text x="113" y="295" text-anchor="middle" font-size="12">外寸・足元面積を明示</text>
+              <line x1="230" y1="76" x2="86" y2="112" stroke="#2563eb" stroke-width="3"/>
+              <rect x="24" y="86" width="160" height="52" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+              <text x="104" y="108" text-anchor="middle" font-weight="700">FrameGuard</text>
+              <text x="104" y="127" text-anchor="middle" font-size="12">厚板＋角補強</text>
+            </g>
+          </svg>
+          <div class="concept-caption">コンセプトアートは、レビュー不満の多い「風・倒れ」「サイズ不一致」「ポスター差し替え」「初期品質」を商品構造に落とし込んだイメージ。</div>
+        </div>
+        <div class="feature-list">
+          <div class="feature-pill"><strong>1. SetupMap</strong><br>買う前に置けるか分かる寸法表示。</div>
+          <div class="feature-pill"><strong>2. WindBrace</strong><br>屋外不安を潰す補強脚・脚ロック・重り。</div>
+          <div class="feature-pill"><strong>3. PanelLock</strong><br>ポスター差し替えを短時間化する保持機構。</div>
+          <div class="feature-pill"><strong>4. FrameGuard</strong><br>面板反り・破損・部品不良を減らす品質設計。</div>
+          <div class="feature-pill"><strong>5. SearchOrange</strong><br>検索一覧で埋もれない識別カラーと寸法バッジ。</div>
+        </div>
+      </div>
+    </div>
+
+    <h3>プロダクト本体の差別化 5項目と「なぜ効くか」</h3>
+    <div class="diff-card">
+      <h4>1. SetupMap: 外寸・面板内寸・足元占有面積を商品本体とLPで固定表示</h4>
+      <div class="why-grid">
+        <div class="why-box"><span class="label">何を入れるか</span>本体フレームに対応ポスターサイズを刻印し、LP1枚目にW×D×H、面板内寸、足元占有面積、通路に置いた時の必要幅を表示する。</div>
+        <div class="why-box"><span class="label">なぜ効くか</span>レビューでは「サイズ」が高評価にも低評価にも出ている。つまり顧客はサイズを重視しているが、購入前の判断材料が足りない。寸法を先に断定すると、誤購入・返品・低評価を減らし、「ちゃんと置けた」という満足に変えられる。</div>
+        <div class="why-box"><span class="label">競合との差</span>競合は商品名や仕様欄に寸法を載せるだけで、店舗入口・歩道・駐車場など実際の置き場との関係が弱い。</div>
+        <div class="why-box"><span class="label">証明方法</span>人物比較、入口幅との比較、B2/B3対応表、足元面積の俯瞰図をLPの前半に配置する。</div>
+      </div>
+    </div>
+
+    <div class="diff-card">
+      <h4>2. WindBrace: 補強クロスバー・脚ロック・重り対応を標準設計にする</h4>
+      <div class="why-grid">
+        <div class="why-box"><span class="label">何を入れるか</span>脚部にロック機構、下部に補強クロスバー、脚先に滑り止めTPU、Pro SKUに5kg重り2個を同梱する。</div>
+        <div class="why-box"><span class="label">なぜ効くか</span>レビューで「風」52件、「倒れ」18件が出ており、A型看板の最大不安は屋外設置時の転倒である。ここを構造で解決できると、単なる看板ではなく営業損失を防ぐ道具として高単価化できる。</div>
+        <div class="why-box"><span class="label">競合との差</span>多くの競合は軽量・折りたたみを訴求するが、軽さは屋外利用では不安にもなる。軽いだけの商品から、安定を証明する商品へずらす。</div>
+        <div class="why-box"><span class="label">証明方法</span>扇風機テスト、傾き比較、重り装着前後、風速目安表を掲載し、強風時の使用条件も明記する。</div>
+      </div>
+    </div>
+
+    <div class="diff-card">
+      <h4>3. PanelLock: 強磁力フレーム＋上面スライドでポスター交換を簡単にする</h4>
+      <div class="why-grid">
+        <div class="why-box"><span class="label">何を入れるか</span>前面は強磁力フレーム、上面はポスターを差し込めるスライドレールにし、交換手順を4ステップで完結させる。</div>
+        <div class="why-box"><span class="label">なぜ効くか</span>高評価側で「ポスター」「簡単」が多く、A型看板は一度置いて終わりではなく、キャンペーンやメニュー変更で何度も差し替える商品である。交換が面倒だと毎回ストレスになり、磁力不足やズレは低評価に直結する。</div>
+        <div class="why-box"><span class="label">競合との差</span>競合は完成写真が中心で、差し替え手順・磁力・対応厚みの説明が不足しやすい。運用工程を見せることで、実務ユーザーに刺さる。</div>
+        <div class="why-box"><span class="label">証明方法</span>10秒交換の連続写真、対応ポスター厚み、磁力保持の簡易テスト、交換動画QRをLPと同梱紙に入れる。</div>
+      </div>
+    </div>
+
+    <div class="diff-card">
+      <h4>4. FrameGuard: 面板厚・角補強・梱包強化で初期不良を減らす</h4>
+      <div class="why-grid">
+        <div class="why-box"><span class="label">何を入れるか</span>面板厚を強化し、角に補強材を入れ、配送時は角当て＋二重箱＋検品シールを採用する。</div>
+        <div class="why-box"><span class="label">なぜ効くか</span>低評価では「梱包」「部品」「壊れ」「不良」が出ている。A型看板は届いた時点で曲がり・割れ・部品不足があると、使用前に評価が落ちる。初期品質はレビュー改善に直結する。</div>
+        <div class="why-box"><span class="label">競合との差</span>価格3,980円帯の商品は、コストを抑えるため梱包や面板品質が見えにくい。品質を見える化すれば、価格が少し高くても納得理由になる。</div>
+        <div class="why-box"><span class="label">証明方法</span>断面比較、角補強アップ、梱包状態、検品済みシール、初期不良時の交換導線を画像で見せる。</div>
+      </div>
+    </div>
+
+    <div class="diff-card">
+      <h4>5. SearchOrange: 上縁オレンジ帯と寸法バッジで検索一覧から目立たせる</h4>
+      <div class="why-grid">
+        <div class="why-box"><span class="label">何を入れるか</span>本体上縁に細いオレンジ帯を入れ、メイン画像左上に「H90cm」「B2対応」「屋外Pro」などの寸法バッジを配置する。</div>
+        <div class="why-box"><span class="label">なぜ効くか</span>価格が3,980円に集中しているため、検索結果では見た目が似る。クリックされなければ、安定性や差し替えやすさの説明まで読まれない。まず一覧で視認性を取り、LP内でSetupMapやWindBraceへ誘導する必要がある。</div>
+        <div class="why-box"><span class="label">競合との差</span>競合画像は白・銀・黒のフレーム写真が多く、サムネイルで違いが出にくい。色帯は商品識別とブランド記憶を同時に作れる。</div>
+        <div class="why-box"><span class="label">証明方法</span>検索結果風の比較画像を作り、競合サムネイルの中で視認性が高いことをLP・広告クリエイティブで検証する。</div>
+      </div>
+    </div>
+
+    <h3>SKU設計</h3>
+    <table>
+      <thead><tr><th>SKU</th><th class="num">価格目安</th><th>役割</th><th>主な仕様</th></tr></thead>
+      <tbody>
+        <tr><td>Lite</td><td class="num">3,480〜3,980円</td><td>検索流入・価格比較対策</td><td>片面、屋内向け、軽量、基本機能</td></tr>
+        <tr><td>Core</td><td class="num">4,980〜5,980円</td><td>主力販売・レビュー蓄積</td><td>両面、標準脚、寸法訴求、差し替え簡単</td></tr>
+        <tr><td>Pro</td><td class="num">7,980〜8,990円</td><td>屋外・風対策層</td><td>補強脚、脚ロック、重り同梱、梱包強化</td></tr>
+      </tbody>
+    </table>
+
+    <h2>9. LP・商品ページ改善提案</h2>
+    <p>1枚目画像では、商品写真だけでなく「外寸W×D×H」「面板内寸」「足元占有面積」「屋内/屋外対応」「重り対応」をバッジ化する。検索結果でも見える範囲に寸法情報を置くことで、サイズ不一致の低評価を事前に減らす。</p>
+    <p>2枚目以降では、風対策を実写で見せる。脚ロック、補強バー、重り装着、設置面ごとの注意点を並べ、屋外利用者の不安を先に解消する。強風時の利用不可条件も明記し、過剰期待による低評価を防ぐ。</p>
+    <p>ポスター差し替えについては、4コマ手順、対応サイズ表、磁力・固定方法、交換動画QRを掲載する。低評価側で「ポスター」が最も多いことから、差し替え機構は購入前に理解させる必要がある。</p>
+    <p>品質面では、面板厚、角補強、梱包状態、検品シールを見せる。競合上位ASINでも不良・部品・梱包の不満が出ているため、ここは価格を上げる根拠にもなる。</p>
+
+    <h2>10. 参入戦略</h2>
+    <h3>短期: 3,980円帯で検索面を取る</h3>
+    <p>Lite SKUを3,980円以下に置き、主要キーワードで露出を取る。ただし、低価格品には屋外耐風を過剰に約束しない。商品ページでは、屋内・短時間イベント向けと明確に位置づける。</p>
+    <h3>中期: Core SKUにレビューを集約する</h3>
+    <p>主力は4,980〜5,980円のCore SKUに置く。価格は競合より高くても、寸法マップ、差し替え手順、安定性訴求を1ページで完結させる。親子ASINを整理し、レビュー分散を避ける。</p>
+    <h3>長期: Pro SKUで低評価要因を利益商品化する</h3>
+    <p>風・倒れ・重りへの不満は、裏返すと高単価SKUの購入理由になる。Pro SKUでは重り同梱、脚補強、梱包強化を前面に出し、屋外常設・イベント用途に絞って訴求する。</p>
+
+    <h2>11. 優先アクション</h2>
+    <table>
+      <thead><tr><th class="num">優先度</th><th>アクション</th><th>目的</th></tr></thead>
+      <tbody>
+        <tr><td class="num">1</td><td>競合上位のB0BTLFK88S、B086PH949H、B086PB3F7RのLP画像・仕様を詳細確認</td><td>高評価競合の勝ち要因を把握</td></tr>
+        <tr><td class="num">2</td><td>自社LPの1枚目に寸法・設置面・対応ポスターサイズを固定表示</td><td>サイズ不一致の低評価を予防</td></tr>
+        <tr><td class="num">3</td><td>風対策の実験画像・動画を作成</td><td>最大関心テーマを差別化に変える</td></tr>
+        <tr><td class="num">4</td><td>ポスター差し替え手順と磁力仕様を明記</td><td>運用不安を解消</td></tr>
+        <tr><td class="num">5</td><td>梱包・検品の見える化を商品画像に入れる</td><td>初期不良レビューの抑制</td></tr>
+        <tr><td class="num">6</td><td>Core SKUにレビューを集約するASIN設計を行う</td><td>レビュー分散を避け、検索順位を上げる</td></tr>
+      </tbody>
+    </table>
+
+    <h2>12. 結論</h2>
+    <p>A型看板カテゴリは、3,980円帯に競合が密集し、機能も見た目も似通っている。レビュー上の差は「価格」よりも「購入後に困ったかどうか」で生まれている。特に、風で倒れる、サイズが合わない、ポスター交換が分かりにくい、届いた時点で壊れている、という失敗体験が低評価を生んでいる。</p>
+    <p>新規参入または商品改善では、低評価要因を先回りして潰す設計が最も有効である。LPでは寸法と設置条件を1枚目で断定し、商品では安定性・差し替え性・梱包品質を証明する。価格だけで戦うのではなく、「失敗しないA型看板」としてポジションを取ることが、競合に対する最も現実的な勝ち筋である。</p>
+  </main>
+</body>
+</html>

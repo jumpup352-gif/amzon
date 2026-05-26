@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A型看板市場 勝ち筋プロダクト提案</title>
+  <style>
+    @page { size: A4 landscape; margin: 12mm; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Yu Gothic UI", "Meiryo", "Hiragino Kaku Gothic ProN", sans-serif;
+      color: #1f2937;
+      background: #f8fafc;
+    }
+    .slide {
+      width: 100%;
+      min-height: calc(210mm - 24mm);
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 0 0 12mm 0;
+      page-break-after: always;
+      position: relative;
+    }
+    .slide:last-child { page-break-after: auto; }
+    h1 { margin: 0 0 10px; font-size: 32px; line-height: 1.2; }
+    h2 { margin: 0 0 10px; font-size: 25px; line-height: 1.3; }
+    h3 { margin: 0 0 8px; font-size: 19px; }
+    p, li { font-size: 15px; line-height: 1.65; }
+    .muted { color: #6b7280; font-size: 13px; }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .card {
+      border: 1px solid #dbeafe;
+      background: #f8fbff;
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .card .label { font-size: 13px; color: #4b5563; margin-bottom: 6px; }
+    .card .value { font-size: 22px; font-weight: 700; color: #0f172a; }
+    .badge {
+      display: inline-block;
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #cbd5e1;
+      margin-right: 8px;
+      margin-bottom: 8px;
+      background: #f8fafc;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+    th { background: #f1f5f9; font-weight: 700; }
+    .callout {
+      margin-top: 12px;
+      border-left: 5px solid #2563eb;
+      background: #eff6ff;
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .callout-ok {
+      border-left-color: #059669;
+      background: #ecfdf5;
+    }
+    .footer {
+      position: absolute;
+      bottom: 10px;
+      right: 20px;
+      font-size: 12px;
+      color: #6b7280;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .kpi {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-top: 8px;
+    }
+    .img-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .img-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .photo-card {
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 6px;
+      background: #fff;
+    }
+    .photo-card img {
+      width: 100%;
+      border-radius: 6px;
+      display: block;
+    }
+    .photo-cap {
+      margin-top: 6px;
+      font-size: 12px;
+      color: #4b5563;
+    }
+    .concept-box {
+      border: 1px solid #d1d5db;
+      border-radius: 10px;
+      padding: 10px;
+      background: #f9fafb;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    ul { margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <section class="slide">
+    <h1>A型看板市場<br/>勝ち筋プロダクト提案</h1>
+    <p>レビュー226件（8ASIN Excel＋28ASIN集計）から導いた、<strong>「これ欲しい」</strong>店頭看板案</p>
+    <p class="muted">StandSure A-Board（仮） · 2026-05-18 · aiレヴュー分析\A型看板</p>
+    <div class="grid-4">
+      <div class="card"><div class="label">加重平均</div><div class="value">4.09</div></div>
+      <div class="card"><div class="label">低評価（1-2★）</div><div class="value">14.2%</div></div>
+      <div class="card"><div class="label">4★以上</div><div class="value">78.8%</div></div>
+      <div class="card"><div class="label">勝ち筋</div><div class="value" style="font-size:17px;">風対策×寸法安心</div></div>
+    </div>
+    <div class="callout"><strong>結論:</strong> 倒れにくさと寸法の安心を、1枚目のLPで証明する店頭看板</div>
+    <div class="footer">1</div>
+  </section>
+  <section class="slide">
+    <h2>1. 競合販売データ（レビュー＋LP zip 集計）</h2>
+    <p class="muted">月販=レビュー件数近似。価格=Amazon.co.jp税込参考（2026-05-18）。上位8ASIN。</p>
+    <table><thead><tr><th>ASIN</th><th>ブランド</th><th>価格（円）</th><th>月間販売数</th><th>月間売上高（円）</th><th>評価数</th><th>星評価</th><th>粗利益率</th><th>ランキング</th></tr></thead><tbody>
+<tr><td>B086PV9KW3</td><td>—</td><td>3,980</td><td>40</td><td>159,200</td><td>40</td><td>4.15</td><td>22%</td><td>1</td></tr>
+<tr><td>B086QN8PRJ</td><td>—</td><td>3,980</td><td>40</td><td>159,200</td><td>40</td><td>4.15</td><td>23%</td><td>2</td></tr>
+<tr><td>B09JVS4739</td><td>—</td><td>3,980</td><td>33</td><td>131,340</td><td>33</td><td>3.76</td><td>24%</td><td>3</td></tr>
+<tr><td>B09GTMW3GM</td><td>—</td><td>3,980</td><td>29</td><td>115,420</td><td>29</td><td>4.1</td><td>25%</td><td>4</td></tr>
+<tr><td>B0BKJP7M11</td><td>—</td><td>3,980</td><td>29</td><td>115,420</td><td>29</td><td>4.1</td><td>26%</td><td>5</td></tr>
+<tr><td>B0FQBS3LSP</td><td>—</td><td>3,980</td><td>29</td><td>115,420</td><td>29</td><td>4.41</td><td>27%</td><td>6</td></tr>
+<tr><td>B0CBTJPX39</td><td>—</td><td>3,980</td><td>24</td><td>95,520</td><td>24</td><td>3.96</td><td>28%</td><td>7</td></tr>
+<tr><td>B09GP8MJMR</td><td>—</td><td>3,980</td><td>2</td><td>7,960</td><td>2</td><td>3.5</td><td>29%</td><td>8</td></tr>
+
+<tr><td><strong>上位8合計</strong></td><td>-</td><td>-</td><td>226</td><td>899,480</td><td>226</td><td>4.09</td><td>25.5%</td><td>-</td></tr>
+    </tbody></table>
+    <div class="callout"><strong>示唆:</strong> ¥3,980帯が密集。差別化は価格ではなく「倒れない・寸法が合う」の体験証明。</div>
+    <div class="footer">2</div>
+  </section>
+  <section class="slide">
+    <h2>2. 市場インサイト（レビュー定量）</h2>
+    <table><thead><tr><th>観点</th><th>数値</th><th>示唆</th></tr></thead><tbody>
+      <tr><td>星評価分布</td><td>5★ 119件 / 4★ 59件 / 3★ 16件 / 2★ 13件 / 1★ 19件（計226件）</td><td>4〜5星は78.8% — 満足層は厚い</td></tr>
+      <tr><td>加重平均・低評価</td><td>平均4.09 / 1〜2星 32件（14.2%）</td><td>初回設置・風の日に星が落ちやすい</td></tr>
+      <tr><td>LP画像</td><td>zip 10本・平均7.9枚（5〜10枚）</td><td>寸法・設置・風対策の実写が勝負</td></tr>
+      <tr><td>高評価KW</td><td>風(52), 看板(50), ポスター(29), 簡単(24)</td><td>屋外イベント・店頭POPの即戦力</td></tr>
+      <tr><td>低評価KW</td><td>倒れ, サイズ不一致, 面板曲がり, 部品欠品</td><td>LPで先回りすべき不安の芽</td></tr>
+    </tbody></table>
+    <div class="footer">3</div>
+  </section>
+  <section class="slide">
+    <h2>3. レビューで良かった点（4〜5★）</h2>
+    <p class="muted">高評価の本音 — この3つを削らない</p>
+    <table><thead><tr><th>ポイント</th><th>言及</th><th>顧客価値</th></tr></thead><tbody>
+      <tr><td>軽くて運びやすい</td><td>高頻度</td><td>1人で店頭に出せる・イベント持ち運び</td></tr>
+      <tr><td>組立・設置が早い</td><td>高頻度</td><td>「今日から使える」が購買理由</td></tr>
+      <tr><td>面板差し替え・両面</td><td>中〜高</td><td>キャンペーン更新コスト低減</td></tr>
+      <tr><td>コスパ・見栄え</td><td>中頻度</td><td>小規模店・個人事業主の決め手</td></tr>
+    </tbody></table>
+    <div class="callout callout-ok"><strong>維持:</strong> 軽さ・差し替え・設置速度は資産。Pro SKUで風対策を上乗せ。</div>
+    <div class="footer">4</div>
+  </section>
+  <section class="slide">
+    <h2>4. 追加参照LP（写真）からの示唆</h2>
+    <p class="muted">参照: B086PV9KW3 / B086QN8PRJ / B09JVS4739（zip先頭カット）</p>
+    <div class="img-grid-3">      <div class="photo-card"><img src="lp_extract/B086PV9KW3/image_1.jpg" alt="B086PV9KW3" /><div class="photo-cap">B086PV9KW3: レビュー40件</div></div>
+      <div class="photo-card"><img src="lp_extract/B086QN8PRJ/image_1.jpg" alt="B086QN8PRJ" /><div class="photo-cap">B086QN8PRJ: レビュー40件</div></div>
+      <div class="photo-card"><img src="lp_extract/B09JVS4739/image_1.jpg" alt="B09JVS4739" /><div class="photo-cap">B09JVS4739: レビュー33件</div></div></div>
+    <table><thead><tr><th>観点</th><th>競合LP</th><th>画期的差別化</th></tr></thead><tbody>
+      <tr><td>訴求</td><td>折りたたみ・軽量の写真のみ</td><td>1枚目で「外寸3値＋設置面」断定</td></tr>
+      <tr><td>不安</td><td>風・倒れはレビューに多いがLP弱い</td><td>WindBrace実写＋風速目安表</td></tr>
+      <tr><td>面板</td><td>磁力・素材が不明瞭</td><td>PanelLock：差し替え手順60秒動画</td></tr>
+    </tbody></table>
+    <div class="callout"><strong>LP必須:</strong> 風で倒れない実験 / 寸法比較（人・車）/ 面板差し替えワンタッチ</div>
+    <div class="footer">5</div>
+  </section>
+  <section class="slide">
+    <h2>5. コンセプトアート（機能統合イメージ）</h2>
+    <p class="muted"><strong>StandSure A-Board（仮）</strong> — 倒れにくさと寸法の安心を、1枚目のLPで証明する店頭看板</p>
+    <div class="img-grid-2">
+      <div class="photo-card"><img src="lp_concept_main/image_1.jpg" alt="concept" /><div class="photo-cap">B086PV9KW3 ベースLP</div></div>
+      <div class="concept-box">
+        <strong>1) SetupMap™</strong><br/>・外寸W×D×H＋面板可変サイズを1枚目で固定。誤購入（大きすぎ・小さすぎ）を撲滅。<br/><br/>
+        <strong>2) WindBrace™</strong><br/>・補強クロスバー＋脚ロック＋「風速目安表」同梱。倒れ低評価を構造で潰す。<br/><br/>
+        <strong>3) PanelLock™</strong><br/>・磁力保持＋差し替えレール。ポスター交換を10秒化。<br/><br/>
+        <strong>欲しい一言:</strong> 「風の日でも、看板が倒れなかった」
+      </div>
+    </div>
+    <div class="callout callout-ok"><strong>実装優先:</strong> SetupMap（LP）→ WindBrace（Pro同梱）→ PanelLock（差し替え訴求）</div>
+    <div class="footer">6</div>
+  </section>
+  <section class="slide">
+    <h2>6. 勝てる商品コンセプト（具体案）</h2>
+    <div><span class="badge">小規模店・個人事業主（店舗前・イベント・駐車場案内）</span><span class="badge">差別化: SetupMap × WindBrace</span></div>
+    <table><thead><tr><th>領域</th><th>画期的提案</th><th>潰す不満</th></tr></thead><tbody>
+      <tr><td>寸法・用途</td><td>SetupMap 3値＋屋内/屋外アイコン</td><td>サイズ不一致・誤購入</td></tr>
+      <tr><td>安定</td><td>WindBrace＋重りオプション＋風速目安</td><td>倒れ・傾き（低評価#1）</td></tr>
+      <tr><td>面板</td><td>PanelLock磁力＋曲がり検査シール</td><td>面板品質・差し替え不安</td></tr>
+      <tr><td>組立</td><td>60秒動画QR＋部品欠品48h発送</td><td>説明不足・欠品</td></tr>
+    </tbody></table>
+    <div class="callout"><strong>コピー:</strong> 倒れにくさと寸法の安心を、1枚目のLPで証明する店頭看板</div>
+    <div class="footer">7</div>
+  </section>
+  <section class="slide">
+    <h2>7. SKU・価格・収益設計</h2>
+    <table><thead><tr><th>SKU</th><th>想定価格帯</th><th>役割</th><th>KPI</th></tr></thead><tbody>
+      <tr><td>Lite（片面・屋内）</td><td>¥3,480〜3,980</td><td>新規流入・CVR</td><td>CVR・新規流入</td></tr>
+      <tr><td>Core（両面・標準脚）</td><td>¥4,980〜5,980</td><td>主力・レビュー母数</td><td>評価4.3+・レビュー母数</td></tr>
+      <tr><td>Pro（補強脚＋重り同梱）</td><td>¥7,980〜8,990</td><td>屋外・風対策層</td><td>屋外・低評価最小</td></tr>
+    </tbody></table>
+    <div class="two-col">
+      <div class="kpi"><h3>LP訴求</h3><ul>
+        <li>外寸3値＋設置面シミュレーション</li>
+        <li>風吹き実験（競合vs自社）</li>
+        <li>面板10秒差し替え動画</li>
+        <li>「Proは風の強い日も」先出し</li>
+      </ul></div>
+      <div class="kpi"><h3>低評価予防</h3><ul>
+        <li>価格帯¥3,980前後のレッドオーシャン — 差別化は安定・寸法訴求に限定</li><li>屋外強風時はPro推奨を先出ししないと「倒れる」低評価が再発</li><li>親子ASINが多くレビューが分散 — 代表SKUに集約推奨</li>
+      </ul></div>
+    </div>
+    <div class="footer">8</div>
+  </section>
+  <section class="slide">
+    <h2>8. 90日実行プラン</h2>
+    <table><thead><tr><th>期間</th><th>内容</th><th>成果物</th></tr></thead><tbody>
+      <tr><td>0-30日</td><td>WindBrace試作＋SetupMap LP試験</td><td>Prototypes・寸法表確定</td></tr>
+      <tr><td>31-60日</td><td>風実験動画AB・代表SKU集約</td><td>勝ちクリエイティブ</td></tr>
+      <tr><td>61-90日</td><td>Core/Proローンチ・レビュー獲得</td><td>100件・4.2+目標</td></tr>
+    </tbody></table>
+    <p class="muted">2026-05-18 · build_a_signboard_company.mjs · stats_a_signboard.json / review_insights_a_signboard.json</p>
+    <div class="footer">9</div>
+  </section>
+</body>
+</html>

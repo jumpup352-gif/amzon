@@ -1,0 +1,237 @@
+﻿{
+    "Generated":  "2026-05-22 20:54",
+    "Category":  "手すり",
+    "Summary":  {
+                    "TotalReviews":  60,
+                    "MarketAvg":  4.17,
+                    "Low12":  6,
+                    "Low12Pct":  10,
+                    "High45":  49,
+                    "High45Pct":  81.7,
+                    "RatingDistribution":  {
+                                               "2":  2,
+                                               "4":  18,
+                                               "5":  31,
+                                               "1":  4,
+                                               "3":  5
+                                           }
+                },
+    "Rows":  [
+                 {
+                     "ASIN":  "B0CGDK4LVR",
+                     "Reviews":  41,
+                     "Avg":  4.15,
+                     "Low12":  5,
+                     "High45":  34,
+                     "Images":  16
+                 },
+                 {
+                     "ASIN":  "B0F88XGMLV",
+                     "Reviews":  6,
+                     "Avg":  4.67,
+                     "Low12":  0,
+                     "High45":  5,
+                     "Images":  0
+                 },
+                 {
+                     "ASIN":  "B0FJKTYSFY",
+                     "Reviews":  13,
+                     "Avg":  4,
+                     "Low12":  1,
+                     "High45":  10,
+                     "Images":  0
+                 }
+             ],
+    "KeywordCounts":  [
+                          {
+                              "Term":  "ドリル",
+                              "Count":  33
+                          },
+                          {
+                              "Term":  "アンカー",
+                              "Count":  26
+                          },
+                          {
+                              "Term":  "穴",
+                              "Count":  20
+                          },
+                          {
+                              "Term":  "設置",
+                              "Count":  20
+                          },
+                          {
+                              "Term":  "しっかり",
+                              "Count":  18
+                          },
+                          {
+                              "Term":  "コンクリート",
+                              "Count":  14
+                          },
+                          {
+                              "Term":  "簡単",
+                              "Count":  14
+                          },
+                          {
+                              "Term":  "階段",
+                              "Count":  14
+                          },
+                          {
+                              "Term":  "ボルト",
+                              "Count":  11
+                          },
+                          {
+                              "Term":  "固定",
+                              "Count":  10
+                          },
+                          {
+                              "Term":  "工具",
+                              "Count":  9
+                          },
+                          {
+                              "Term":  "ナット",
+                              "Count":  6
+                          },
+                          {
+                              "Term":  "説明",
+                              "Count":  5
+                          },
+                          {
+                              "Term":  "ビス",
+                              "Count":  4
+                          },
+                          {
+                              "Term":  "錆",
+                              "Count":  4
+                          },
+                          {
+                              "Term":  "追加",
+                              "Count":  2
+                          },
+                          {
+                              "Term":  "ぐらつ",
+                              "Count":  2
+                          },
+                          {
+                              "Term":  "屋外",
+                              "Count":  2
+                          },
+                          {
+                              "Term":  "丈夫",
+                              "Count":  1
+                          },
+                          {
+                              "Term":  "欠品",
+                              "Count":  1
+                          },
+                          {
+                              "Term":  "介護",
+                              "Count":  1
+                          },
+                          {
+                              "Term":  "重い",
+                              "Count":  0
+                          }
+                      ],
+    "LowSamples":  [
+                       {
+                           "SourceASIN":  "B0CGDK4LVR",
+                           "Rating":  2,
+                           "Title":  "使えないものは付属品で要らない！",
+                           "Text":  "コンクリートアンカーとドリルは使えない。\n市販のものを使った方が良いです！\n",
+                           "Variation":  "サイズ: 60cm"
+                       },
+                       {
+                           "SourceASIN":  "B0CGDK4LVR",
+                           "Rating":  1,
+                           "Title":  "付属部品ががない",
+                           "Text":  "アンカ－用の固定ナットが、１個も入っていなく自前で購入\n",
+                           "Variation":  "サイズ: 100cm"
+                       },
+                       {
+                           "SourceASIN":  "B0CGDK4LVR",
+                           "Rating":  1,
+                           "Title":  "部品が足りなかった",
+                           "Text":  "M8ナットが同梱されてませんでした\n",
+                           "Variation":  "サイズ: 160cm"
+                       },
+                       {
+                           "SourceASIN":  "B0CGDK4LVR",
+                           "Rating":  1,
+                           "Title":  "部品",
+                           "Text":  "M8ナットが同梱されてませんでした\n最悪です\n",
+                           "Variation":  "サイズ: 100cm"
+                       },
+                       {
+                           "SourceASIN":  "B0CGDK4LVR",
+                           "Rating":  2,
+                           "Title":  "それなりの電動工具がないと無理",
+                           "Text":  "皆さんのコメントを拝見すると簡単に取り付け出来るイメージでしたが、実際は大変でした。\n追加で①電動ドリル（手持ちの充電式ドリルでは歯が立ちませんでした）②タイル用ドリル歯③コンクリートボンドを購入し、かなりの出費となってしまいました涙\n",
+                           "Variation":  "サイズ: 160cm"
+                       },
+                       {
+                           "SourceASIN":  "B0FJKTYSFY",
+                           "Rating":  1,
+                           "Title":  "残念な商品",
+                           "Text":  "支柱の穴に手摺のポールが通らなくて、無理に押し込んだら傷がついた\n",
+                           "Variation":  "色: ナチュラル | サイズ: 100cm"
+                       }
+                   ],
+    "HighSamples":  [
+                        {
+                            "SourceASIN":  "B0CGDK4LVR",
+                            "Rating":  5,
+                            "Title":  "設置も容易でした",
+                            "Text":  "庭に行く3段の階段の手すりに購入したが、設置も容易でした\n",
+                            "Variation":  "サイズ: 80cm"
+                        },
+                        {
+                            "SourceASIN":  "B0CGDK4LVR",
+                            "Rating":  5,
+                            "Title":  "なかなか良かった",
+                            "Text":  "160cmで２脚ですがしっかりした品でした\n下穴ドリルは8.5mm\nイモネジはスペアが4本付いてました\n設置にあたり　念の為アンカーボルトはステンの品に替えましたが　付属のアンカーボルトの質も悪くはなさそうです\n",
+                            "Variation":  "サイズ: 160cm"
+                        },
+                        {
+                            "SourceASIN":  "B0CGDK4LVR",
+                            "Rating":  4,
+                            "Title":  "最高",
+                            "Text":  "設置に必要な部品、工具が一式入っていたのでたすかりました。\n",
+                            "Variation":  "サイズ: 100cm"
+                        },
+                        {
+                            "SourceASIN":  "B0CGDK4LVR",
+                            "Rating":  4,
+                            "Title":  "振動ドリルは冷却必要",
+                            "Text":  "コンクリートな穴あけに苦労しまた。付属の8mmに対して下穴8.5mmはチョット厳しいと思います。途中で摩耗の為か進まず手持ちの10mmに変えました。アンカー長は長過ぎる様な気がします。あと10mm短ければ楽だった。計算したら\n強度的には問題ないと思います。\n振動ドリルは加熱に弱いので、休ませながら施工する方が、結果的に早く済みます。\n間違えたのは、最初に支柱の上部のバーの金具完全に締めてから、アンカー位置決めて下さい。\n私はその事知らないで、アンカー先に打ってから後からバーを付ける時、締めてあらぬ方向向いてしまい、がたつき出ましたので、ゴムのパッキンで収めました。皆様お気を付けてくださいね。\n",
+                            "Variation":  "サイズ: 140cm"
+                        },
+                        {
+                            "SourceASIN":  "B0CGDK4LVR",
+                            "Rating":  5,
+                            "Title":  "今のところ",
+                            "Text":  "仕事で購入しました。\n取付は分かりやすく簡単に施工出来ました。今のところは問題ないです。\n",
+                            "Variation":  ""
+                        },
+                        {
+                            "SourceASIN":  "B0CGDK4LVR",
+                            "Rating":  5,
+                            "Title":  "しっかりしています",
+                            "Text":  "施工はアンカードリルが必要だが難しくはなく、しっかりしています。\n",
+                            "Variation":  "サイズ: 160cm"
+                        },
+                        {
+                            "SourceASIN":  "B0CGDK4LVR",
+                            "Rating":  5,
+                            "Title":  "DIYで取り付けしました。",
+                            "Text":  "160cmで二脚なので、簡単に歪まないか？と不安ながら、急ぎ必要になったので購入。\n自分で施工しましたが、かなりガッチリとしていて、体重80kgオーバーでもぶら下がれるくらいでした。\nアンカーボルトだけはホームセンターでステンレスのワンサイズ太いもの(10mm)を用意しました。\n",
+                            "Variation":  "サイズ: 160cm"
+                        },
+                        {
+                            "SourceASIN":  "B0CGDK4LVR",
+                            "Rating":  5,
+                            "Title":  "付けやすい",
+                            "Text":  "工具からなにまで入っていたので、付けやすかったです\n",
+                            "Variation":  "サイズ: 60cm"
+                        }
+                    ]
+}

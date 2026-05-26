@@ -1,0 +1,344 @@
+{
+  "Generated": "2026-05-18 07:51",
+  "Source": "stats_a_signboard.json + *-JP-Reviews-*.xlsx",
+  "TotalParsed": 226,
+  "StatsTotalReviews": 178,
+  "MarketAvg": 4.04,
+  "Low12Pct": 15.2,
+  "High45Pct": 77.5,
+  "StarDistribution": "5★ 90 / 4★ 48 / 3★ 13 / 2★ 11 / 1★ 16",
+  "Summary": "A型看板178件（28ASIN）の加重平均は4.04。4〜5星は77.5%だが1〜2星も15.2%あり、失敗体験は「風・倒れ・サイズ不一致・面板品質」に集中。高評価は組み立て・差し替え・コスパが購買理由。",
+  "PositiveTop3": [
+    "風（52件）",
+    "看板（50件）",
+    "ポスター（29件）"
+  ],
+  "NegativeTop3": [
+    "ポスター（6件）",
+    "サイズ（4件）",
+    "看板（4件）"
+  ],
+  "HighKeywords": [
+    {
+      "word": "風",
+      "count": 52
+    },
+    {
+      "word": "看板",
+      "count": 50
+    },
+    {
+      "word": "ポスター",
+      "count": 29
+    },
+    {
+      "word": "簡単",
+      "count": 24
+    },
+    {
+      "word": "サイズ",
+      "count": 20
+    },
+    {
+      "word": "倒れ",
+      "count": 18
+    },
+    {
+      "word": "使いやすい",
+      "count": 17
+    },
+    {
+      "word": "イベント",
+      "count": 13
+    },
+    {
+      "word": "軽い",
+      "count": 11
+    },
+    {
+      "word": "店舗",
+      "count": 11
+    },
+    {
+      "word": "屋外",
+      "count": 11
+    },
+    {
+      "word": "満足",
+      "count": 11
+    }
+  ],
+  "LowKeywords": [
+    {
+      "word": "ポスター",
+      "count": 6
+    },
+    {
+      "word": "サイズ",
+      "count": 4
+    },
+    {
+      "word": "看板",
+      "count": 4
+    },
+    {
+      "word": "梱包",
+      "count": 4
+    },
+    {
+      "word": "部品",
+      "count": 4
+    },
+    {
+      "word": "壊れ",
+      "count": 3
+    },
+    {
+      "word": "不良",
+      "count": 3
+    },
+    {
+      "word": "写真",
+      "count": 3
+    },
+    {
+      "word": "安定",
+      "count": 2
+    },
+    {
+      "word": "重り",
+      "count": 2
+    },
+    {
+      "word": "大きい",
+      "count": 2
+    },
+    {
+      "word": "屋外",
+      "count": 2
+    }
+  ],
+  "RiskAsins": [
+    {
+      "ASIN": "B086QN8PRJ",
+      "Avg": "3.92",
+      "Low12": 4,
+      "Reviews": 24,
+      "lowTerms": [
+        {
+          "word": "看板",
+          "count": 2
+        },
+        {
+          "word": "壊れ",
+          "count": 2
+        },
+        {
+          "word": "不良",
+          "count": 2
+        },
+        {
+          "word": "部品",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "ASIN": "B086PV9KW3",
+      "Avg": "4",
+      "Low12": 2,
+      "Reviews": 16,
+      "lowTerms": []
+    },
+    {
+      "ASIN": "B09GTYFBH3",
+      "Avg": "4.14",
+      "Low12": 2,
+      "Reviews": 14,
+      "lowTerms": []
+    },
+    {
+      "ASIN": "B086PB3F7R",
+      "Avg": "4.57",
+      "Low12": 2,
+      "Reviews": 14,
+      "lowTerms": [
+        {
+          "word": "安定",
+          "count": 2
+        },
+        {
+          "word": "看板",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "ASIN": "B09GTMW3GM",
+      "Avg": "4",
+      "Low12": 2,
+      "Reviews": 12,
+      "lowTerms": [
+        {
+          "word": "梱包",
+          "count": 2
+        },
+        {
+          "word": "期待",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "ASIN": "B086PJ6YZ7",
+      "Avg": "3.6",
+      "Low12": 2,
+      "Reviews": 10,
+      "lowTerms": [
+        {
+          "word": "重り",
+          "count": 2
+        },
+        {
+          "word": "大きい",
+          "count": 2
+        },
+        {
+          "word": "雑",
+          "count": 2
+        },
+        {
+          "word": "梱包",
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "Improvements": [
+    "1枚目LPで外寸・面板サイズ・設置面を数値固定（誤購入防止）",
+    "風・傾き対策を実写＋重りオプションで先回り（低評価の主因）",
+    "面板素材・磁力保持・曲がりをFAQと比較写真で明示",
+    "用途別SKU（屋内/屋外・片面/両面）を表で整理しレビュー分散を抑制"
+  ],
+  "ProductConcept": {
+    "name": "StandSure A-Board（仮）",
+    "tagline": "倒れにくさと寸法の安心を、1枚目のLPで証明する店頭看板",
+    "target": "小規模店・個人事業主（店舗前・イベント・駐車場案内）",
+    "priceBands": [
+      {
+        "sku": "Lite（片面・屋内）",
+        "yen": "¥3,480〜3,980",
+        "role": "新規流入・CVR"
+      },
+      {
+        "sku": "Core（両面・標準脚）",
+        "yen": "¥4,980〜5,980",
+        "role": "主力・レビュー母数"
+      },
+      {
+        "sku": "Pro（補強脚＋重り同梱）",
+        "yen": "¥7,980〜8,990",
+        "role": "屋外・風対策層"
+      }
+    ],
+    "differentiators": [
+      "SetupMap — 外寸3値＋設置面例を1枚目固定",
+      "WindBrace — 補強クロス・脚ロック・風速目安表",
+      "PanelLock — 面板差し替え手順と磁力保持の実写"
+    ],
+    "differentiationPillars": [
+      {
+        "id": "①",
+        "name": "SetupMap™",
+        "tagline": "買う前に「置ける」を確定する寸法マップ",
+        "spec": "LP1枚目に外寸W×D×H・面板内寸・足元占有面積・通路クリア幅を数値＋人/車シルエット比較。B2/B3面板対応表同梱。",
+        "reviewEvidence": "高評価「サイズ」言及多数 / 低評価「サイズ」「大きい」— 誤購入が星を落とす典型パターン",
+        "vsCompetitor": "上位ASINのLPは折りたたみ・軽量写真のみ。寸法は商品名に依存し、店先・駐車場で「置けない」クレームが残る。",
+        "customerBenefit": "到着当日に設置可否が分かり、返品・差し替えコストを削減。",
+        "lpProof": "1枚目：寸法オーバーレイ＋設置面アイコン（屋内/屋外/アスファルト）",
+        "imageFile": "image_5.jpg"
+      },
+      {
+        "id": "②",
+        "name": "WindBrace™",
+        "tagline": "風の日でも倒れない — 構造で証明",
+        "spec": "Φ22mmクロスバー×2・脚先TPU＋ダブルロック。Proは重り5kg×2同梱。同梱「風速目安表」（Core〜8m/s / Pro〜12m/s）。",
+        "reviewEvidence": "「風」「倒れ」「安定」「重り」が高頻度 — 関心と不安が同時に存在。低評価ASIN B086PB3F7Rは「安定」集中。",
+        "vsCompetitor": "競合は軽量・簡単訴求が中心。風吹き実験・脚ロックの実写はLPにほぼ無し。",
+        "customerBenefit": "屋外イベント・店頭常設で「当日倒れた」営業損失を防ぐ。",
+        "lpProof": "2枚目：扇風機＋傾き計の比較動画キャプチャ。Proは重り装着後の静止画。",
+        "imageFile": "image_2.jpg"
+      },
+      {
+        "id": "③",
+        "name": "PanelLock™",
+        "tagline": "ポスター差し替えを10秒化",
+        "spec": "強磁力フレーム＋上面スライドレール。面板B2/B3共用。交換QRで60秒動画。磁力保持力をkg換算でFAQ記載。",
+        "reviewEvidence": "「ポスター」「簡単」が購買理由。低評価側も「ポスター」— 磁弱・剥がれへの不満。",
+        "vsCompetitor": "磁力仕様・差し替え手順が未記載の商品が多く、買ってから試行錯誤。",
+        "customerBenefit": "週替わりキャンペーンの更新を1人で短時間化。",
+        "lpProof": "3枚目：手順4コマ＋計測磁力の実写。",
+        "imageFile": "image_3.jpg"
+      },
+      {
+        "id": "④",
+        "name": "FrameGuard™",
+        "tagline": "面板反り・初期不良を届出前に潰す",
+        "spec": "面板厚1.2mm（一般比+0.3想定）・アルミ角補強・曲がり検査シール。梱包：角当て＋二重箱（Pro）。",
+        "reviewEvidence": "低評価「部品」「壊れ」「不良」「梱包」— B086QN8PRJ等で集中。",
+        "vsCompetitor": "薄面板・雑梱包がレビューに直結。品質の見える化が弱い。",
+        "customerBenefit": "常設1年でも面板反り・破損クレームを抑制。",
+        "lpProof": "断面比較写真＋検品シールのアップ。",
+        "imageFile": "image_7.jpg"
+      },
+      {
+        "id": "⑤",
+        "name": "SearchOrange™",
+        "tagline": "検索一覧で唯一目立つサムネ設計",
+        "spec": "フレーム上縁オレンジ帯35mm。サムネ左上に寸法ミニバッジ（例：H90cm）。白銀一色の一覧から視覚分離。",
+        "reviewEvidence": "直接言及は少ないが、28ASINの価格帯¥3,980密集 — クリック勝負が必要。",
+        "vsCompetitor": "検索結果が銀×白の折りたたみ写真で差別化困難。",
+        "customerBenefit": "CTR向上→詳細ページでSetupMap/WindBraceに誘導。",
+        "lpProof": "メイン画像：オレンジ帯＋寸法バッジを必ず入れる。",
+        "imageFile": "image_1.jpg"
+      }
+    ],
+    "competitiveGaps": [
+      {
+        "gap": "寸法の事前判断",
+        "market": "LPに数値表なし",
+        "ours": "SetupMapで1枚目断定",
+        "impact": "サイズ系低評価の主因を遮断"
+      },
+      {
+        "gap": "風・倒れの証明",
+        "market": "軽量訴求のみ",
+        "ours": "WindBrace実験＋風速表",
+        "impact": "屋外用途の不安解消"
+      },
+      {
+        "gap": "面板運用",
+        "market": "磁力・手順不明",
+        "ours": "PanelLock手順＋仕様開示",
+        "impact": "更新工数と磁弱クレーム低減"
+      },
+      {
+        "gap": "品質の見える化",
+        "market": "梱包・不良クレーム",
+        "ours": "FrameGuard検品シール",
+        "impact": "初期不良レビュー抑制"
+      },
+      {
+        "gap": "検索CTR",
+        "market": "サムネ同一化",
+        "ours": "SearchOrange帯",
+        "impact": "一覧でのクリック獲得"
+      }
+    ],
+    "risks": [
+      "価格帯¥3,980前後のレッドオーシャン — 差別化は安定・寸法訴求に限定",
+      "屋外強風時はPro推奨を先出ししないと「倒れる」低評価が再発",
+      "親子ASINが多くレビューが分散 — 代表SKUに集約推奨"
+    ]
+  }
+}

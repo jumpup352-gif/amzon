@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>チェーンブロック市場 勝ち筋プロダクト提案</title>
+  <style>
+    @page { size: A4 landscape; margin: 12mm; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Yu Gothic UI", "Meiryo", "Hiragino Kaku Gothic ProN", sans-serif;
+      color: #1f2937;
+      background: #f8fafc;
+    }
+    .slide {
+      width: 100%;
+      min-height: calc(210mm - 24mm);
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 0 0 12mm 0;
+      page-break-after: always;
+      position: relative;
+    }
+    .slide:last-child { page-break-after: auto; }
+    h1 { margin: 0 0 10px; font-size: 32px; line-height: 1.2; }
+    h2 { margin: 0 0 10px; font-size: 25px; line-height: 1.3; }
+    h3 { margin: 0 0 8px; font-size: 19px; }
+    p, li { font-size: 15px; line-height: 1.65; }
+    .muted { color: #6b7280; font-size: 13px; }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .card {
+      border: 1px solid #dbeafe;
+      background: #f8fbff;
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .card .label { font-size: 13px; color: #4b5563; margin-bottom: 6px; }
+    .card .value { font-size: 22px; font-weight: 700; color: #0f172a; }
+    .badge {
+      display: inline-block;
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #cbd5e1;
+      margin-right: 8px;
+      margin-bottom: 8px;
+      background: #f8fafc;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 8px 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+    th { background: #f1f5f9; font-weight: 700; }
+    .callout {
+      margin-top: 12px;
+      border-left: 5px solid #2563eb;
+      background: #eff6ff;
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .callout-ok {
+      border-left-color: #059669;
+      background: #ecfdf5;
+    }
+    .footer {
+      position: absolute;
+      bottom: 10px;
+      right: 20px;
+      font-size: 12px;
+      color: #6b7280;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .kpi {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-top: 8px;
+    }
+    .img-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .img-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .photo-card {
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 6px;
+      background: #fff;
+    }
+    .photo-card img {
+      width: 100%;
+      border-radius: 6px;
+      display: block;
+    }
+    .photo-cap {
+      margin-top: 6px;
+      font-size: 12px;
+      color: #4b5563;
+    }
+    .concept-box {
+      border: 1px solid #d1d5db;
+      border-radius: 10px;
+      padding: 10px;
+      background: #f9fafb;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    ul { margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <section class="slide">
+    <h1>チェーンブロック市場<br/>勝ち筋プロダクト提案</h1>
+    <p>レビュー分析から導いた、<strong>「これ欲しい」</strong>を生む画期的商品案</p>
+    <p class="muted">GripLock Chain 4-Pack · 画期的コンセプト版 · 2026-05-15</p>
+        <div class="grid-4">
+      <div class="card"><div class="label">加重平均</div><div class="value">4.03</div></div>
+      <div class="card"><div class="label">低評価</div><div class="value">9.4%</div></div>
+      <div class="card"><div class="label">4★以上</div><div class="value">79.9%</div></div>
+      <div class="card"><div class="label">勝ち筋</div><div class="value" style="font-size:16px;">空振りゼロ × 錆びにくい × 4本セット安心</div></div>
+    </div>
+    <div class="callout"><strong>結論:</strong> 加重平均4.13。1〜2星は9.4%。低評価の芽をLPで先回りするとCVRと評価の両方を取りにいける。</div>
+    <div class="footer">1</div>
+  </section>
+  <section class="slide">
+    <h2>1. 競合販売データ（レビュー＋LP zip 集計）</h2>
+    <p class="muted">参照: aiレヴュー分析\チェーンブロック 内の全 *-JP-Reviews-*.xlsx / *-product-images.zip。月販=レビュー件数近似、売上=¥8,000概算。</p>
+    <table><thead><tr><th>ASIN</th><th>ブランド</th><th>価格（円）</th><th>月間販売数</th><th>月間売上高（円）</th><th>評価数</th><th>星評価</th><th>粗利益率</th><th>ランキング</th></tr></thead><tbody>
+<tr><td>B0BB6LQ4CL</td><td>—</td><td>8,000</td><td>86</td><td>688,000</td><td>86</td><td>4.03</td><td>22%</td><td>1</td></tr>
+<tr><td>B081PWQPPC</td><td>—</td><td>8,000</td><td>63</td><td>504,000</td><td>63</td><td>4.27</td><td>23%</td><td>2</td></tr>
+<tr><td><strong>合計/平均</strong></td><td>-</td><td>8,000</td><td>149</td><td>1,192,000</td><td>149</td><td>4.13</td><td>22.5%</td><td>-</td></tr>
+    </tbody></table>
+    <div class="callout"><strong>示唆:</strong> レビュー最大は B0BB6LQ4CL。低評価ASINはLP不安払拭の余地大。</div>
+    <div class="footer">2</div>
+  </section>
+  <section class="slide">
+    <h2>2. 市場インサイト（レビュー定量）</h2>
+    <table><thead><tr><th>観点</th><th>数値</th><th>示唆</th></tr></thead><tbody>
+      <tr><td>星評価分布</td><td>5★ 74件 / 4★ 45件 / 3★ 16件 / 2★ 4件 / 1★ 10件（計149件）</td><td>4〜5星は79.9%</td></tr>
+      <tr><td>加重平均・低評価</td><td>平均4.13 / 1〜2星 14件（9.4%）</td><td>初回体験で星が落ちやすい</td></tr>
+      <tr><td>LP画像枚数</td><td>zip未提供</td><td>不安の先回りストーリー勝負</td></tr>
+      <tr><td>高評価の本音</td><td>軽い, 使いやすい, コスパ4本, スムーズ, 安定</td><td>維持＋増幅</td></tr>
+      <tr><td>低評価の本音</td><td>空振り, フリー回転渋い, 錆, 不良スイッチ, ロック外れ不安</td><td>画期的機能で先回り</td></tr>
+    </tbody></table>
+    <div class="footer">3</div>
+  </section>
+  <section class="slide">
+    <h2>3. レビューで良かった点（4〜5★）</h2>
+    <p class="muted">高評価の本音: 軽い, 使いやすい, コスパ4本, スムーズ, 安定</p>
+    <table><thead><tr><th>ポイント</th><th>言及</th><th>価値</th></tr></thead><tbody><tr><td>軽くて持ち運び楽</td><td>高頻度</td><td>トラック荷締めの現場負担軽減</td></tr>
+<tr><td>4本セットコスパ</td><td>高頻度</td><td>1台分の値段で現場一式</td></tr>
+<tr><td>スムーズな巻き上げ</td><td>中頻度</td><td>力のいらない操作</td></tr>
+<tr><td>コンパクト</td><td>中頻度</td><td>車載スペースを圧迫しない</td></tr></tbody></table>
+    <div class="callout callout-ok"><strong>維持:</strong> 空振りゼロ × 錆びにくい × 4本セット安心 — ここに画期的機能を上乗せ。</div>
+    <div class="footer">4</div>
+  </section>
+  <section class="slide">
+    <h2>4. 追加参照LP（写真）からの示唆</h2>
+    <p class="muted">参照: zip未同梱</p>
+    <div class="img-grid-3"></div>
+    <table><thead><tr><th>観点</th><th>市場</th><th>画期的差別化</th></tr></thead><tbody><tr><td>訴求</td><td>トン数・長さのスペック競争</td><td>「空振りしない」を1枚目に</td></tr>
+<tr><td>不安</td><td>ロック外れ・錆</td><td>グリップ表示窓＋ステンレスオプション</td></tr>
+<tr><td>差別</td><td>写真のみ</td><td>荷重時のロック咬み込みスロー動画</td></tr></tbody></table>
+    <div class="callout"><strong>LP必須:</strong> 空振り比較（競合vs自社） / GripView咬み込み実写 / 4本色分け現場写真</div>
+    <div class="footer">5</div>
+  </section>
+  <section class="slide">
+    <h2>5. コンセプトアート（機能統合イメージ）</h2>
+    <p class="muted"><strong>GripLock Chain 4-Pack</strong> — 「巻いて、ロック。空振りしない荷締め。」</p>
+    <div class="img-grid-2">
+      <div class="photo-card"><img src="lp_concept_main/image_1.jpg" alt="concept" /><div class="photo-cap">機能オーバーレイ想定</div></div>
+      <div class="concept-box"><strong>GripLock Chain 4-Pack</strong><br/><br/><strong>1) Anti-Slip Bite™</strong><br/>・荷重をかけた瞬間に爪が噛み、空振り回転を機械的に阻止。<br/><br/><strong>2) GripView 窓</strong><br/>・チェーン咬み込み量が見える透明ウィンドウ。不安を可視化して解消。<br/><br/><strong>3) RustGuard フック</strong><br/>・亜鉛＋ステンレス選択。屋外・トラック向けProは錆保証1年。<br/><br/><strong>4) QuadKit 色分け</strong><br/>・4本を長さ色リングで識別。現場で「どれが何トン」迷わない。<br/><br/></div>
+    </div>
+    <div class="callout callout-ok"><strong>欲しい:</strong> 「巻いて、ロック。空振りしない荷締め。」</div>
+    <div class="footer">6</div>
+  </section>
+  <section class="slide">
+    <h2>6. 勝てる商品コンセプト（具体案）</h2>
+    <div><span class="badge">GripLock Chain 4-Pack</span><span class="badge">空振りゼロ × 錆びにくい × 4本セット安心</span></div>
+    <table><thead><tr><th>領域</th><th>画期的提案</th><th>潰す不満</th></tr></thead><tbody><tr><td>ロック機構</td><td>Anti-Slip Bite＋荷重インジケーター</td><td>空振り・ロック外れ不安</td></tr>
+<tr><td>耐久</td><td>RustGuardフック＋潤滑封入</td><td>錆・渋み低評価</td></tr>
+<tr><td>セット</td><td>4本色分け＋収納バッグ</td><td>コスパ訴求の強化</td></tr>
+<tr><td>品質</td><td>全数ロック試験済シール</td><td>初回不良の返品率低減</td></tr></tbody></table>
+    <div class="callout"><strong>コピー:</strong> 「巻いて、ロック。空振りしない荷締め。」</div>
+    <div class="footer">7</div>
+  </section>
+  <section class="slide">
+    <h2>7. SKU・価格・収益設計</h2>
+    <table><thead><tr><th>SKU</th><th>価格帯</th><th>役割</th><th>KPI</th></tr></thead><tbody><tr><td>Lite 2本</td><td>エントリー</td><td>DIY・軽荷重</td><td>CVR</td></tr>
+<tr><td>Quad 4本</td><td>主力</td><td>トラック・現場</td><td>4.3+</td></tr>
+<tr><td>Pro 4本+SUS</td><td>屋外・重荷重</td><td>錆・ロック不安層</td></tr></tbody></table>
+    <div class="two-col">
+      <div class="kpi"><h3>LP訴求</h3><ul><li>空振り比較（競合vs自社）</li><li>GripView咬み込み実写</li><li>4本色分け現場写真</li></ul></div>
+      <div class="kpi"><h3>低評価予防</h3><ul><li>対応荷重・使用場面の明示</li><li>不良時は1本交換対応を先出し</li></ul></div>
+    </div>
+    <div class="footer">8</div>
+  </section>
+  <section class="slide">
+    <h2>8. 90日実行プラン</h2>
+    <table><thead><tr><th>期間</th><th>内容</th><th>成果物</th></tr></thead><tbody>
+      <tr><td>0-30日</td><td>低評価原因AB</td><td>仕様確定</td></tr>
+      <tr><td>31-60日</td><td>LP AB</td><td>勝ちクリエイティブ</td></tr>
+      <tr><td>61-90日</td><td>ローンチ</td><td>100件・4.2+</td></tr>
+    </tbody></table>
+    <p class="muted">2026-05-15 · build_company_presentation.mjs → stats_category.json</p>
+    <div class="footer">9</div>
+  </section>
+</body>
+</html>

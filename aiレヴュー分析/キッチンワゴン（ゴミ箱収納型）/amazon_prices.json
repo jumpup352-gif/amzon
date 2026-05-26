@@ -1,0 +1,33 @@
+﻿{
+  "Generated": "2026-05-16",
+  "Note": "Amazon.co.jp 商品ページ内の fullPrice（なければ priceAmount 系）を全文から抽出した税込参考。セール等で変動。",
+  "Items": [
+    { "ASIN": "B0D4YDNHQ2", "PriceYen": 9520 },
+    { "ASIN": "B0CSD35FK2", "PriceYen": 9520 },
+    { "ASIN": "B0DY1BQTR1", "PriceYen": 13990 },
+    { "ASIN": "B0CS34ZZ9W", "PriceYen": 13990 },
+    { "ASIN": "B0F2HJMH8F", "PriceYen": 8999 },
+    { "ASIN": "B0D4YFCMCG", "PriceYen": 8999 },
+    { "ASIN": "B0DZGL2NZX", "PriceYen": 13990 },
+    { "ASIN": "B0CSCY8JBR", "PriceYen": 13990 },
+    { "ASIN": "B0F7XMW9ZF", "PriceYen": 19800 },
+    { "ASIN": "B0F2HLLF2G", "PriceYen": 13990 },
+    { "ASIN": "B0F7XJ7TVS", "PriceYen": 19800 },
+    { "ASIN": "B0CF8K4J9N", "PriceYen": 9520 },
+    { "ASIN": "B0F7XJXSFY", "PriceYen": 19800 },
+    { "ASIN": "B0C9PD3RXP", "PriceYen": 9520 },
+    { "ASIN": "B0FP1M9Z61", "PriceYen": 13990 },
+    { "ASIN": "B0FPF3Q84X", "PriceYen": 13990 },
+    { "ASIN": "B0DY1BWKNP", "PriceYen": 13990 },
+    { "ASIN": "B0C9MC9T28", "PriceYen": 8999 },
+    { "ASIN": "B0FP17S6RG", "PriceYen": 13990 },
+    { "ASIN": "B0GMWJKTMD", "PriceYen": 13990 },
+    { "ASIN": "B0FP1CJJLT", "PriceYen": 13990 },
+    { "ASIN": "B0CF8HY4GF", "PriceYen": 13990 },
+    { "ASIN": "B0F32JJX8F", "PriceYen": 13990 },
+    { "ASIN": "B0FP1HM4QV", "PriceYen": 13990 },
+    { "ASIN": "B0FP15WRKL", "PriceYen": 13990 },
+    { "ASIN": "B0DQXSNNQX", "PriceYen": 13990 },
+    { "ASIN": "B0G3WVCV2J", "PriceYen": 13990 }
+  ]
+}

@@ -1,0 +1,372 @@
+﻿<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>キッチンワゴン（ゴミ箱収納型）市場戦略プレゼン</title>
+  <style>
+    @page { size: A4 landscape; margin: 12mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", "Yu Gothic UI", sans-serif; color: #1f2937; background: #f3f6fb; }
+    .page { width: 100%; min-height: 185mm; background: #fff; border: 1px solid #dbe3f0; padding: 18px 22px 28px; margin: 0 0 10mm; position: relative; }
+    .cover { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; min-height: 175mm; background: linear-gradient(135deg, #0f172a, #1e3a5f); color: #f8fafc; border: none; }
+    .cover h1 { font-size: 34px; margin: 0 0 12px; color: #f8fafc; }
+    .cover p { font-size: 16px; opacity: 0.9; }
+    .chapter { font-size: 14px; font-weight: 700; color: #2563eb; margin-bottom: 6px; }
+    h1 { margin: 0 0 8px; font-size: 30px; }
+    h2 { margin: 0 0 10px; font-size: 24px; }
+    p { margin: 6px 0; line-height: 1.5; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th, td { border: 1px solid #d6deea; padding: 5px 7px; text-align: left; }
+    th { background: #edf3ff; font-weight: 700; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .card { border: 1px solid #dbe3f0; background: #f8fbff; padding: 10px 12px; border-radius: 8px; }
+    .big { font-size: 24px; font-weight: 700; color: #0f172a; }
+    .footer { position: absolute; right: 20px; bottom: 8px; color: #64748b; font-size: 12px; }
+    .chip { display: inline-block; padding: 3px 8px; border-radius: 999px; background: #e8f1ff; color: #1d4ed8; margin-right: 6px; font-size: 12px; }
+    .muted { color: #64748b; font-size: 13px; }
+    .concept {
+      margin-top: 12px;
+      border: 1px solid #1e3a8a;
+      background: linear-gradient(135deg, #0b1020, #172554 55%, #1e293b);
+      color: #e2e8f0;
+      border-radius: 12px;
+      padding: 18px;
+      min-height: 95mm;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px;
+      align-items: stretch;
+    }
+    .mock {
+      border: 1px solid #334155;
+      background: rgba(15, 23, 42, 0.78);
+      border-radius: 10px;
+      padding: 12px;
+      min-height: 80mm;
+    }
+    .photo {
+      width: 100%;
+      height: 56mm;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid #475569;
+      margin-bottom: 8px;
+    }
+    .icon { margin-right: 6px; }
+    ul { margin: 8px 0 0 18px; }
+  </style>
+</head>
+<body>
+
+  <section class="page cover">
+    <div class="chapter" style="color:#93c5fd;">キッチンワゴン（ゴミ箱収納型）· SwitchBay+ 詳細版</div>
+    <h1>市場戦略プレゼンテーション</h1>
+    <p>同一Hub・下段モジュール交換（2WAY）— <strong>BIN⇄COOLは別商品ではなく同一台</strong>。構造図・手順写真・画像付き差別化マトリクスで丁寧に説明。</p>
+    <p style="margin-top:18px;">生成: 2026-05-16 · 全<strong>21</strong>ページ · コンセプト画像<strong>11枚</strong>同梱</p>
+    <p class="muted" style="color:#94a3b8;margin-top:12px;">おすすめの読み方: Page6（構造）→ Page7（同一商品）→ Page8〜9（モード）→ Page10〜14（交換手順）→ Page17〜19（マトリクス）</p>
+    <div class="footer" style="color:#94a3b8;">Page 1 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">1. 競合販売データ比較表</div>
+    <h1>競合ASIN比較（画像zip同梱の7SKU · レビュー件数で月販近似）</h1>
+    <p class="muted">月販は各ASINのレビュー行件数の近似。価格は Amazon.co.jp ページ内JSON（fullPrice 等）の税込参考値。評価は <code>*-JP-Reviews-*.xlsx</code>。</p>
+    <table>
+      <thead><tr><th>#</th><th>ASIN</th><th>価格(税込参考)</th><th>月販(近似)</th><th>売上(概算)</th><th>評価</th><th>粗利率</th><th>順位</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>B0DY1BQTR1</td><td>¥13,990</td><td>48</td><td>¥671,520</td><td>4.54</td><td>22%</td><td>#1</td></tr>
+        <tr><td>2</td><td>B0F2HJMH8F</td><td>¥8,999</td><td>46</td><td>¥413,954</td><td>4.17</td><td>23%</td><td>#2</td></tr>
+        <tr><td>3</td><td>B0D4YFCMCG</td><td>¥8,999</td><td>44</td><td>¥395,956</td><td>3.52</td><td>24%</td><td>#3</td></tr>
+        <tr><td>4</td><td>B0F7XMW9ZF</td><td>¥19,800</td><td>28</td><td>¥554,400</td><td>3.11</td><td>25%</td><td>#4</td></tr>
+        <tr><td>5</td><td>B0C9PD3RXP</td><td>¥9,520</td><td>13</td><td>¥123,760</td><td>4.31</td><td>26%</td><td>#5</td></tr>
+        <tr><td>6</td><td>B0GMWJKTMD</td><td>¥13,990</td><td>10</td><td>¥139,900</td><td>4.30</td><td>27%</td><td>#6</td></tr>
+        <tr><td>7</td><td>B0FP1CJJLT</td><td>¥13,990</td><td>8</td><td>¥111,920</td><td>3.75</td><td>28%</td><td>#7</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="margin-top:10px;">新SKU <strong>LUMO FRAME SwitchBay+</strong> は競合と同じ「3口ゴミ」前提を満たしつつ、<strong>縦型90L冷蔵</strong>需要を下段モジュールで取り込む。</p>
+    <div class="footer">Page 2 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">2. 市場インサイト</div>
+    <h2>一覧0.5秒判定 — 見た目差別化と「用途の二極」</h2>
+    <div class="grid2">
+      <div class="card"><p class="big">平均3.9 / 625件</p><p>満足と不満（説明・欠品）が混在。検索画面では伝わりにくい。</p></div>
+      <div class="card"><p class="big">1〜2星 18.7%</p><p>品質情報の見える化が低評価抑制の鍵。</p></div>
+      <div class="card"><p class="big">4〜5星 71.4%</p><p>伸縮・コンセント・ゴミ導線は当たり前化 → 差別化は<strong>見た目＋選べる下段</strong>へ。</p></div>
+      <div class="card"><p class="big">カテゴリの二極</p><p><strong>3口分別ゴミ</strong>が標準。一方で<strong>縦型コンパクト冷蔵〜90L</strong>をキッチン横に置きたい層も存在。</p></div>
+    </div>
+    <div class="footer">Page 3 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">3. レビュー集計（抜粋）</div>
+    <h2>不満・好評の示唆 — 2WAY訴求と手順の見える化</h2>
+    <div class="grid2">
+      <div class="card">
+        <p><span class="chip">不満→示唆</span> 誤期待 → 「ゴミ専用？」と思って離脱 → LPで<strong>同一Hub・モジュール選択</strong>を最優先</p>
+        <p><span class="chip">不満→示唆</span> 組立 → <strong>RollSwap手順を画像6枚</strong>で先出し（Page10〜14）</p>
+        <p><span class="chip">不満→示唆</span> 別商品に見える → <strong>Page7でBIN/COOLを並べて同一性を証明</strong></p>
+      </div>
+      <div class="card">
+        <p><span class="chip">好評</span> ゴミ3口 → <strong>BinModule</strong>で同等以上</p>
+        <p><span class="chip">好評</span> 収納 → <strong>StackBay+</strong>上段はモード共通</p>
+        <p><span class="chip">好評</span> おしゃれ → <strong>ArcFace＋SurfaceSwap</strong></p>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:10px;">全27ASINの詳細表はデータソース参照。本資料は<strong>商品理解</strong>にフォーカスしページを割いています。</p>
+    <div class="footer">Page 4 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">4. LP画像からの示唆</div>
+    <h2>競合LPは「黒い正面」— SwitchBay+ は「構造と手順」で理解させる</h2>
+    <div class="grid2">
+      <div class="card">
+        <p><strong>示唆:</strong> サムネでは<strong>下段の違い</strong>が伝わらないと別商品と誤認 → <strong>ModeRing（緑/青）</strong>＋<strong>手順画像</strong>必須。</p>
+        <p><strong>示唆:</strong> 冷蔵は<strong>横置き写真NG</strong>。縦型90Lの<strong>高さ・幅寸法</strong>をCOOLページで明示。</p>
+      </div>
+      <div class="card">
+        <p><strong>LP推奨順:</strong> ①同一Hub比較（Page7型）→ ②BIN or COOL選択 → ③RollSwap4ステップ → ④上段④ → ⑤原価・信頼。</p>
+      </div>
+    </div>
+    <div class="footer">Page 5 / 21</div>
+  </section>
+
+  <!-- 構造理解 -->
+  <section class="page">
+    <div class="chapter">5-0. 商品構造 — 何が共通で何が変わるか</div>
+    <h2>困惑防止の前提：<strong>買うのは「Hub本体」＋「下段モジュール」</strong></h2>
+    <p class="muted"><strong>変わらない（共通Hub）:</strong> 天板・上段可変棚④・黒フレーム・キャスター・⑤RollSwapレール・左右ポケット。<strong>変わる:</strong> 下段モジュールのみ（BinModule / CoolModule）。</p>
+    <div style="margin-top:8px;border:1px solid #1e3a8a;background:#0b1020;border-radius:12px;padding:12px;display:flex;align-items:center;justify-content:center;min-height:125mm;">
+      <img src="./images_lp/image_hub.png" alt="Hub本体と下段モジュール構造図" style="max-width:100%;max-height:120mm;object-fit:contain;display:block;" />
+    </div>
+    <div class="footer">Page 6 / 21</div>
+  </section>
+
+  <!-- 同一商品 -->
+  <section class="page">
+    <div class="chapter">5-1. 同一商品であることの説明（最重要）</div>
+    <h2>BINモードとCOOLモードは<strong>別のワゴンではありません</strong></h2>
+    <p class="muted" style="margin-bottom:8px;">左半分と右半分で<strong>同じHub</strong>（天板の小鉢・マグの位置、フレーム形状）を共有しています。違うのは<strong>下段に差し込むモジュール</strong>だけです。</p>
+    <div style="border:1px solid #1e3a8a;background:#0b1020;border-radius:12px;padding:12px;">
+      <img src="./images_lp/image_compare.png" alt="同一商品 BINとCOOL 下段のみ交換" style="width:100%;max-height:118mm;object-fit:contain;display:block;margin:0 auto;" />
+    </div>
+    <p style="margin-top:10px;"><strong>カスタマーへの一言:</strong> 「ワゴンを2台買う必要はありません。最初に選んだモジュールで使い、あとからもう一方のモジュールを追加購入して<strong>約60秒で交換</strong>できます。」</p>
+    <div class="footer">Page 7 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">5-2. BINモード（標準仕様）</div>
+    <h2>BinModule装着 — ゴミ箱<strong>3口</strong>（競合と同じ前提）</h2>
+    <div style="border:1px solid #1e3a8a;background:#0b1020;border-radius:12px;padding:10px;display:flex;justify-content:center;min-height:130mm;">
+      <img src="./images_lp/image_1.png" alt="BINモード 同一Hub" style="max-width:100%;max-height:125mm;object-fit:contain;display:block;" />
+    </div>
+    <p class="muted" style="margin-top:8px;">ModeRing＝<strong style="color:#16a34a;">緑（BIN）</strong>。各扉すり窓・分別シール同梱。</p>
+    <div class="footer">Page 8 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">5-3. COOLモード（オプション／後から追加可）</div>
+    <h2>CoolModule装着 — <strong>縦型スリム90L</strong>冷蔵庫を立てて収納</h2>
+    <div style="border:1px solid #1e3a8a;background:#0b1020;border-radius:12px;padding:10px;display:flex;justify-content:center;min-height:130mm;">
+      <img src="./images_lp/image_2.png" alt="COOLモード 同一Hub 縦型冷蔵" style="max-width:100%;max-height:125mm;object-fit:contain;display:block;" />
+    </div>
+    <p class="muted" style="margin-top:8px;">ModeRing＝<strong style="color:#2563eb;">青（COOL）</strong>。想定：幅48〜52cm×奥行50〜55cm×高さ82〜90cm級の<strong>縦型</strong>コンパクト冷蔵庫（冷蔵庫本体は別売可）。<strong>Page8と天板・フレームは同一デザイン（LUMO-SB01）</strong>。</p>
+    <div class="footer">Page 9 / 21</div>
+  </section>
+
+  <!-- RollSwap overview -->
+  <section class="page">
+    <div class="chapter">5-4. RollSwap — 仕様変更の流れ（4ステップ概要）</div>
+    <h2>工具なし・約60秒 — <strong>下段モジュール</strong>だけ交換</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px;">
+      <div style="background:#f8fbff;border:1px solid #dbe3f0;border-radius:8px;padding:8px;text-align:center;">
+        <p style="margin:0 0 6px;font-weight:700;font-size:13px;">STEP 1 引き出す</p>
+        <img src="./images_lp/image_step1.png" alt="ステップ1" style="width:100%;max-height:58mm;object-fit:contain;" />
+      </div>
+      <div style="background:#f8fbff;border:1px solid #dbe3f0;border-radius:8px;padding:8px;text-align:center;">
+        <p style="margin:0 0 6px;font-weight:700;font-size:13px;">STEP 2 外す</p>
+        <img src="./images_lp/image_step2.png" alt="ステップ2" style="width:100%;max-height:58mm;object-fit:contain;" />
+      </div>
+      <div style="background:#f8fbff;border:1px solid #dbe3f0;border-radius:8px;padding:8px;text-align:center;">
+        <p style="margin:0 0 6px;font-weight:700;font-size:13px;">STEP 3 載せる</p>
+        <img src="./images_lp/image_step3.png" alt="ステップ3" style="width:100%;max-height:58mm;object-fit:contain;" />
+      </div>
+      <div style="background:#f8fbff;border:1px solid #dbe3f0;border-radius:8px;padding:8px;text-align:center;">
+        <p style="margin:0 0 6px;font-weight:700;font-size:13px;">STEP 4 ロック</p>
+        <img src="./images_lp/image_step4.png" alt="ステップ4" style="width:100%;max-height:58mm;object-fit:contain;" />
+      </div>
+    </div>
+    <p class="muted" style="margin-top:10px;">各ステップの拡大は <strong>Page11〜14</strong>。Hub（上段）は<strong>一切触らない</strong>ことを強調。</p>
+    <div class="footer">Page 10 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">5-4. RollSwap 手順</div>
+    <h2>STEP 1 — 緑リングを解放し、下段をスライドで引き出す</h2>
+    <div style="display:flex;justify-content:center;min-height:135mm;align-items:center;">
+      <img src="./images_lp/image_step1.png" alt="ステップ1 詳細" style="max-width:100%;max-height:130mm;object-fit:contain;" />
+    </div>
+    <p><strong>ポイント:</strong> 上段の調味料・天板の物はそのまま。引き出すのは<strong>下段モジュール一体</strong>だけ。</p>
+    <div class="footer">Page 11 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">5-4. RollSwap 手順</div>
+    <h2>STEP 2 — BinModuleをレールから浮かせて取り外す</h2>
+    <div style="display:flex;justify-content:center;min-height:135mm;align-items:center;">
+      <img src="./images_lp/image_step2.png" alt="ステップ2 詳細" style="max-width:100%;max-height:130mm;object-fit:contain;" />
+    </div>
+    <p><strong>ポイント:</strong> 空になったレール部分が<strong>Hub本体</strong>であることが分かる（別ワゴンではない）。</p>
+    <div class="footer">Page 12 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">5-4. RollSwap 手順</div>
+    <h2>STEP 3 — CoolModule（縦型90L）をレールに合わせて載せる</h2>
+    <div style="display:flex;justify-content:center;min-height:135mm;align-items:center;">
+      <img src="./images_lp/image_step3.png" alt="ステップ3 詳細" style="max-width:100%;max-height:130mm;object-fit:contain;" />
+    </div>
+    <p><strong>ポイント:</strong> 冷蔵庫は<strong>縦長</strong>のままスライドイン。横広い冷蔵庫は対象外。</p>
+    <div class="footer">Page 13 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">5-4. RollSwap 手順</div>
+    <h2>STEP 4 — 奥まで押し込み、<span style="color:#2563eb;">青リング</span>でCOOLロック完了</h2>
+    <div style="display:flex;justify-content:center;min-height:135mm;align-items:center;">
+      <img src="./images_lp/image_step4.png" alt="ステップ4 詳細" style="max-width:100%;max-height:130mm;object-fit:contain;" />
+    </div>
+    <p><strong>完了:</strong> 見た目はPage9のCOOLモードと同じ。以降は冷蔵庫の電源を背面コードガイドへ。</p>
+    <div class="footer">Page 14 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">5-5. 機能①〜⑤の定義</div>
+    <h2>競合との違い（テキスト要約）</h2>
+    <div class="grid2" style="font-size:13px;">
+      <div class="card"><p><strong>① ArcFace5°</strong> — 曲面前面でサムネ差別化（Page17画像）</p></div>
+      <div class="card"><p><strong>② SurfaceSwap</strong> — マグネット着脱パネル（Page17画像）</p></div>
+      <div class="card"><p><strong>③ DualBay Switch</strong> — BinModule（3口）/ CoolModule（縦90L）（Page7〜9）</p></div>
+      <div class="card"><p><strong>④ StackBay+</strong> — モジュール直上の可変棚（Page19画像）</p></div>
+      <div class="card" style="grid-column:span 2;"><p><strong>⑤ RollSwap</strong> — 下段引き出し交換・ModeRing（Page10〜14画像）。<strong>電子部品不要</strong>で原価抑制。</p></div>
+    </div>
+    <div class="footer">Page 15 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">5-6. 原価SKU（中国OEM目安）</div>
+    <h2>モジュール分売で在庫とFOBを最適化</h2>
+    <table>
+      <thead><tr><th>SKU</th><th>FOB(USD)</th><th>円目安</th><th>備考</th></tr></thead>
+      <tbody>
+        <tr><td>Hub本体</td><td>38〜48</td><td>5,700〜7,200円</td><td>モジュール別売</td></tr>
+        <tr><td>+ BinModule</td><td>+16〜22</td><td>+2,400〜3,300円</td><td>3口</td></tr>
+        <tr><td>+ CoolModule</td><td>+22〜32</td><td>+3,300〜4,800円</td><td>縦型90Lベイのみ</td></tr>
+        <tr><td><strong>Binセット</strong></td><td>52〜68</td><td>7,800〜10,200円</td><td>主力</td></tr>
+        <tr><td>Coolセット</td><td>95〜130</td><td>1.4〜2.0万円</td><td>冷蔵庫別売可</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="margin-top:10px;">着陸+2,000〜4,000円/台。共通IF金型80〜180万円。Coolは<strong>冷蔵庫を同梱しない</strong>ことでBinセット原価を守る。</p>
+    <div class="footer">Page 16 / 21</div>
+  </section>
+
+  <!-- Matrix with images -->
+  <section class="page">
+    <div class="chapter">6. 差別化マトリクス（画像で理解）</div>
+    <h2>競合との違い — <strong>写真で0.5秒理解</strong>（1/3）</h2>
+    <div class="grid2">
+      <div class="card">
+        <p class="big" style="font-size:18px;">① シルエット</p>
+        <p class="muted">競合: 直角・真っ黒で埋もれる</p>
+        <img src="./images_lp/image_m_arc.png" alt="ArcFace比較" class="photo" style="height:72mm;object-fit:contain;background:#0f172a;" />
+        <p><strong>打ち手:</strong> ArcFace5°＋ModeRing</p>
+        <p><strong>伝わること:</strong> 別ブランド・モードが色で分かる</p>
+      </div>
+      <div class="card">
+        <p class="big" style="font-size:18px;">② カラー</p>
+        <p class="muted">競合: ブラック単色</p>
+        <img src="./images_lp/image_m_color.png" alt="SurfaceSwap" class="photo" style="height:72mm;object-fit:contain;background:#0f172a;" />
+        <p><strong>打ち手:</strong> SurfaceSwap</p>
+        <p><strong>伝わること:</strong> 色・木目で選べる</p>
+      </div>
+    </div>
+    <div class="footer">Page 17 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">6. 差別化マトリクス（画像で理解）</div>
+    <h2>競合との違い — <strong>写真で0.5秒理解</strong>（2/3）</h2>
+    <div class="grid2">
+      <div class="card">
+        <p class="big" style="font-size:18px;">③ 下段用途（2WAY）</p>
+        <p class="muted">競合: ゴミ3口固定／冷蔵は別家具</p>
+        <img src="./images_lp/image_compare.png" alt="DualBay同一Hub" class="photo" style="height:72mm;object-fit:contain;background:#0f172a;" />
+        <p><strong>打ち手:</strong> DualBay Switch</p>
+        <p><strong>伝わること:</strong> 同一台でゴミも縦型冷蔵も</p>
+      </div>
+      <div class="card">
+        <p class="big" style="font-size:18px;">⑤ RollSwap（斬新）</p>
+        <p class="muted">競合: 買い替えのみ</p>
+        <img src="./images_lp/image_step2.png" alt="RollSwap" class="photo" style="height:72mm;object-fit:contain;background:#0f172a;" />
+        <p><strong>打ち手:</strong> 引き出し式モジュール交換</p>
+        <p><strong>伝わること:</strong> 下段だけ買い替え可</p>
+      </div>
+    </div>
+    <div class="footer">Page 18 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">6. 差別化マトリクス（画像で理解）</div>
+    <h2>競合との違い — <strong>写真で0.5秒理解</strong>（3/3）＋結論</h2>
+    <div class="grid2">
+      <div class="card">
+        <p class="big" style="font-size:18px;">④ 収納ボリューム</p>
+        <p class="muted">競合: 多段棚が前提</p>
+        <img src="./images_lp/image_m_stack.png" alt="StackBay+" class="photo" style="height:68mm;object-fit:contain;background:#0f172a;" />
+        <p><strong>打ち手:</strong> StackBay+（モード共通の上段）</p>
+      </div>
+      <div class="card">
+        <p class="big" style="font-size:18px;">信頼・品質</p>
+        <p class="muted">競合: 同梱紙のみ</p>
+        <ul style="font-size:13px;line-height:1.6;">
+          <li>検品シール＋開封チェックリスト</li>
+          <li>公式URL案内カード（<strong>本体QR・プレート印字なし</strong>）</li>
+          <li>手順カードに<strong>同一Hub図</strong>を印刷</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:12px;"><strong>結論:</strong> SwitchBay+は「別商品に見えない」ことを<strong>Page7・手順写真</strong>で証明しつつ、①②で一覧差別化、③で二極需要、⑤でLTVを取る。開発優先は<strong>共通IF＋RollSwap</strong>、<strong>BinModule</strong>、<strong>縦型CoolModule</strong>。</p>
+    <div class="footer">Page 19 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">付録A</div>
+    <h2>主要指標サマリー</h2>
+    <div class="grid2">
+      <div class="card"><p class="big">レビュー</p><p>625件</p></div>
+      <div class="card"><p class="big">zip7SKU売上概算</p><p>約¥2,411,410</p></div>
+      <div class="card"><p class="big">平均評価</p><p>3.9</p></div>
+      <div class="card"><p class="big">資料構成</p><p>全21P · 画像11枚 · 手順4ステップ拡大</p></div>
+    </div>
+    <div class="footer">Page 20 / 21</div>
+  </section>
+
+  <section class="page">
+    <div class="chapter">付録B</div>
+    <h2>データソース・画像一覧</h2>
+    <ul style="font-size:13px;line-height:1.6;">
+      <li>数値: <code>build_kitchen_wagon_stats.ps1</code> / <code>amazon_prices.json</code></li>
+      <li><code>image_hub.png</code> 構造図 · <code>image_compare.png</code> 同一Hub比較</li>
+      <li><code>image_1.png</code> BIN · <code>image_2.png</code> COOL（縦型90L・同一LUMO-SB01）</li>
+      <li><code>image_step1〜4.png</code> RollSwap手順 · <code>image_m_arc/color/stack.png</code> マトリクス用</li>
+      <li>すべてAI生成コンセプト。量産前に法務・PSE（冷蔵）・寸法実測を確認</li>
+    </ul>
+    <p class="muted" style="margin-top:14px;">PDF: <code>キッチンワゴン（ゴミ箱収納型）_プレゼン資料.pdf</code> · ZIP: <code>presentation_with_images.zip</code></p>
+    <div class="footer">Page 21 / 21</div>
+  </section>
+
+</body>
+</html>
